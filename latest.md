@@ -1,13 +1,13 @@
 # Latest Scan
 
-**Scan time**: 2026-12-02 01:03 Beijing time (UTC+8) / 09:03 PST
+**Scan time**: 2026-12-02 02:03 Beijing time (UTC+8) / 10:03 PST (Dec 1)
 
 **New activity**: No
 
 ### Most recent original post
 **Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
 **Content**: Global reset tomorrow around 4pm PST. We're so back
-**Engagement**: ❤ 15477 | 🔁 762 | 💬 2805 | 📅 1002 | 👁 1824336
+**Engagement**: ❤ 15870 | 🔁 771 | 💬 2852 | 📅 1031 | 👁 1897945
 **Link**: https://x.com/thsottiaux/status/2127647342405054646
 
 ### Previous original post
@@ -20,21 +20,21 @@
 **Time**: 14:24 Beijing (UTC+8) / 22:24 PST (Nov 30)
 **His words**: Are you sure one of the TPUs isn't failing you right now. Better check
 **Original post**: @local0ptimist — sorry to say this but now that i work in a lab i’m realizing this sort of thing is truly just psychosis (quoting Gemini Neon is now nerfed)
-**Engagement**: ❤ 436 | 🔁 3 | 💬 58 | 📅 12 | 👁 87248
+**Engagement**: ❤ 442 | 🔁 3 | 💬 58 | 📅 12 | 👁 90423
 **Link**: https://x.com/thsottiaux/status/2127649979397525698
 **Original link**: https://x.com/local0ptimist/status/2127428739588108438
 
 **Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Nov 30)
 **His words**: Plenty of time
 **Original post**: @Voelori — Tibo what the fuck (with media)
-**Engagement**: ❤ 469 | 🔁 1 | 💬 39 | 📅 5 | 👁 176767
+**Engagement**: ❤ 483 | 🔁 1 | 💬 40 | 📅 5 | 👁 182442
 **Link**: https://x.com/thsottiaux/status/2127649353124954552
 **Original link**: https://x.com/Voelori/status/2127648459318788401
 
 **Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Nov 30)
 **His words**: Nice thumb you've got there
 **Original post**: @MrTacticalX — (photo of thumb, no text)
-**Engagement**: ❤ 1586 | 🔁 11 | 💬 71 | 📅 16 | 👁 202869
+**Engagement**: ❤ 1629 | 🔁 12 | 💬 73 | 📅 16 | 👁 209425
 **Link**: https://x.com/thsottiaux/status/2127649228642279840
 **Original link**: https://x.com/MrTacticalX/status/2127647441658990696
 
