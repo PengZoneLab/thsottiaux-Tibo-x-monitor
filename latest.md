@@ -1,29 +1,36 @@
 # Latest Scan
 
-**Scan time**: 2026-12-01 14:02 Beijing time (UTC+8) / 22:02 PST (Nov 30)
+**Scan time**: 2026-12-01 15:04 Beijing time (UTC+8) / 23:04 PST (Nov 30)
 
 **New activity**: Yes
 
 ### Most recent original post
-**Time**: 13:13 Beijing (UTC+8) / 21:13 PST (Nov 30)
-**Content**: Should we rebrand Codex to Cursor
-**Engagement**: ❤ 3096 | 🔁 72 | 💬 973 | 📅 79 | 👁 205895
-**Link**: https://x.com/thsottiaux/status/2127632122823549130
+**Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
+**Content**: Global reset tomorrow around 4pm PST. We're so back
+**Engagement**: ❤ 4389 | 🔁 274 | 💬 1150 | 📅 275 | 👁 291189
+**Link**: https://x.com/thsottiaux/status/2127647342405054646
 
 ### Most recent replies
-**Time**: 13:11 Beijing (UTC+8) / 21:11 PST (Nov 30)
-**His words**: Let's go. Welcome!!
-**Original post**: @rickyfm — Today is my first day at OpenAI ✨
-**Engagement**: ❤ 77 | 🔁 1 | 💬 13 | 📅 0 | 👁 10025
-**Link**: https://x.com/thsottiaux/status/2127631648766488900
-**Original link**: https://x.com/rickyfm/status/2127454125680103476
+**Time**: 14:24 Beijing (UTC+8) / 22:24 PST (Nov 30)
+**His words**: Are you sure one of the TPUs isn't failing you right now. Better check
+**Original post**: @local0ptimist — sorry to say this but now that i work in a lab i’m realizing this sort of thing is truly just psychosis (quoting Gemini Neon is now nerfed)
+**Engagement**: ❤ 126 | 🔁 0 | 💬 20 | 📅 2 | 👁 21760
+**Link**: https://x.com/thsottiaux/status/2127649979397525698
+**Original link**: https://x.com/local0ptimist/status/2127428739588108438
 
-**Time**: 13:10 Beijing (UTC+8) / 21:10 PST (Nov 30)
-**His words**: Strawberry?
-**Original post**: @willdepue — guys when we talk about whether US AI labs have any security, i just saw someone literally tweet the name of an internal OpenAI codename for a research secret. not even obscured, just the arbitrary name we gave it, so blatant it’s so joever. leakiest orgs ever
-**Engagement**: ❤ 148 | 🔁 4 | 💬 27 | 📅 0 | 👁 23325
-**Link**: https://x.com/thsottiaux/status/2127631427714113678
-**Original link**: https://x.com/willdepue/status/2127325998077321344
+**Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Nov 30)
+**His words**: Plenty of time
+**Original post**: @Voelori — Tibo what the fuck (with media)
+**Engagement**: ❤ 133 | 🔁 1 | 💬 15 | 📅 1 | 👁 36536
+**Link**: https://x.com/thsottiaux/status/2127649353124954552
+**Original link**: https://x.com/Voelori/status/2127648459318788401
+
+**Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Nov 30)
+**His words**: Nice thumb you've got there
+**Original post**: @MrTacticalX — (photo of thumb, no text)
+**Engagement**: ❤ 393 | 🔁 2 | 💬 28 | 📅 2 | 👁 42252
+**Link**: https://x.com/thsottiaux/status/2127649228642279840
+**Original link**: https://x.com/MrTacticalX/status/2127647441658990696
 
 Previous items remain available in the logs.
 
