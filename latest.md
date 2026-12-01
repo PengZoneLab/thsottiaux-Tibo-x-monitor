@@ -1,13 +1,13 @@
 # Latest Scan
 
-**Scan time**: 2026-12-01 23:12 Beijing time (UTC+8) / 07:12 PST
+**Scan time**: 2026-12-02 00:05 Beijing time (UTC+8) / 08:05 PST
 
 **New activity**: No
 
 ### Most recent original post
 **Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
 **Content**: Global reset tomorrow around 4pm PST. We're so back
-**Engagement**: ❤ 14515 | 🔁 738 | 💬 2676 | 📅 941 | 👁 1636771
+**Engagement**: ❤ 15015 | 🔁 754 | 💬 2745 | 📅 980 | 👁 1729721
 **Link**: https://x.com/thsottiaux/status/2127647342405054646
 
 ### Previous original post
@@ -20,26 +20,27 @@
 **Time**: 14:24 Beijing (UTC+8) / 22:24 PST (Nov 30)
 **His words**: Are you sure one of the TPUs isn't failing you right now. Better check
 **Original post**: @local0ptimist — sorry to say this but now that i work in a lab i’m realizing this sort of thing is truly just psychosis (quoting Gemini Neon is now nerfed)
-**Engagement**: ❤ 401 | 🔁 3 | 💬 54 | 📅 9 | 👁 78428
+**Engagement**: ❤ 423 | 🔁 3 | 💬 57 | 📅 11 | 👁 83020
 **Link**: https://x.com/thsottiaux/status/2127649979397525698
 **Original link**: https://x.com/local0ptimist/status/2127428739588108438
 
 **Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Nov 30)
 **His words**: Plenty of time
 **Original post**: @Voelori — Tibo what the fuck (with media)
-**Engagement**: ❤ 445 | 🔁 1 | 💬 36 | 📅 4 | 👁 161878
+**Engagement**: ❤ 455 | 🔁 1 | 💬 38 | 📅 4 | 👁 169210
 **Link**: https://x.com/thsottiaux/status/2127649353124954552
 **Original link**: https://x.com/Voelori/status/2127648459318788401
 
 **Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Nov 30)
 **His words**: Nice thumb you've got there
 **Original post**: @MrTacticalX — (photo of thumb, no text)
-**Engagement**: ❤ 1494 | 🔁 10 | 💬 66 | 📅 14 | 👁 185853
+**Engagement**: ❤ 1543 | 🔁 10 | 💬 70 | 📅 16 | 👁 194258
 **Link**: https://x.com/thsottiaux/status/2127649228642279840
 **Original link**: https://x.com/MrTacticalX/status/2127647441658990696
 
 Previous items remain available in the logs.
 
+Full record for Dec 2: [logs/2026-12-02.md](logs/2026-12-02.md).
 Full record for Dec 1: [logs/2026-12-01.md](logs/2026-12-01.md).
 Full record for Nov 30: [logs/2026-11-30.md](logs/2026-11-30.md).
 Full record for Nov 29: [logs/2026-11-29.md](logs/2026-11-29.md).
