@@ -1,28 +1,29 @@
 # Latest Scan
 
-**Scan time**: 2026-12-01 13:02 Beijing time (UTC+8) / 21:02 PST (Nov 30)
+**Scan time**: 2026-12-01 14:02 Beijing time (UTC+8) / 22:02 PST (Nov 30)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original post
-**Time**: 15:26 Beijing (UTC+8) / 23:26 PST (Nov 25)
-**Content**: Banked reset is online
-**Engagement**: ❤ 8992 | 🔁 219 | 💬 2276 | 📅 186 | 👁 1.366M
-**Link**: https://x.com/thsottiaux/status/2125853628250599730
+**Time**: 13:13 Beijing (UTC+8) / 21:13 PST (Nov 30)
+**Content**: Should we rebrand Codex to Cursor
+**Engagement**: ❤ 3096 | 🔁 72 | 💬 973 | 📅 79 | 👁 205895
+**Link**: https://x.com/thsottiaux/status/2127632122823549130
 
-### Previous original post
-**Time**: 10:50 Beijing (UTC+8) / 18:50 PST (Nov 25)
-**Content**: We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. We’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage. As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.
-**Engagement**: ❤ 19795 | 🔁 1006 | 💬 6565 | 📅 2972 | 👁 7.773M
-**Link**: https://x.com/thsottiaux/status/2125784147889393806
+### Most recent replies
+**Time**: 13:11 Beijing (UTC+8) / 21:11 PST (Nov 30)
+**His words**: Let's go. Welcome!!
+**Original post**: @rickyfm — Today is my first day at OpenAI ✨
+**Engagement**: ❤ 77 | 🔁 1 | 💬 13 | 📅 0 | 👁 10025
+**Link**: https://x.com/thsottiaux/status/2127631648766488900
+**Original link**: https://x.com/rickyfm/status/2127454125680103476
 
-### Most recent reply
-**Time**: 03:49 Beijing (UTC+8) / 11:49 PST (Nov 25)
-**His words**: This man is unstoppable
-**Original post**: @charliermarsh — Over the past two weeks, we reduced baseline memory use in the ChatGPT desktop app by over 40%. Here's each release measured after five minutes on macOS.
-**Engagement**: ❤ 535 | 🔁 2 | 💬 69 | 📅 7 | 👁 137.7K
-**Link**: https://x.com/thsottiaux/status/2125678401541583217
-**Original link**: https://x.com/charliermarsh/status/2125675768231727399
+**Time**: 13:10 Beijing (UTC+8) / 21:10 PST (Nov 30)
+**His words**: Strawberry?
+**Original post**: @willdepue — guys when we talk about whether US AI labs have any security, i just saw someone literally tweet the name of an internal OpenAI codename for a research secret. not even obscured, just the arbitrary name we gave it, so blatant it’s so joever. leakiest orgs ever
+**Engagement**: ❤ 148 | 🔁 4 | 💬 27 | 📅 0 | 👁 23325
+**Link**: https://x.com/thsottiaux/status/2127631427714113678
+**Original link**: https://x.com/willdepue/status/2127325998077321344
 
 Previous items remain available in the logs.
 
