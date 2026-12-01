@@ -1,26 +1,26 @@
 # Latest Scan
 
-**Scan time**: 2026-12-01 09:05 Beijing time (UTC+8) / 17:05 PST (Nov 30)
+**Scan time**: 2026-12-01 10:02 Beijing time (UTC+8) / 18:02 PST (Nov 30)
 
 **New activity**: No
 
 ### Most recent original post
 **Time**: 15:26 Beijing (UTC+8) / 23:26 PST (Nov 25)
 **Content**: Banked reset is online
-**Engagement**: ❤ 8968 | 🔁 218 | 💬 2224 | 📅 184 | 👁 1.333M
+**Engagement**: ❤ 8973 | 🔁 219 | 💬 2239 | 📅 186 | 👁 1.342M
 **Link**: https://x.com/thsottiaux/status/2125853628250599730
 
 ### Previous original post
 **Time**: 10:50 Beijing (UTC+8) / 18:50 PST (Nov 25)
 **Content**: We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. We’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage. As a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.
-**Engagement**: ❤ 19792 | 🔁 1006 | 💬 6562 | 📅 2970 | 👁 7.746M
+**Engagement**: ❤ 19793 | 🔁 1006 | 💬 6563 | 📅 2969 | 👁 7.753M
 **Link**: https://x.com/thsottiaux/status/2125784147889393806
 
 ### Most recent reply
 **Time**: 03:49 Beijing (UTC+8) / 11:49 PST (Nov 25)
 **His words**: This man is unstoppable
 **Original post**: @charliermarsh — Over the past two weeks, we reduced baseline memory use in the ChatGPT desktop app by over 40%. Here's each release measured after five minutes on macOS.
-**Engagement**: ❤ 535 | 🔁 2 | 💬 69 | 📅 7 | 👁 133.9K
+**Engagement**: ❤ 535 | 🔁 2 | 💬 69 | 📅 7 | 👁 134.9K
 **Link**: https://x.com/thsottiaux/status/2125678401541583217
 **Original link**: https://x.com/charliermarsh/status/2125675768231727399
 
