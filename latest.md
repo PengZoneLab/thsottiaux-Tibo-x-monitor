@@ -1,33 +1,33 @@
 # Latest Scan
 
-**Scan time**: 2026-12-02 14:02 Beijing time (UTC+8) / 22:02 PST (Dec 1)
+**Scan time**: 2026-12-02 15:04 Beijing time (UTC+8) / 23:04 PST (Dec 1)
 
 **New activity**: No
 
 ### Most recent original post
 **Time**: 12:44 Beijing (UTC+8) / 20:44 PST (Dec 1)
 **Content**: Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.
-**Engagement**: ❤ 3564 | 🔁 238 | 💬 906 | 📅 227 | 👁 340795
+**Engagement**: ❤ 4539 | 🔁 280 | 💬 1102 | 📅 298 | 👁 511235
 **Link**: https://x.com/thsottiaux/status/2127987172976529572
 
 ### Previous original post
 **Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
 **Content**: Global reset tomorrow around 4pm PST. We're so back
-**Engagement**: ❤ 18371 | 🔁 852 | 💬 5407 | 📅 1196 | 👁 3305386
+**Engagement**: ❤ 18432 | 🔁 855 | 💬 5408 | 📅 1194 | 👁 3446627
 **Link**: https://x.com/thsottiaux/status/2127647342405054646
 
 ### Most recent replies
 **Time**: 12:53 Beijing (UTC+8) / 20:53 PST (Dec 1)
 **His words**: Would be funny
 **Original post**: @OfficialLoganK — yes and GPT to Neon (replying to Tibo's "Should we rebrand Codex to Cursor")
-**Engagement**: ❤ 119 | 🔁 2 | 💬 11 | 📅 3 | 👁 12751
+**Engagement**: ❤ 158 | 🔁 2 | 💬 12 | 📅 3 | 👁 19402
 **Link**: https://x.com/thsottiaux/status/2127989535388917983
 **Original link**: https://x.com/OfficialLoganK/status/2127636789481623741
 
 **Time**: 12:21 Beijing (UTC+8) / 20:21 PST (Dec 1)
 **His words**: I did try Neon
 **Original post**: @CtrlAltDwayne — Complete lack of self-awareness over at OpenAI hq right now. Tibo should try Neon, even he might realize how behind OpenAI is right now.
-**Engagement**: ❤ 808 | 🔁 14 | 💬 228 | 📅 24 | 👁 84679
+**Engagement**: ❤ 1079 | 🔁 17 | 💬 260 | 📅 32 | 👁 114063
 **Link**: https://x.com/thsottiaux/status/2127981425240797284
 **Original link**: https://x.com/CtrlAltDwayne/status/2127924293548064817
 
