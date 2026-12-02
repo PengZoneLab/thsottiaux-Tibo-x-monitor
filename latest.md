@@ -1,43 +1,31 @@
 # Latest Scan
 
-**Scan time**: 2026-12-03 01:04 Beijing time (UTC+8) / 09:04 PST (Dec 2)
+**Scan time**: 2026-12-03 02:02 Beijing time (UTC+8) / 10:02 PST (Dec 2)
 
-**New activity**: No
-
-### Most recent reply
-**Time**: 16:15 Beijing (UTC+8) / 00:15 PST (Dec 2)
-**His words**: wonder where this one is going
-**Original post**: @_samirism — new destinations loading ... (with photo)
-**Engagement**: ❤ 507 | 🔁 5 | 💬 72 | 📅 13 | 👁 46069
-**Link**: https://x.com/thsottiaux/status/2128040464645542323
-**Original link**: https://x.com/_samirism/status/2128039716595601694
+**New activity**: Yes
 
 ### Most recent original post
-**Time**: 12:44 Beijing (UTC+8) / 20:44 PST (Dec 1)
-**Content**: Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.
-**Engagement**: ❤ 7857 | 🔁 404 | 💬 1662 | 📅 529 | 👁 1213442
-**Link**: https://x.com/thsottiaux/status/2127987172976529572
+**Time**: 01:30 Beijing (UTC+8) / 09:30 PST (Dec 2)
+**Content**: Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).
+**Quoted**: @OpenAI — Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
+**Engagement**: ❤ 1607 | 🔁 57 | 💬 366 | 📅 59 | 👁 91558
+**Link**: https://x.com/thsottiaux/status/2128180097371021400
 
-### Previous original post
-**Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
-**Content**: Global reset tomorrow around 4pm PST. We're so back
-**Engagement**: ❤ 18799 | 🔁 862 | 💬 5441 | 📅 1198 | 👁 4059966
-**Link**: https://x.com/thsottiaux/status/2127647342405054646
+### Most recent reply
+**Time**: 01:56 Beijing (UTC+8) / 09:56 PST (Dec 2)
+**His words**: 👀
+**Original post**: @rezoundous — hold on. just noticed Codex getting 2 resets back to back wtf is happening
+**Engagement**: ❤ 51 | 🔁 0 | 💬 14 | 📅 0 | 👁 4248
+**Link**: https://x.com/thsottiaux/status/2128186557094097294
+**Original link**: https://x.com/rezoundous/status/2128168566075662751
 
-### Previous replies
-**Time**: 12:53 Beijing (UTC+8) / 20:53 PST (Dec 1)
-**His words**: Would be funny
-**Original post**: @OfficialLoganK — yes and GPT to Neon (replying to Tibo's "Should we rebrand Codex to Cursor")
-**Engagement**: ❤ 336 | 🔁 3 | 💬 24 | 📅 7 | 👁 53947
-**Link**: https://x.com/thsottiaux/status/2127989535388917983
-**Original link**: https://x.com/OfficialLoganK/status/2127636789481623741
-
-**Time**: 12:21 Beijing (UTC+8) / 20:21 PST (Dec 1)
-**His words**: I did try Neon
-**Original post**: @CtrlAltDwayne — Complete lack of self-awareness over at OpenAI hq right now. Tibo should try Neon, even he might realize how behind OpenAI is right now.
-**Engagement**: ❤ 1894 | 🔁 26 | 💬 346 | 📅 55 | 👁 225677
-**Link**: https://x.com/thsottiaux/status/2127981425240797284
-**Original link**: https://x.com/CtrlAltDwayne/status/2127924293548064817
+### Previous reply
+**Time**: 01:29 Beijing (UTC+8) / 09:29 PST (Dec 2)
+**His words**: Dire mistake to not look at the metrics dear Nikita
+**Original post**: @nikitabier — It’s not a composer until the input field is active. At that point, keyboard is up and tabs are gone and no longer in the way. However, the key mistake is that the app no longer launches with keyboard up, which is a dire mistake for a utility app where milliseconds of additional friction lead you to use other apps.
+**Engagement**: ❤ 44 | 🔁 1 | 💬 6 | 📅 3 | 👁 4434
+**Link**: https://x.com/thsottiaux/status/2128179727626359204
+**Original link**: https://x.com/nikitabier/status/2128149620245082151
 
 Previous items remain available in the logs.
 
