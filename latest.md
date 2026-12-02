@@ -1,42 +1,35 @@
 # Latest Scan
 
-**Scan time**: 2026-12-02 12:03 Beijing time (UTC+8) / 20:03 PST (Dec 1)
+**Scan time**: 2026-12-02 13:02 Beijing time (UTC+8) / 21:02 PST (Dec 1)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original post
-**Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
-**Content**: Global reset tomorrow around 4pm PST. We're so back
-**Engagement**: ❤ 18160 | 🔁 843 | 💬 5121 | 📅 1189 | 👁 2888080
-**Link**: https://x.com/thsottiaux/status/2127647342405054646
+**Time**: 12:44 Beijing (UTC+8) / 20:44 PST (Dec 1)
+**Content**: Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.
+**Engagement**: ❤ 1645 | 🔁 125 | 💬 482 | 📅 99 | 👁 103150
+**Link**: https://x.com/thsottiaux/status/2127987172976529572
 
 ### Previous original post
-**Time**: 13:13 Beijing (UTC+8) / 21:13 PST (Nov 30)
-**Content**: Should we rebrand Codex to Cursor
-**Engagement**: ❤ 15737 | 🔁 280 | 💬 2545 | 📅 487 | 👁 1861449
-**Link**: https://x.com/thsottiaux/status/2127632122823549130
+**Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
+**Content**: Global reset tomorrow around 4pm PST. We're so back
+**Engagement**: ❤ 18266 | 🔁 848 | 💬 5396 | 📅 1195 | 👁 3089797
+**Link**: https://x.com/thsottiaux/status/2127647342405054646
 
 ### Most recent replies
-**Time**: 14:24 Beijing (UTC+8) / 22:24 PST (Nov 30)
-**His words**: Are you sure one of the TPUs isn't failing you right now. Better check
-**Original post**: @local0ptimist — sorry to say this but now that i work in a lab i’m realizing this sort of thing is truly just psychosis (quoting Gemini Neon is now nerfed)
-**Engagement**: ❤ 582 | 🔁 8 | 💬 80 | 📅 21 | 👁 169118
-**Link**: https://x.com/thsottiaux/status/2127649979397525698
-**Original link**: https://x.com/local0ptimist/status/2127428739588108438
+**Time**: 12:53 Beijing (UTC+8) / 20:53 PST (Dec 1)
+**His words**: Would be funny
+**Original post**: @OfficialLoganK — yes and GPT to Neon (replying to Tibo's "Should we rebrand Codex to Cursor")
+**Engagement**: ❤ 35 | 🔁 1 | 💬 5 | 📅 0 | 👁 2995
+**Link**: https://x.com/thsottiaux/status/2127989535388917983
+**Original link**: https://x.com/OfficialLoganK/status/2127636789481623741
 
-**Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Nov 30)
-**His words**: Plenty of time
-**Original post**: @Voelori — Tibo what the fuck (with media)
-**Engagement**: ❤ 614 | 🔁 1 | 💬 47 | 📅 5 | 👁 301985
-**Link**: https://x.com/thsottiaux/status/2127649353124954552
-**Original link**: https://x.com/Voelori/status/2127648459318788401
-
-**Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Nov 30)
-**His words**: Nice thumb you've got there
-**Original post**: @MrTacticalX — (photo of thumb, no text)
-**Engagement**: ❤ 2001 | 🔁 13 | 💬 89 | 📅 17 | 👁 341809
-**Link**: https://x.com/thsottiaux/status/2127649228642279840
-**Original link**: https://x.com/MrTacticalX/status/2127647441658990696
+**Time**: 12:21 Beijing (UTC+8) / 20:21 PST (Dec 1)
+**His words**: I did try Neon
+**Original post**: @CtrlAltDwayne — Complete lack of self-awareness over at OpenAI hq right now. Tibo should try Neon, even he might realize how behind OpenAI is right now.
+**Engagement**: ❤ 362 | 🔁 6 | 💬 165 | 📅 14 | 👁 40903
+**Link**: https://x.com/thsottiaux/status/2127981425240797284
+**Original link**: https://x.com/CtrlAltDwayne/status/2127924293548064817
 
 Previous items remain available in the logs.
 
