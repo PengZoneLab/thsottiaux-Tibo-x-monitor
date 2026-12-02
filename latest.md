@@ -1,31 +1,31 @@
 # Latest Scan
 
-**Scan time**: 2026-12-03 05:02 Beijing time (UTC+8) / 13:02 PST (Dec 2)
+**Scan time**: 2026-12-03 06:03 Beijing time (UTC+8) / 14:03 PST (Dec 2)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original post
 **Time**: 01:30 Beijing (UTC+8) / 09:30 PST (Dec 2)
 **Content**: Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).
 **Quoted**: @OpenAI — Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
-**Engagement**: ❤ 4240 | 🔁 116 | 💬 694 | 📅 235 | 👁 259296
+**Engagement**: ❤ 4752 | 🔁 133 | 💬 754 | 📅 275 | 👁 297567
 **Link**: https://x.com/thsottiaux/status/2128180097371021400
 
 ### Most recent reply
+**Time**: 05:22 Beijing (UTC+8) / 13:22 PST (Dec 2)
+**His words**: At least we break things less
+**Original post**: @AdamHoltererer — Why OpenAI resets your limits (with photo)
+**Engagement**: ❤ 380 | 🔁 0 | 💬 42 | 📅 7 | 👁 11578
+**Link**: https://x.com/thsottiaux/status/2128238343527989714
+**Original link**: https://x.com/AdamHoltererer/status/2128228334517514488
+
+### Previous reply
 **Time**: 01:56 Beijing (UTC+8) / 09:56 PST (Dec 2)
 **His words**: 👀
 **Original post**: @rezoundous — hold on. just noticed Codex getting 2 resets back to back wtf is happening
-**Engagement**: ❤ 388 | 🔁 1 | 💬 54 | 📅 6 | 👁 31381
+**Engagement**: ❤ 442 | 🔁 2 | 💬 56 | 📅 6 | 👁 36089
 **Link**: https://x.com/thsottiaux/status/2128186557094097294
 **Original link**: https://x.com/rezoundous/status/2128168566075662751
-
-### Previous reply
-**Time**: 01:29 Beijing (UTC+8) / 09:29 PST (Dec 2)
-**His words**: Dire mistake to not look at the metrics dear Nikita
-**Original post**: @nikitabier — It’s not a composer until the input field is active. At that point, keyboard is up and tabs are gone and no longer in the way. However, the key mistake is that the app no longer launches with keyboard up, which is a dire mistake for a utility app where milliseconds of additional friction lead you to use other apps.
-**Engagement**: ❤ 97 | 🔁 1 | 💬 16 | 📅 4 | 👁 11209
-**Link**: https://x.com/thsottiaux/status/2128179727626359204
-**Original link**: https://x.com/nikitabier/status/2128149620245082151
 
 Previous items remain available in the logs.
 
