@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-02 20:06 Beijing time (UTC+8) / 04:06 PST (Dec 2)
+**Scan time**: 2026-12-03 11:05 Beijing time (UTC+8) / 19:05 PST (Dec 2)
 
 **New activity**: No
 
@@ -8,27 +8,27 @@
 **Time**: 16:15 Beijing (UTC+8) / 00:15 PST (Dec 2)
 **His words**: wonder where this one is going
 **Original post**: @_samirism — new destinations loading ... (with photo)
-**Engagement**: ❤ 362 | 🔁 5 | 💬 63 | 📅 11 | 👁 30925
+**Engagement**: ❤ 405 | 🔁 5 | 💬 66 | 📅 13 | 👁 34430
 **Link**: https://x.com/thsottiaux/status/2128040464645542323
 **Original link**: https://x.com/_samirism/status/2128039716595601694
 
 ### Most recent original post
 **Time**: 12:44 Beijing (UTC+8) / 20:44 PST (Dec 1)
 **Content**: Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.
-**Engagement**: ❤ 6762 | 🔁 372 | 💬 1471 | 📅 462 | 👁 948206
+**Engagement**: ❤ 7036 | 🔁 379 | 💬 1519 | 📅 481 | 👁 1008002
 **Link**: https://x.com/thsottiaux/status/2127987172976529572
 
 ### Previous original post
 **Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
 **Content**: Global reset tomorrow around 4pm PST. We're so back
-**Engagement**: ❤ 18652 | 🔁 862 | 💬 5433 | 📅 1197 | 👁 3814453
+**Engagement**: ❤ 18680 | 🔁 863 | 💬 5434 | 📅 1198 | 👁 3866632
 **Link**: https://x.com/thsottiaux/status/2127647342405054646
 
 ### Previous replies
 **Time**: 12:53 Beijing (UTC+8) / 20:53 PST (Dec 1)
 **His words**: Would be funny
 **Original post**: @OfficialLoganK — yes and GPT to Neon (replying to Tibo's "Should we rebrand Codex to Cursor")
-**Engagement**: ❤ 280 | 🔁 2 | 💬 18 | 📅 6 | 👁 39853
+**Engagement**: ❤ 292 | 🔁 2 | 💬 19 | 📅 7 | 👁 42633
 **Link**: https://x.com/thsottiaux/status/2127989535388917983
 **Original link**: https://x.com/OfficialLoganK/status/2127636789481623741
 
@@ -41,6 +41,7 @@
 
 Previous items remain available in the logs.
 
+Full record for Dec 3: [logs/2026-12-03.md](logs/2026-12-03.md).
 Full record for Dec 2: [logs/2026-12-02.md](logs/2026-12-02.md).
 Full record for Dec 1: [logs/2026-12-01.md](logs/2026-12-01.md).
 Full record for Nov 30: [logs/2026-11-30.md](logs/2026-11-30.md).
