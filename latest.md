@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-02 19:03 Beijing time (UTC+8) / 03:03 PST (Dec 2)
+**Scan time**: 2026-12-02 20:06 Beijing time (UTC+8) / 04:06 PST (Dec 2)
 
 **New activity**: No
 
@@ -8,34 +8,34 @@
 **Time**: 16:15 Beijing (UTC+8) / 00:15 PST (Dec 2)
 **His words**: wonder where this one is going
 **Original post**: @_samirism — new destinations loading ... (with photo)
-**Engagement**: ❤ 329 | 🔁 5 | 💬 59 | 📅 10 | 👁 27091
+**Engagement**: ❤ 362 | 🔁 5 | 💬 63 | 📅 11 | 👁 30925
 **Link**: https://x.com/thsottiaux/status/2128040464645542323
 **Original link**: https://x.com/_samirism/status/2128039716595601694
 
 ### Most recent original post
 **Time**: 12:44 Beijing (UTC+8) / 20:44 PST (Dec 1)
 **Content**: Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.
-**Engagement**: ❤ 6426 | 🔁 361 | 💬 1432 | 📅 435 | 👁 880710
+**Engagement**: ❤ 6762 | 🔁 372 | 💬 1471 | 📅 462 | 👁 948206
 **Link**: https://x.com/thsottiaux/status/2127987172976529572
 
 ### Previous original post
 **Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
 **Content**: Global reset tomorrow around 4pm PST. We're so back
-**Engagement**: ❤ 18605 | 🔁 861 | 💬 5428 | 📅 1195 | 👁 3756871
+**Engagement**: ❤ 18652 | 🔁 862 | 💬 5433 | 📅 1197 | 👁 3814453
 **Link**: https://x.com/thsottiaux/status/2127647342405054646
 
 ### Previous replies
 **Time**: 12:53 Beijing (UTC+8) / 20:53 PST (Dec 1)
 **His words**: Would be funny
 **Original post**: @OfficialLoganK — yes and GPT to Neon (replying to Tibo's "Should we rebrand Codex to Cursor")
-**Engagement**: ❤ 266 | 🔁 2 | 💬 18 | 📅 6 | 👁 36837
+**Engagement**: ❤ 280 | 🔁 2 | 💬 18 | 📅 6 | 👁 39853
 **Link**: https://x.com/thsottiaux/status/2127989535388917983
 **Original link**: https://x.com/OfficialLoganK/status/2127636789481623741
 
 **Time**: 12:21 Beijing (UTC+8) / 20:21 PST (Dec 1)
 **His words**: I did try Neon
 **Original post**: @CtrlAltDwayne — Complete lack of self-awareness over at OpenAI hq right now. Tibo should try Neon, even he might realize how behind OpenAI is right now.
-**Engagement**: ❤ 1774 | 🔁 25 | 💬 332 | 📅 49 | 👁 203968
+**Engagement**: ❤ 1894 | 🔁 26 | 💬 346 | 📅 55 | 👁 225677
 **Link**: https://x.com/thsottiaux/status/2127981425240797284
 **Original link**: https://x.com/CtrlAltDwayne/status/2127924293548064817
 
