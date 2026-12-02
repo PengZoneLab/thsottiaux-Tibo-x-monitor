@@ -1,40 +1,40 @@
 # Latest Scan
 
-**Scan time**: 2026-12-02 08:06 Beijing time (UTC+8) / 16:06 PST (Dec 1)
+**Scan time**: 2026-12-02 23:03 Beijing time (UTC+8) / 07:03 PST (Dec 2)
 
 **New activity**: No
 
 ### Most recent original post
 **Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
 **Content**: Global reset tomorrow around 4pm PST. We're so back
-**Engagement**: ❤ 17291 | 🔁 805 | 💬 3123 | 📅 1130 | 👁 2213703
+**Engagement**: ❤ 17534 | 🔁 814 | 💬 3518 | 📅 1137 | 👁 2352164
 **Link**: https://x.com/thsottiaux/status/2127647342405054646
 
 ### Previous original post
 **Time**: 13:13 Beijing (UTC+8) / 21:13 PST (Nov 30)
 **Content**: Should we rebrand Codex to Cursor
-**Engagement**: ❤ 15096 | 🔁 267 | 💬 2455 | 📅 470 | 👁 1638017
+**Engagement**: ❤ 15257 | 🔁 269 | 💬 2470 | 📅 473 | 👁 1692779
 **Link**: https://x.com/thsottiaux/status/2127632122823549130
 
 ### Most recent replies
 **Time**: 14:24 Beijing (UTC+8) / 22:24 PST (Nov 30)
 **His words**: Are you sure one of the TPUs isn't failing you right now. Better check
 **Original post**: @local0ptimist — sorry to say this but now that i work in a lab i’m realizing this sort of thing is truly just psychosis (quoting Gemini Neon is now nerfed)
-**Engagement**: ❤ 503 | 🔁 5 | 💬 60 | 📅 12 | 👁 106259
+**Engagement**: ❤ 517 | 🔁 5 | 💬 61 | 📅 13 | 👁 113822
 **Link**: https://x.com/thsottiaux/status/2127649979397525698
 **Original link**: https://x.com/local0ptimist/status/2127428739588108438
 
 **Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Nov 30)
 **His words**: Plenty of time
 **Original post**: @Voelori — Tibo what the fuck (with media)
-**Engagement**: ❤ 553 | 🔁 1 | 💬 40 | 📅 5 | 👁 207102
+**Engagement**: ❤ 571 | 🔁 1 | 💬 40 | 📅 5 | 👁 226980
 **Link**: https://x.com/thsottiaux/status/2127649353124954552
 **Original link**: https://x.com/Voelori/status/2127648459318788401
 
 **Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Nov 30)
 **His words**: Nice thumb you've got there
 **Original post**: @MrTacticalX — (photo of thumb, no text)
-**Engagement**: ❤ 1802 | 🔁 13 | 💬 82 | 📅 16 | 👁 237458
+**Engagement**: ❤ 1851 | 🔁 13 | 💬 88 | 📅 16 | 👁 259140
 **Link**: https://x.com/thsottiaux/status/2127649228642279840
 **Original link**: https://x.com/MrTacticalX/status/2127647441658990696
 
