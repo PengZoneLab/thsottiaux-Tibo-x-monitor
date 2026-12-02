@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-03 00:04 Beijing time (UTC+8) / 08:04 PST (Dec 2)
+**Scan time**: 2026-12-03 01:04 Beijing time (UTC+8) / 09:04 PST (Dec 2)
 
 **New activity**: No
 
@@ -8,27 +8,27 @@
 **Time**: 16:15 Beijing (UTC+8) / 00:15 PST (Dec 2)
 **His words**: wonder where this one is going
 **Original post**: @_samirism — new destinations loading ... (with photo)
-**Engagement**: ❤ 484 | 🔁 5 | 💬 70 | 📅 13 | 👁 43547
+**Engagement**: ❤ 507 | 🔁 5 | 💬 72 | 📅 13 | 👁 46069
 **Link**: https://x.com/thsottiaux/status/2128040464645542323
 **Original link**: https://x.com/_samirism/status/2128039716595601694
 
 ### Most recent original post
 **Time**: 12:44 Beijing (UTC+8) / 20:44 PST (Dec 1)
 **Content**: Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.
-**Engagement**: ❤ 7674 | 🔁 400 | 💬 1632 | 📅 521 | 👁 1169289
+**Engagement**: ❤ 7857 | 🔁 404 | 💬 1662 | 📅 529 | 👁 1213442
 **Link**: https://x.com/thsottiaux/status/2127987172976529572
 
 ### Previous original post
 **Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Nov 30)
 **Content**: Global reset tomorrow around 4pm PST. We're so back
-**Engagement**: ❤ 18770 | 🔁 863 | 💬 5438 | 📅 1199 | 👁 4016066
+**Engagement**: ❤ 18799 | 🔁 862 | 💬 5441 | 📅 1198 | 👁 4059966
 **Link**: https://x.com/thsottiaux/status/2127647342405054646
 
 ### Previous replies
 **Time**: 12:53 Beijing (UTC+8) / 20:53 PST (Dec 1)
 **His words**: Would be funny
 **Original post**: @OfficialLoganK — yes and GPT to Neon (replying to Tibo's "Should we rebrand Codex to Cursor")
-**Engagement**: ❤ 327 | 🔁 3 | 💬 23 | 📅 7 | 👁 51178
+**Engagement**: ❤ 336 | 🔁 3 | 💬 24 | 📅 7 | 👁 53947
 **Link**: https://x.com/thsottiaux/status/2127989535388917983
 **Original link**: https://x.com/OfficialLoganK/status/2127636789481623741
 
