@@ -1,21 +1,20 @@
 # Latest Scan
 
-**Scan time**: 2026-12-03 15:05 Beijing time (UTC+8) / 23:05 PST (Dec 2)
+**Scan time**: 2026-12-03 16:05 Beijing time (UTC+8) / 00:05 PST
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original post
-**Time**: 01:30 Beijing (UTC+8) / 09:30 PST (Dec 2)
-**Content**: Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).
-**Quoted**: @OpenAI — Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
-**Engagement**: ❤ 6621 | 🔁 204 | 💬 1035 | 📅 393 | 👁 611535
-**Link**: https://x.com/thsottiaux/status/2128180097371021400
+**Time**: 15:47 Beijing (UTC+8) / 23:47 PST (Dec 2)
+**Content**: My dot just confirmed that the reset is done
+**Engagement**: ❤ 2056 | 🔁 70 | 💬 626 | 📅 20 | 👁 89701
+**Link**: https://x.com/thsottiaux/status/2128395632465576043
 
 ### Most recent reply
 **Time**: 10:44 Beijing (UTC+8) / 18:44 PST (Dec 2)
 **His words**: Don't forget the icecream
 **Original post**: @RuhanPonnada — Dots meet @DoorDash, @DoorDash meet my dot ru. Ru just placed lunch from the best meal in SF: chicken biryani from aaha. Gonna be in a coma post lunch tho (quoting @ChatGPT dots rollout).
-**Engagement**: ❤ 187 | 🔁 2 | 💬 60 | 📅 4 | 👁 36511
+**Engagement**: ❤ 196 | 🔁 2 | 💬 65 | 📅 4 | 👁 43384
 **Link**: https://x.com/thsottiaux/status/2128319517700841793
 **Original link**: https://x.com/RuhanPonnada/status/2128246255172424169
 
@@ -23,7 +22,7 @@
 **Time**: 10:32 Beijing (UTC+8) / 18:32 PST (Dec 2)
 **His words**: yw @poteto
 **Original post**: @poteto — thanks @thsottiaux (quoting @build: OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2)).
-**Engagement**: ❤ 414 | 🔁 4 | 💬 35 | 📅 5 | 👁 35287
+**Engagement**: ❤ 465 | 🔁 4 | 💬 36 | 📅 5 | 👁 40412
 **Link**: https://x.com/thsottiaux/status/2128316342713385357
 **Original link**: https://x.com/poteto/status/2128278191341203879
 
