@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-03 13:02 Beijing time (UTC+8) / 21:02 PST (Dec 2)
+**Scan time**: 2026-12-03 14:03 Beijing time (UTC+8) / 22:03 PST (Dec 2)
 
 **New activity**: No
 
@@ -15,7 +15,7 @@
 **Time**: 10:44 Beijing (UTC+8) / 18:44 PST (Dec 2)
 **His words**: Don't forget the icecream
 **Original post**: @RuhanPonnada — Dots meet @DoorDash, @DoorDash meet my dot ru. Ru just placed lunch from the best meal in SF: chicken biryani from aaha. Gonna be in a coma post lunch tho (quoting @ChatGPT dots rollout).
-**Engagement**: ❤ 148 | 🔁 2 | 💬 52 | 📅 2 | 👁 24205
+**Engagement**: ❤ 162 | 🔁 2 | 💬 54 | 📅 2 | 👁 29757
 **Link**: https://x.com/thsottiaux/status/2128319517700841793
 **Original link**: https://x.com/RuhanPonnada/status/2128246255172424169
 
@@ -23,7 +23,7 @@
 **Time**: 10:32 Beijing (UTC+8) / 18:32 PST (Dec 2)
 **His words**: yw @poteto
 **Original post**: @poteto — thanks @thsottiaux (quoting @build: OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2)).
-**Engagement**: ❤ 302 | 🔁 3 | 💬 29 | 📅 3 | 👁 23647
+**Engagement**: ❤ 364 | 🔁 3 | 💬 32 | 📅 5 | 👁 29512
 **Link**: https://x.com/thsottiaux/status/2128316342713385357
 **Original link**: https://x.com/poteto/status/2128278191341203879
 
