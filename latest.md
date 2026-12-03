@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-03 08:04 Beijing time (UTC+8) / 16:04 PST (Dec 2)
+**Scan time**: 2026-12-03 09:03 Beijing time (UTC+8) / 17:03 PST (Dec 2)
 
 **New activity**: No
 
@@ -8,14 +8,14 @@
 **Time**: 01:30 Beijing (UTC+8) / 09:30 PST (Dec 2)
 **Content**: Dear EU, you now have dots. Dear plus users, you now have dots too (and included in the plan!). Give it something hard to do (or not!).
 **Quoted**: @OpenAI — Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein. Rolling out now in ChatGPT. https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
-**Engagement**: ❤ 5555 | 🔁 160 | 💬 837 | 📅 330 | 👁 381801
+**Engagement**: ❤ 5883 | 🔁 172 | 💬 873 | 📅 352 | 👁 438241
 **Link**: https://x.com/thsottiaux/status/2128180097371021400
 
 ### Most recent reply
 **Time**: 05:22 Beijing (UTC+8) / 13:22 PST (Dec 2)
 **His words**: At least we break things less
 **Original post**: @AdamHoltererer — Why OpenAI resets your limits (with photo)
-**Engagement**: ❤ 809 | 🔁 1 | 💬 60 | 📅 16 | 👁 28716
+**Engagement**: ❤ 907 | 🔁 1 | 💬 72 | 📅 16 | 👁 37769
 **Link**: https://x.com/thsottiaux/status/2128238343527989714
 **Original link**: https://x.com/AdamHoltererer/status/2128228334517514488
 
@@ -23,7 +23,7 @@
 **Time**: 01:56 Beijing (UTC+8) / 09:56 PST (Dec 2)
 **His words**: 👀
 **Original post**: @rezoundous — hold on. just noticed Codex getting 2 resets back to back wtf is happening
-**Engagement**: ❤ 494 | 🔁 2 | 💬 59 | 📅 6 | 👁 45190
+**Engagement**: ❤ 521 | 🔁 2 | 💬 62 | 📅 6 | 👁 50837
 **Link**: https://x.com/thsottiaux/status/2128186557094097294
 **Original link**: https://x.com/rezoundous/status/2128168566075662751
 
