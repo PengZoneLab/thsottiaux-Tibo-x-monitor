@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-03 10:03 Beijing time (UTC+8) / 18:03 PST (Dec 2)
+**Scan time**: 2026-12-03 11:03 Beijing time (UTC+8) / 19:03 PST (Dec 2)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original post
 **Time**: 01:30 Beijing (UTC+8) / 09:30 PST (Dec 2)
@@ -12,20 +12,20 @@
 **Link**: https://x.com/thsottiaux/status/2128180097371021400
 
 ### Most recent reply
-**Time**: 05:22 Beijing (UTC+8) / 13:22 PST (Dec 2)
-**His words**: At least we break things less
-**Original post**: @AdamHoltererer — Why OpenAI resets your limits (with photo)
-**Engagement**: ❤ 996 | 🔁 1 | 💬 76 | 📅 17 | 👁 46363
-**Link**: https://x.com/thsottiaux/status/2128238343527989714
-**Original link**: https://x.com/AdamHoltererer/status/2128228334517514488
+**Time**: 10:44 Beijing (UTC+8) / 18:44 PST (Dec 2)
+**His words**: Don't forget the icecream
+**Original post**: @RuhanPonnada — Dots meet @DoorDash, @DoorDash meet my dot ru. Ru just placed lunch from the best meal in SF: chicken biryani from aaha. Gonna be in a coma post lunch tho (quoting @ChatGPT dots rollout).
+**Engagement**: ❤ 58 | 🔁 2 | 💬 23 | 📅 0 | 👁 8043
+**Link**: https://x.com/thsottiaux/status/2128319517700841793
+**Original link**: https://x.com/RuhanPonnada/status/2128246255172424169
 
 ### Previous reply
-**Time**: 01:56 Beijing (UTC+8) / 09:56 PST (Dec 2)
-**His words**: 👀
-**Original post**: @rezoundous — hold on. just noticed Codex getting 2 resets back to back wtf is happening
-**Engagement**: ❤ 544 | 🔁 2 | 💬 64 | 📅 6 | 👁 57042
-**Link**: https://x.com/thsottiaux/status/2128186557094097294
-**Original link**: https://x.com/rezoundous/status/2128168566075662751
+**Time**: 10:32 Beijing (UTC+8) / 18:32 PST (Dec 2)
+**His words**: yw @poteto
+**Original post**: @poteto — thanks @thsottiaux (quoting @build: OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2)).
+**Engagement**: ❤ 103 | 🔁 2 | 💬 21 | 📅 1 | 👁 7741
+**Link**: https://x.com/thsottiaux/status/2128316342713385357
+**Original link**: https://x.com/poteto/status/2128278191341203879
 
 Previous items remain available in the logs.
 
