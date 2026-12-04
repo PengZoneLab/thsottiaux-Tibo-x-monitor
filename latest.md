@@ -1,30 +1,30 @@
 # Latest Scan
 
-**Scan time**: 2026-12-04 14:03 Beijing time (UTC+8) / 22:03 PST (Dec 3)
+**Scan time**: 2026-12-04 15:03 Beijing time (UTC+8) / 23:03 PST (Dec 3)
 
 **New activity**: Yes
 
 ### Most recent original post
 **Time**: 13:11 Beijing (UTC+8) / 21:11 PST (Dec 3)
 **Content**: Actually, make it $1M. See you there.
-**Engagement**: ❤ 909 | 🔁 28 | 💬 164 | 📅 108 | 👁 100898
+**Engagement**: ❤ 1258 | 🔁 42 | 💬 218 | 📅 161 | 👁 160880
 **Link**: https://x.com/thsottiaux/status/2128718792188703039
 
 ### Most recent reply
-**Time**: 13:12 Beijing (UTC+8) / 21:12 PST (Dec 3)
-**His words**: @ajambrosino Could you send this to your dot?
+**Time**: 15:01 Beijing (UTC+8) / 23:01 PST (Dec 3)
+**His words**: @ajambrosino Could you send this to your dot so that it can send it to you to read
 **Original post**: @pwnies — IMO these controls shouldn't exist. LLMs should auto-detect what work you're doing, ask once for developer permissions, and then auto-route from there.
-**Engagement**: ❤ 90 | 🔁 0 | 💬 21 | 📅 1 | 👁 13340
-**Link**: https://x.com/thsottiaux/status/2128719107432559029
+**Engagement**: ❤ 2 | 🔁 0 | 💬 0 | 📅 0 | 👁 582
+**Link**: https://x.com/thsottiaux/status/2128746424276001085
 **Original link**: https://x.com/pwnies/status/2128631095302488077
 
 ### Previous reply
-**Time**: 10:54 Beijing (UTC+8) / 18:54 PST (Dec 3)
-**His words**: Jarvis
-**Original post**: @Techmadara — Just got the new ChatGPT UI! I really like the new design. What do you guys think?
-**Engagement**: ❤ 393 | 🔁 1 | 💬 57 | 📅 6 | 👁 37319
-**Link**: https://x.com/thsottiaux/status/2128684220033929593
-**Original link**: https://x.com/Techmadara/status/2128368364234117315
+**Time**: 13:12 Beijing (UTC+8) / 21:12 PST (Dec 3)
+**His words**: @ajambrosino Could you send this to your dot?
+**Original post**: @pwnies — IMO these controls shouldn't exist. LLMs should auto-detect what work you're doing, ask once for developer permissions, and then auto-route from there.
+**Engagement**: ❤ 153 | 🔁 0 | 💬 22 | 📅 3 | 👁 26456
+**Link**: https://x.com/thsottiaux/status/2128719107432559029
+**Original link**: https://x.com/pwnies/status/2128631095302488077
 
 Previous items remain available in the logs.
 
