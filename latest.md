@@ -1,30 +1,30 @@
 # Latest Scan
 
-**Scan time**: 2026-12-04 13:02 Beijing time (UTC+8) / 21:02 PST (Dec 3)
+**Scan time**: 2026-12-04 14:03 Beijing time (UTC+8) / 22:03 PST (Dec 3)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original post
-**Time**: 15:47 Beijing (UTC+8) / 23:47 PST (Dec 2)
-**Content**: My dot just confirmed that the reset is done
-**Engagement**: ❤ 10535 | 🔁 239 | 💬 1914 | 📅 198 | 👁 974570
-**Link**: https://x.com/thsottiaux/status/2128395632465576043
+**Time**: 13:11 Beijing (UTC+8) / 21:11 PST (Dec 3)
+**Content**: Actually, make it $1M. See you there.
+**Engagement**: ❤ 909 | 🔁 28 | 💬 164 | 📅 108 | 👁 100898
+**Link**: https://x.com/thsottiaux/status/2128718792188703039
 
 ### Most recent reply
+**Time**: 13:12 Beijing (UTC+8) / 21:12 PST (Dec 3)
+**His words**: @ajambrosino Could you send this to your dot?
+**Original post**: @pwnies — IMO these controls shouldn't exist. LLMs should auto-detect what work you're doing, ask once for developer permissions, and then auto-route from there.
+**Engagement**: ❤ 90 | 🔁 0 | 💬 21 | 📅 1 | 👁 13340
+**Link**: https://x.com/thsottiaux/status/2128719107432559029
+**Original link**: https://x.com/pwnies/status/2128631095302488077
+
+### Previous reply
 **Time**: 10:54 Beijing (UTC+8) / 18:54 PST (Dec 3)
 **His words**: Jarvis
 **Original post**: @Techmadara — Just got the new ChatGPT UI! I really like the new design. What do you guys think?
-**Engagement**: ❤ 331 | 🔁 0 | 💬 54 | 📅 5 | 👁 32244
+**Engagement**: ❤ 393 | 🔁 1 | 💬 57 | 📅 6 | 👁 37319
 **Link**: https://x.com/thsottiaux/status/2128684220033929593
 **Original link**: https://x.com/Techmadara/status/2128368364234117315
-
-### Previous reply
-**Time**: 10:44 Beijing (UTC+8) / 18:44 PST (Dec 2)
-**His words**: Don't forget the icecream
-**Original post**: @RuhanPonnada — Dots meet @DoorDash, @DoorDash meet my dot ru. Ru just placed lunch from the best meal in SF: chicken biryani from aaha. Gonna be in a coma post lunch tho (quoting @ChatGPT dots rollout).
-**Engagement**: ❤ 241 | 🔁 2 | 💬 69 | 📅 4 | 👁 67814
-**Link**: https://x.com/thsottiaux/status/2128319517700841793
-**Original link**: https://x.com/RuhanPonnada/status/2128246255172424169
 
 Previous items remain available in the logs.
 
