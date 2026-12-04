@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-04 23:29 Beijing time (UTC+8) / 07:29 PST
+**Scan time**: 2026-12-05 00:04 Beijing time (UTC+8) / 08:04 PST (Dec 4)
 
 **New activity**: No
 
@@ -9,14 +9,14 @@ No new posts since the previous scan.
 ### Most recent original post
 **Time**: 13:11 Beijing (UTC+8) / 21:11 PST (Dec 3)
 **Content**: Actually, make it $1M. See you there.
-**Engagement**: ❤ 2379 | 🔁 74 | 💬 393 | 📅 337 | 👁 396237
+**Engagement**: ❤ 2421 | 🔁 75 | 💬 402 | 📅 344 | 👁 409229
 **Link**: https://x.com/thsottiaux/status/2128718792188703039
 
 ### Most recent reply
 **Time**: 15:01 Beijing (UTC+8) / 23:01 PST (Dec 3)
 **His words**: @ajambrosino Could you send this to your dot so that it can send it to you to read
 **Original post**: @pwnies — IMO these controls shouldn't exist. LLMs should auto-detect what work you're doing, ask once for developer permissions, and then auto-route from there.
-**Engagement**: ❤ 84 | 🔁 0 | 💬 7 | 📅 1 | 👁 20804
+**Engagement**: ❤ 85 | 🔁 0 | 💬 7 | 📅 1 | 👁 21861
 **Link**: https://x.com/thsottiaux/status/2128746424276001085
 **Original link**: https://x.com/pwnies/status/2128631095302488077
 
@@ -24,12 +24,13 @@ No new posts since the previous scan.
 **Time**: 13:12 Beijing (UTC+8) / 21:12 PST (Dec 3)
 **His words**: @ajambrosino Could you send this to your dot?
 **Original post**: @pwnies — IMO these controls shouldn't exist. LLMs should auto-detect what work you're doing, ask once for developer permissions, and then auto-route from there.
-**Engagement**: ❤ 432 | 🔁 2 | 💬 32 | 📅 14 | 👁 89004
+**Engagement**: ❤ 448 | 🔁 2 | 💬 34 | 📅 14 | 👁 92818
 **Link**: https://x.com/thsottiaux/status/2128719107432559029
 **Original link**: https://x.com/pwnies/status/2128631095302488077
 
 Previous items remain available in the logs.
 
+Full record for Dec 5: [logs/2026-12-05.md](logs/2026-12-05.md).
 Full record for Dec 4: [logs/2026-12-04.md](logs/2026-12-04.md).
 Full record for Dec 3: [logs/2026-12-03.md](logs/2026-12-03.md).
 Full record for Dec 2: [logs/2026-12-02.md](logs/2026-12-02.md).
