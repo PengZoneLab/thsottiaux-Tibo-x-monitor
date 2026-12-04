@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-04 20:03 Beijing time (UTC+8) / 04:03 PST
+**Scan time**: 2026-12-04 21:08 Beijing time (UTC+8) / 05:08 PST
 
 **New activity**: No
 
@@ -9,14 +9,14 @@ No new posts since the previous scan.
 ### Most recent original post
 **Time**: 13:11 Beijing (UTC+8) / 21:11 PST (Dec 3)
 **Content**: Actually, make it $1M. See you there.
-**Engagement**: ❤ 2003 | 🔁 66 | 💬 340 | 📅 281 | 👁 319417
+**Engagement**: ❤ 2115 | 🔁 66 | 💬 359 | 📅 296 | 👁 342727
 **Link**: https://x.com/thsottiaux/status/2128718792188703039
 
 ### Most recent reply
 **Time**: 15:01 Beijing (UTC+8) / 23:01 PST (Dec 3)
 **His words**: @ajambrosino Could you send this to your dot so that it can send it to you to read
 **Original post**: @pwnies — IMO these controls shouldn't exist. LLMs should auto-detect what work you're doing, ask once for developer permissions, and then auto-route from there.
-**Engagement**: ❤ 62 | 🔁 0 | 💬 6 | 📅 1 | 👁 14662
+**Engagement**: ❤ 71 | 🔁 0 | 💬 6 | 📅 1 | 👁 16712
 **Link**: https://x.com/thsottiaux/status/2128746424276001085
 **Original link**: https://x.com/pwnies/status/2128631095302488077
 
@@ -24,7 +24,7 @@ No new posts since the previous scan.
 **Time**: 13:12 Beijing (UTC+8) / 21:12 PST (Dec 3)
 **His words**: @ajambrosino Could you send this to your dot?
 **Original post**: @pwnies — IMO these controls shouldn't exist. LLMs should auto-detect what work you're doing, ask once for developer permissions, and then auto-route from there.
-**Engagement**: ❤ 337 | 🔁 2 | 💬 28 | 📅 10 | 👁 67053
+**Engagement**: ❤ 373 | 🔁 2 | 💬 28 | 📅 11 | 👁 74046
 **Link**: https://x.com/thsottiaux/status/2128719107432559029
 **Original link**: https://x.com/pwnies/status/2128631095302488077
 
