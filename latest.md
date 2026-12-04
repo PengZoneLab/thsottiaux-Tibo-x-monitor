@@ -1,20 +1,20 @@
 # Latest Scan
 
-**Scan time**: 2026-12-05 02:02 Beijing time (UTC+8) / 10:02 PST (Dec 4)
+**Scan time**: 2026-12-04 13:02 Beijing time (UTC+8) / 21:02 PST (Dec 3)
 
 **New activity**: No
 
 ### Most recent original post
 **Time**: 15:47 Beijing (UTC+8) / 23:47 PST (Dec 2)
 **Content**: My dot just confirmed that the reset is done
-**Engagement**: ❤ 10471 | 🔁 238 | 💬 1900 | 📅 198 | 👁 953798
+**Engagement**: ❤ 10535 | 🔁 239 | 💬 1914 | 📅 198 | 👁 974570
 **Link**: https://x.com/thsottiaux/status/2128395632465576043
 
 ### Most recent reply
 **Time**: 10:54 Beijing (UTC+8) / 18:54 PST (Dec 3)
 **His words**: Jarvis
 **Original post**: @Techmadara — Just got the new ChatGPT UI! I really like the new design. What do you guys think?
-**Engagement**: ❤ 250 | 🔁 0 | 💬 45 | 📅 4 | 👁 24498
+**Engagement**: ❤ 331 | 🔁 0 | 💬 54 | 📅 5 | 👁 32244
 **Link**: https://x.com/thsottiaux/status/2128684220033929593
 **Original link**: https://x.com/Techmadara/status/2128368364234117315
 
@@ -22,13 +22,12 @@
 **Time**: 10:44 Beijing (UTC+8) / 18:44 PST (Dec 2)
 **His words**: Don't forget the icecream
 **Original post**: @RuhanPonnada — Dots meet @DoorDash, @DoorDash meet my dot ru. Ru just placed lunch from the best meal in SF: chicken biryani from aaha. Gonna be in a coma post lunch tho (quoting @ChatGPT dots rollout).
-**Engagement**: ❤ 241 | 🔁 2 | 💬 69 | 📅 4 | 👁 67069
+**Engagement**: ❤ 241 | 🔁 2 | 💬 69 | 📅 4 | 👁 67814
 **Link**: https://x.com/thsottiaux/status/2128319517700841793
 **Original link**: https://x.com/RuhanPonnada/status/2128246255172424169
 
 Previous items remain available in the logs.
 
-Full record for Dec 5: [logs/2026-12-05.md](logs/2026-12-05.md).
 Full record for Dec 4: [logs/2026-12-04.md](logs/2026-12-04.md).
 Full record for Dec 3: [logs/2026-12-03.md](logs/2026-12-03.md).
 Full record for Dec 2: [logs/2026-12-02.md](logs/2026-12-02.md).
