@@ -1,30 +1,30 @@
 # Latest Scan
 
-**Scan time**: 2026-12-04 10:02 Beijing time (UTC+8) / 18:02 PST (Dec 3)
+**Scan time**: 2026-12-04 11:02 Beijing time (UTC+8) / 19:02 PST (Dec 3)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original post
 **Time**: 15:47 Beijing (UTC+8) / 23:47 PST (Dec 2)
 **Content**: My dot just confirmed that the reset is done
-**Engagement**: ❤ 10313 | 🔁 237 | 💬 1834 | 📅 197 | 👁 903125
+**Engagement**: ❤ 10388 | 🔁 238 | 💬 1862 | 📅 198 | 👁 930558
 **Link**: https://x.com/thsottiaux/status/2128395632465576043
 
 ### Most recent reply
+**Time**: 10:54 Beijing (UTC+8) / 18:54 PST (Dec 3)
+**His words**: Jarvis
+**Original post**: @Techmadara — Just got the new ChatGPT UI! I really like the new design. What do you guys think?
+**Engagement**: ❤ 59 | 🔁 0 | 💬 17 | 📅 2 | 👁 6067
+**Link**: https://x.com/thsottiaux/status/2128684220033929593
+**Original link**: https://x.com/Techmadara/status/2128368364234117315
+
+### Previous reply
 **Time**: 10:44 Beijing (UTC+8) / 18:44 PST (Dec 2)
 **His words**: Don't forget the icecream
 **Original post**: @RuhanPonnada — Dots meet @DoorDash, @DoorDash meet my dot ru. Ru just placed lunch from the best meal in SF: chicken biryani from aaha. Gonna be in a coma post lunch tho (quoting @ChatGPT dots rollout).
-**Engagement**: ❤ 239 | 🔁 2 | 💬 69 | 📅 4 | 👁 64841
+**Engagement**: ❤ 239 | 🔁 2 | 💬 69 | 📅 4 | 👁 66002
 **Link**: https://x.com/thsottiaux/status/2128319517700841793
 **Original link**: https://x.com/RuhanPonnada/status/2128246255172424169
-
-### Previous reply
-**Time**: 10:32 Beijing (UTC+8) / 18:32 PST (Dec 2)
-**His words**: yw @poteto
-**Original post**: @poteto — thanks @thsottiaux (quoting @build: OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2)).
-**Engagement**: ❤ 693 | 🔁 5 | 💬 40 | 📅 9 | 👁 63294
-**Link**: https://x.com/thsottiaux/status/2128316342713385357
-**Original link**: https://x.com/poteto/status/2128278191341203879
 
 Previous items remain available in the logs.
 
