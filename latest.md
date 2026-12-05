@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-06 00:03 Beijing time (UTC+8) / 08:03 PST (Dec 5)
+**Scan time**: 2026-12-06 15:03 Beijing time (UTC+8) / 23:03 PST (Dec 5)
 
 **New activity**: No
 
@@ -14,7 +14,7 @@
 **Time**: 16:14 Beijing (UTC+8) / 00:14 PST (Dec 5)
 **His words**: Everyone liked this
 **Original post**: @AnthropicAI — OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier.
-**Engagement**: ❤ 514 | 🔁 2 | 💬 58 | 📅 10 | 👁 78025
+**Engagement**: ❤ 547 | 🔁 2 | 💬 60 | 📅 10 | 👁 84581
 **Link**: https://x.com/thsottiaux/status/2129127328727101543
 **Original link**: https://x.com/AnthropicAI/status/2128932614069444731
 
@@ -22,7 +22,7 @@
 **Time**: 16:13 Beijing (UTC+8) / 00:13 PST (Dec 5)
 **His words**: Perplexing
 **Original post**: @_aidan_clark_ — PPLs for a bunch more models. I think it's important to re-emphasize that we are sharing these precisely because we do not think you can reverse-engineer this from previously-released information.
-**Engagement**: ❤ 291 | 🔁 5 | 💬 36 | 📅 10 | 👁 50354
+**Engagement**: ❤ 296 | 🔁 5 | 💬 36 | 📅 10 | 👁 52772
 **Link**: https://x.com/thsottiaux/status/2129126998606024901
 **Original link**: https://x.com/_aidan_clark_/status/2129076217538367724
 
