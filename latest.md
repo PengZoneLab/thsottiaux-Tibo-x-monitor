@@ -1,10 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-05 16:03 Beijing time (UTC+8) / 00:03 PST (Dec 5)
+**Scan time**: 2026-12-05 17:03 Beijing time (UTC+8) / 01:03 PST (Dec 5)
 
-**New activity**: No
-
-No new posts since the previous scan.
+**New activity**: Yes
 
 ### Most recent original post
 **Time**: 13:11 Beijing (UTC+8) / 21:11 PST (Dec 3)
@@ -13,20 +11,20 @@ No new posts since the previous scan.
 **Link**: https://x.com/thsottiaux/status/2128718792188703039
 
 ### Most recent reply
-**Time**: 15:01 Beijing (UTC+8) / 23:01 PST (Dec 3)
-**His words**: @ajambrosino Could you send this to your dot so that it can send it to you to read
-**Original post**: @pwnies — IMO these controls shouldn't exist. LLMs should auto-detect what work you're doing, ask once for developer permissions, and then auto-route from there.
-**Engagement**: ❤ 124 | 🔁 1 | 💬 17 | 📅 1 | 👁 44753
-**Link**: https://x.com/thsottiaux/status/2128746424276001085
-**Original link**: https://x.com/pwnies/status/2128631095302488077
+**Time**: 16:14 Beijing (UTC+8) / 00:14 PST (Dec 5)
+**His words**: Everyone liked this
+**Original post**: @AnthropicAI — OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier.
+**Engagement**: ❤ 117 | 🔁 2 | 💬 32 | 📅 1 | 👁 15723
+**Link**: https://x.com/thsottiaux/status/2129127328727101543
+**Original link**: https://x.com/AnthropicAI/status/2128932614069444731
 
 ### Previous reply
-**Time**: 13:12 Beijing (UTC+8) / 21:12 PST (Dec 3)
-**His words**: @ajambrosino Could you send this to your dot?
-**Original post**: @pwnies — IMO these controls shouldn't exist. LLMs should auto-detect what work you're doing, ask once for developer permissions, and then auto-route from there.
-**Engagement**: ❤ 575 | 🔁 2 | 💬 45 | 📅 21 | 👁 134398
-**Link**: https://x.com/thsottiaux/status/2128719107432559029
-**Original link**: https://x.com/pwnies/status/2128631095302488077
+**Time**: 16:13 Beijing (UTC+8) / 00:13 PST (Dec 5)
+**His words**: Perplexing
+**Original post**: @_aidan_clark_ — PPLs for a bunch more models. I think it's important to re-emphasize that we are sharing these precisely because we do not think you can reverse-engineer this from previously-released information.
+**Engagement**: ❤ 148 | 🔁 3 | 💬 31 | 📅 7 | 👁 24879
+**Link**: https://x.com/thsottiaux/status/2129126998606024901
+**Original link**: https://x.com/_aidan_clark_/status/2129076217538367724
 
 Previous items remain available in the logs.
 
