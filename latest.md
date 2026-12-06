@@ -1,31 +1,31 @@
 # Latest Scan
 
-**Scan time**: 2026-12-06 22:07 Beijing time (UTC+8) / 06:07 PST
+**Scan time**: 2026-12-07 13:04 Beijing time (UTC+8) / 21:04 PST (Dec 6)
 
 **New activity**: No
 
 No new posts since the previous scan.
 
-### Most recent replies (from earlier today)
+### Most recent replies (from Dec 6)
 
 **Time**: 15:42 Beijing (UTC+8) / 23:42 PST (Dec 5)
 **His words**: Hi
 **Original post**: @mark_k — Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 𝕏 is growing like crazy. Invites people to leave a reply if they want in. Includes photo.
-**Engagement**: ❤ 130 | 🔁 0 | 💬 46 | 📅 2 | 👁 24973
+**Engagement**: ❤ 142 | 🔁 0 | 💬 48 | 📅 2 | 👁 27075
 **Link**: https://x.com/thsottiaux/status/2129481549313970616
 **Original link**: https://x.com/mark_k/status/2129148216545251702
 
 **Time**: 15:17 Beijing (UTC+8) / 23:17 PST (Dec 5)
 **His words**: What would you like the custom voice to be?
 **Original post**: @aymanemsi — Talking to my Dot is one of the best voice experiences I've had with an agent. Suggests a custom voice for the Dot would make it better. Includes photo.
-**Engagement**: ❤ 254 | 🔁 2 | 💬 151 | 📅 8 | 👁 36911
+**Engagement**: ❤ 271 | 🔁 2 | 💬 167 | 📅 8 | 👁 40251
 **Link**: https://x.com/thsottiaux/status/2129475413533655211
 **Original link**: https://x.com/aymanemsi/status/2129182865891987841
 
 **Time**: 15:04 Beijing (UTC+8) / 23:04 PST (Dec 5)
 **His words**: Huge!
 **Original post**: @athyuttamre — Dot calls now stay on top as you move around the app. Includes photo.
-**Engagement**: ❤ 151 | 🔁 1 | 💬 34 | 📅 3 | 👁 28632
+**Engagement**: ❤ 165 | 🔁 1 | 💬 35 | 📅 3 | 👁 30864
 **Link**: https://x.com/thsottiaux/status/2129471951475544275
 **Original link**: https://x.com/athyuttamre/status/2129353359924867162
 
@@ -44,6 +44,7 @@ No new posts since the previous scan.
 
 Previous items remain available in the logs.
 
+Full record for Dec 7: [logs/2026-12-07.md](logs/2026-12-07.md).
 Full record for Dec 6: [logs/2026-12-06.md](logs/2026-12-06.md).
 Full record for Dec 5: [logs/2026-12-05.md](logs/2026-12-05.md).
 Full record for Dec 4: [logs/2026-12-04.md](logs/2026-12-04.md).
