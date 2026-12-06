@@ -1,10 +1,16 @@
 # Latest Scan
 
-**Scan time**: 2026-12-06 14:02 Beijing time (UTC+8) / 22:02 PST (Dec 5)
+**Scan time**: 2026-12-06 15:04 Beijing time (UTC+8) / 23:04 PST (Dec 5)
 
-**New activity**: No
+**New activity**: Yes
 
-No new posts since the previous scan.
+### New reply
+**Time**: 15:03 Beijing (UTC+8) / 23:03 PST (Dec 5)
+**His words**: ?
+**Original post**: @N1njaCodex — ChatGPT-6.3 Astra vs Claude Opus 5.6 comparison (same reference, same task). GPT-6.3 Astra took 15 minutes and $5.38; Opus 5.6 took 21 minutes and $7.98. Asks whose toy soldier looks closer to the reference. Includes video.
+**Engagement**: ❤ 4 | 🔁 1 | 💬 0 | 📅 0 | 👁 194
+**Link**: https://x.com/thsottiaux/status/2129471889466957865
+**Original link**: https://x.com/N1njaCodex/status/2129369655806713966
 
 ### Most recent original post
 **Time**: 13:11 Beijing (UTC+8) / 21:11 PST (Dec 3)
@@ -12,21 +18,13 @@ No new posts since the previous scan.
 **Engagement**: ❤ 3096 | 🔁 97 | 💬 635 | 📅 479 | 👁 709977
 **Link**: https://x.com/thsottiaux/status/2128718792188703039
 
-### Most recent reply
+### Previous reply
 **Time**: 16:14 Beijing (UTC+8) / 00:14 PST (Dec 5)
 **His words**: Everyone liked this
 **Original post**: @AnthropicAI — OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours. Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier.
 **Engagement**: ❤ 1479 | 🔁 4 | 💬 76 | 📅 20 | 👁 164986
 **Link**: https://x.com/thsottiaux/status/2129127328727101543
 **Original link**: https://x.com/AnthropicAI/status/2128932614069444731
-
-### Previous reply
-**Time**: 16:13 Beijing (UTC+8) / 00:13 PST (Dec 5)
-**His words**: Perplexing
-**Original post**: @_aidan_clark_ — PPLs for a bunch more models. I think it's important to re-emphasize that we are sharing these precisely because we do not think you can reverse-engineer this from previously-released information.
-**Engagement**: ❤ 335 | 🔁 5 | 💬 37 | 📅 11 | 👁 66740
-**Link**: https://x.com/thsottiaux/status/2129126998606024901
-**Original link**: https://x.com/_aidan_clark_/status/2129076217538367724
 
 Previous items remain available in the logs.
 
