@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-07 14:02 Beijing time (UTC+8) / 22:02 PST (Dec 6)
+**Scan time**: 2026-12-07 15:05 Beijing time (UTC+8) / 23:05 PST (Dec 6)
 
 **New activity**: No
 
@@ -11,35 +11,35 @@ No new posts since the previous scan.
 **Time**: 15:42 Beijing (UTC+8) / 23:42 PST (Dec 5)
 **His words**: Hi
 **Original post**: @mark_k — Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 🌐 is growing like crazy. Invites people to leave a reply if they want in. Includes photo.
-**Engagement**: ❤ 190 | 🔁 0 | 💬 57 | 📅 2 | 👁 48265
+**Engagement**: ❤ 193 | 🔁 0 | 💬 59 | 📅 2 | 👁 49818
 **Link**: https://x.com/thsottiaux/status/2129481549313970616
 **Original link**: https://x.com/mark_k/status/2129148216545251702
 
 **Time**: 15:17 Beijing (UTC+8) / 23:17 PST (Dec 5)
 **His words**: What would you like the custom voice to be?
 **Original post**: @aymanemsi — Talking to my Dot is one of the best voice experiences I've had with an agent. Suggests a custom voice for the Dot would make it better. Includes photo.
-**Engagement**: ❤ 475 | 🔁 4 | 💬 279 | 📅 18 | 👁 73776
+**Engagement**: ❤ 479 | 🔁 4 | 💬 282 | 📅 18 | 👁 75340
 **Link**: https://x.com/thsottiaux/status/2129475413533655211
 **Original link**: https://x.com/aymanemsi/status/2129182865891987841
 
 **Time**: 15:04 Beijing (UTC+8) / 23:04 PST (Dec 5)
 **His words**: Huge!
 **Original post**: @athyuttamre — Dot calls now stay on top as you move around the app. Includes photo.
-**Engagement**: ❤ 223 | 🔁 1 | 💬 38 | 📅 4 | 👁 52228
+**Engagement**: ❤ 224 | 🔁 1 | 💬 40 | 📅 4 | 👁 53704
 **Link**: https://x.com/thsottiaux/status/2129471951475544275
 **Original link**: https://x.com/athyuttamre/status/2129353359924867162
 
 **Time**: 15:03 Beijing (UTC+8) / 23:03 PST (Dec 5)
 **His words**: ?
 **Original post**: @N1njaCodex — ChatGPT-6.3 Astra vs Claude Opus 5.6 comparison (same reference, same task). GPT-6.3 Astra took 15 minutes and $5.38; Opus 5.6 took 21 minutes and $7.98. Asks whose toy soldier looks closer to the reference. Includes video.
-**Engagement**: ❤ 5106 | 🔁 121 | 💬 273 | 📅 117 | 👁 354541
+**Engagement**: ❤ 5540 | 🔁 128 | 💬 285 | 📅 127 | 👁 419794
 **Link**: https://x.com/thsottiaux/status/2129471889466957865
 **Original link**: https://x.com/N1njaCodex/status/2129369655806713966
 
 ### Most recent original post
 **Time**: 13:11 Beijing (UTC+8) / 21:11 PST (Dec 3)
 **Content**: Actually, make it $1M. See you there.
-**Engagement**: ❤ 3174 | 🔁 98 | 💬 738 | 📅 482 | 👁 829909
+**Engagement**: ❤ 3194 | 🔁 98 | 💬 781 | 📅 483 | 👁 879310
 **Link**: https://x.com/thsottiaux/status/2128718792188703039
 
 Previous items remain available in the logs.
