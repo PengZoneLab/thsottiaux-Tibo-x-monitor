@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-07 16:06 Beijing time (UTC+8) / 00:06 PST (Dec 7)
+**Scan time**: 2026-12-07 17:03 Beijing time (UTC+8) / 01:03 PST (Dec 7)
 
 **New activity**: No
 
@@ -11,21 +11,21 @@ No new posts since the previous scan.
 **Time**: 15:42 Beijing (UTC+8) / 23:42 PST (Dec 5)
 **His words**: Hi
 **Original post**: @mark_k — Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 🌐 is growing like crazy. Invites people to leave a reply if they want in. Includes photo.
-**Engagement**: ❤ 193 | 🔁 0 | 💬 59 | 📅 2 | 👁 49818
+**Engagement**: ❤ 201 | 🔁 0 | 💬 63 | 📅 2 | 👁 52833
 **Link**: https://x.com/thsottiaux/status/2129481549313970616
 **Original link**: https://x.com/mark_k/status/2129148216545251702
 
 **Time**: 15:17 Beijing (UTC+8) / 23:17 PST (Dec 5)
 **His words**: What would you like the custom voice to be?
 **Original post**: @aymanemsi — Talking to my Dot is one of the best voice experiences I've had with an agent. Suggests a custom voice for the Dot would make it better. Includes photo.
-**Engagement**: ❤ 479 | 🔁 4 | 💬 282 | 📅 18 | 👁 75340
+**Engagement**: ❤ 489 | 🔁 4 | 💬 284 | 📅 18 | 👁 78231
 **Link**: https://x.com/thsottiaux/status/2129475413533655211
 **Original link**: https://x.com/aymanemsi/status/2129182865891987841
 
 **Time**: 15:04 Beijing (UTC+8) / 23:04 PST (Dec 5)
 **His words**: Huge!
 **Original post**: @athyuttamre — Dot calls now stay on top as you move around the app. Includes photo.
-**Engagement**: ❤ 224 | 🔁 1 | 💬 40 | 📅 4 | 👁 53704
+**Engagement**: ❤ 229 | 🔁 1 | 💬 40 | 📅 4 | 👁 57621
 **Link**: https://x.com/thsottiaux/status/2129471951475544275
 **Original link**: https://x.com/athyuttamre/status/2129353359924867162
 
