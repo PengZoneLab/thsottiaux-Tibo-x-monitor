@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-09 19:11 Beijing time (UTC+8) / 03:11 PST (Dec 9)
+**Scan time**: 2026-12-09 06:04 Beijing time (UTC+8) / 14:04 PST (Dec 8)
 
 **New activity**: No
 
@@ -9,7 +9,7 @@ No new posts since the previous scan.
 ### Most recent original post
 **Time**: 15:53 Beijing (UTC+8) / 23:53 PST (Dec 7)
 **Content**: Someone said "big" on slack, and I agree
-**Engagement**: ❤ 5907 | 🔁 146 | 💬 1462 | 📅 201 | 👁 991164
+**Engagement**: ❤ 5977 | 🔁 149 | 💬 1477 | 📅 203 | 👁 1008705
 **Link**: https://x.com/thsottiaux/status/2130209164953841732
 
 ### Most recent replies
@@ -17,7 +17,7 @@ No new posts since the previous scan.
 **Time**: 15:52 Beijing (UTC+8) / 23:52 PST (Dec 7)
 **His words**: No comment
 **Original post**: @rezoundous — "I'm currently routed to GPT-6.3 and ITS INSANE"
-**Engagement**: ❤ 2081 | 🔁 31 | 💬 114 | 📅 46 | 👁 185166
+**Engagement**: ❤ 2108 | 🔁 31 | 💬 115 | 📅 46 | 👁 188528
 **Link**: https://x.com/thsottiaux/status/2130208982250008624
 **Original link**: https://x.com/rezoundous/status/2130191394883219829
 
