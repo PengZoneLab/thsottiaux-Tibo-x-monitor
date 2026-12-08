@@ -1,13 +1,13 @@
 # Latest Scan
 
-**Scan time**: 2026-12-08 14:02 Beijing time (UTC+8) / 22:02 PST (Dec 7)
+**Scan time**: 2026-12-08 15:04 Beijing time (UTC+8) / 23:04 PST (Dec 7)
 
-**New activity**: Yes
+**New activity**: No
 
 ### Most recent original post
 **Time**: 13:53 Beijing (UTC+8) / 21:53 PST (Dec 7)
 **Content**: RT @sama: If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!
-**Engagement**: ❤ 0 | 🔁 816 | 💬 0 | 📅 0 | 👁 10736
+**Engagement**: ❤ 0 | 🔁 823 | 💬 0 | 📅 0 | 👁 16525
 **Link**: https://x.com/thsottiaux/status/2130179017429209463
 **Quoted link**: https://x.com/sama/status/2129644484980085159
 
@@ -16,14 +16,14 @@
 **Time**: 15:42 Beijing (UTC+8) / 23:42 PST (Dec 5)
 **His words**: Hi
 **Original post**: @mark_k — Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 𝕏 is growing like crazy. Invites people to leave a reply if they want in. Includes photo.
-**Engagement**: ❤ 211 | 🔁 0 | 💬 83 | 📅 3 | 👁 70888
+**Engagement**: ❤ 213 | 🔁 0 | 💬 84 | 📅 3 | 👁 72311
 **Link**: https://x.com/thsottiaux/status/2129481549313970616
 **Original link**: https://x.com/mark_k/status/2129148216545251702
 
 **Time**: 15:17 Beijing (UTC+8) / 23:17 PST (Dec 5)
 **His words**: What would you like the custom voice to be?
 **Original post**: @aymanemsi — Talking to my Dot is one of the best voice experiences I've had with an agent. Suggests a custom voice for the Dot would make it better. Includes photo.
-**Engagement**: ❤ 504 | 🔁 4 | 💬 295 | 📅 18 | 👁 88743
+**Engagement**: ❤ 504 | 🔁 4 | 💬 295 | 📅 18 | 👁 89404
 **Link**: https://x.com/thsottiaux/status/2129475413533655211
 **Original link**: https://x.com/aymanemsi/status/2129182865891987841
 
