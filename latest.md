@@ -1,45 +1,23 @@
 # Latest Scan
 
-**Scan time**: 2026-12-08 15:04 Beijing time (UTC+8) / 23:04 PST (Dec 7)
+**Scan time**: 2026-12-08 16:04 Beijing time (UTC+8) / 00:04 PST (Dec 8)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original post
-**Time**: 13:53 Beijing (UTC+8) / 21:53 PST (Dec 7)
-**Content**: RT @sama: If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!
-**Engagement**: ❤ 0 | 🔁 823 | 💬 0 | 📅 0 | 👁 16525
-**Link**: https://x.com/thsottiaux/status/2130179017429209463
-**Quoted link**: https://x.com/sama/status/2129644484980085159
+**Time**: 15:53 Beijing (UTC+8) / 23:53 PST (Dec 7)
+**Content**: Someone said "big" on slack, and I agree
+**Engagement**: ❤ 548 | 🔁 16 | 💬 307 | 📅 33 | 👁 43854
+**Link**: https://x.com/thsottiaux/status/2130209164953841732
 
-### Most recent replies (from Dec 6)
+### Most recent replies
 
-**Time**: 15:42 Beijing (UTC+8) / 23:42 PST (Dec 5)
-**His words**: Hi
-**Original post**: @mark_k — Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 𝕏 is growing like crazy. Invites people to leave a reply if they want in. Includes photo.
-**Engagement**: ❤ 213 | 🔁 0 | 💬 84 | 📅 3 | 👁 72311
-**Link**: https://x.com/thsottiaux/status/2129481549313970616
-**Original link**: https://x.com/mark_k/status/2129148216545251702
-
-**Time**: 15:17 Beijing (UTC+8) / 23:17 PST (Dec 5)
-**His words**: What would you like the custom voice to be?
-**Original post**: @aymanemsi — Talking to my Dot is one of the best voice experiences I've had with an agent. Suggests a custom voice for the Dot would make it better. Includes photo.
-**Engagement**: ❤ 504 | 🔁 4 | 💬 295 | 📅 18 | 👁 89404
-**Link**: https://x.com/thsottiaux/status/2129475413533655211
-**Original link**: https://x.com/aymanemsi/status/2129182865891987841
-
-**Time**: 15:04 Beijing (UTC+8) / 23:04 PST (Dec 5)
-**His words**: Huge!
-**Original post**: @athyuttamre — Dot calls now stay on top as you move around the app. Includes photo.
-**Engagement**: ❤ 256 | 🔁 1 | 💬 44 | 📅 4 | 👁 75078
-**Link**: https://x.com/thsottiaux/status/2129471951475544275
-**Original link**: https://x.com/athyuttamre/status/2129353359924867162
-
-**Time**: 15:03 Beijing (UTC+8) / 23:03 PST (Dec 5)
-**His words**: ?
-**Original post**: @N1njaCodex — ChatGPT-6.3 Astra vs Claude Opus 5.6 comparison (same reference, same task). GPT-6.3 Astra took 15 minutes and $5.38; Opus 5.6 took 21 minutes and $7.98. Asks whose toy soldier looks closer to the reference. Includes video.
-**Engagement**: ❤ 5949 | 🔁 129 | 💬 299 | 📅 135 | 👁 493587
-**Link**: https://x.com/thsottiaux/status/2129471889466957865
-**Original link**: https://x.com/N1njaCodex/status/2129369655806713966
+**Time**: 15:52 Beijing (UTC+8) / 23:52 PST (Dec 7)
+**His words**: No comment
+**Original post**: @rezoundous — "I'm currently routed to GPT-6.3 and ITS INSANE"
+**Engagement**: ❤ 118 | 🔁 5 | 💬 27 | 📅 4 | 👁 9048
+**Link**: https://x.com/thsottiaux/status/2130208982250008624
+**Original link**: https://x.com/rezoundous/status/2130191394883219829
 
 Previous items remain available in the logs.
 
