@@ -1,27 +1,27 @@
 # Latest Scan
 
-**Scan time**: 2026-12-09 23:05 Beijing time (UTC+8) / 07:05 PST (Dec 9)
+**Scan time**: 2026-12-10 00:04 Beijing time (UTC+8) / 08:04 PST (Dec 9)
 
 **New activity**: No
 
 ### Most recent original post
-**Time**: 06:48 Beijing (UTC+8) / 14:48 PST (Dec 8)
-**Content**: You've got dotmail (quoting @ChatGPT announcement: Your dot can now have its own email address. Email it a task, forward it a message, or cc it on a thread, and your dot can do the work and reply from its own email. Rolling out today for Pro and Business users, and in preview for Enterprise.)
-**Engagement**: ❤ 1838 | 🔁 81 | 💬 370 | 📅 233 | 👁 134386
-**Link**: https://x.com/thsottiaux/status/2130434334427644194
-**Quoted link**: https://x.com/ChatGPT/status/2130424188087533570
+**Time**: 15:53 Beijing (UTC+8) / 23:53 PST (Dec 7)
+**Content**: Someone said "big" on slack, and I agree
+**Engagement**: ❤ 6671 | 🔁 173 | 💬 1775 | 📅 241 | 👁 1352065
+**Link**: https://x.com/thsottiaux/status/2130209164953841732
 
 ### Most recent replies
 
 **Time**: 15:52 Beijing (UTC+8) / 23:52 PST (Dec 7)
 **His words**: No comment
 **Original post**: @rezoundous — "I'm currently routed to GPT-6.3 and ITS INSANE"
-**Engagement**: ❤ 2136 | 🔁 31 | 💬 115 | 📅 46 | 👁 195254
+**Engagement**: ❤ 2318 | 🔁 32 | 💬 125 | 📅 49 | 👁 253797
 **Link**: https://x.com/thsottiaux/status/2130208982250008624
 **Original link**: https://x.com/rezoundous/status/2130191394883219829
 
 Previous items remain available in the logs.
 
+Full record for Dec 10: [logs/2026-12-10.md](logs/2026-12-10.md).
 Full record for Dec 9: [logs/2026-12-09.md](logs/2026-12-09.md).
 Full record for Dec 8: [logs/2026-12-08.md](logs/2026-12-08.md).
 Full record for Dec 7: [logs/2026-12-07.md](logs/2026-12-07.md).
