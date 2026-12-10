@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-11 12:06 Beijing time (UTC+8) / 20:06 PST (Dec 10)
+**Scan time**: 2026-12-10 23:05 Beijing time (UTC+8) / 07:05 PST (Dec 10)
 
 **New activity**: No
 
@@ -9,7 +9,7 @@ No new posts since the previous scan.
 ### Most recent original post
 **Time**: 15:53 Beijing (UTC+8) / 23:53 PST (Dec 7)
 **Content**: Someone said "big" on slack, and I agree
-**Engagement**: ❤ 7003 | 🔁 184 | 💬 1980 | 📅 259 | 👁 1586171
+**Engagement**: ❤ 7009 | 🔁 185 | 💬 1990 | 📅 259 | 👁 1595226
 **Link**: https://x.com/thsottiaux/status/2130209164953841732
 
 ### Most recent replies
@@ -17,13 +17,12 @@ No new posts since the previous scan.
 **Time**: 13:01 Beijing (UTC+8) / 21:01 PST (Dec 9)
 **His words**: Welcome!!
 **Original post**: @utsav_sha — "Excited to share that I've joined @OpenAI's Security Products team to work on Daybreak! Please share feedback, I know there's a lot to do."
-**Engagement**: ❤ 292 | 🔁 0 | 💬 90 | 📅 6 | 👁 69667
+**Engagement**: ❤ 298 | 🔁 0 | 💬 92 | 📅 6 | 👁 74040
 **Link**: https://x.com/thsottiaux/status/2130890565025968208
 **Original link**: https://x.com/utsav_sha/status/2130747009770676616
 
 Previous items remain available in the logs.
 
-Full record for Dec 11: [logs/2026-12-11.md](logs/2026-12-11.md).
 Full record for Dec 10: [logs/2026-12-10.md](logs/2026-12-10.md).
 Full record for Dec 9: [logs/2026-12-09.md](logs/2026-12-09.md).
 Full record for Dec 8: [logs/2026-12-08.md](logs/2026-12-08.md).
