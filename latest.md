@@ -1,13 +1,15 @@
 # Latest Scan
 
-**Scan time**: 2026-12-10 13:02 Beijing time (UTC+8) / 21:02 PST (Dec 9)
+**Scan time**: 2026-12-10 14:03 Beijing time (UTC+8) / 22:03 PST (Dec 9)
 
-**New activity**: Yes
+**New activity**: No
+
+No new posts since the previous scan.
 
 ### Most recent original post
 **Time**: 15:53 Beijing (UTC+8) / 23:53 PST (Dec 7)
 **Content**: Someone said "big" on slack, and I agree
-**Engagement**: ❤ 6939 | 🔁 179 | 💬 1871 | 📅 253 | 👁 1489846
+**Engagement**: ❤ 6956 | 🔁 179 | 💬 1880 | 📅 254 | 👁 1501863
 **Link**: https://x.com/thsottiaux/status/2130209164953841732
 
 ### Most recent replies
@@ -15,7 +17,7 @@
 **Time**: 13:01 Beijing (UTC+8) / 21:01 PST (Dec 9)
 **His words**: Welcome!!
 **Original post**: @utsav_sha — "Excited to share that I've joined @OpenAI's Security Products team to work on Daybreak! Please share feedback, I know there's a lot to do."
-**Engagement**: ❤ 14 | 🔁 0 | 💬 3 | 📅 1 | 👁 1041
+**Engagement**: ❤ 150 | 🔁 0 | 💬 49 | 📅 4 | 👁 20417
 **Link**: https://x.com/thsottiaux/status/2130890565025968208
 **Original link**: https://x.com/utsav_sha/status/2130747009770676616
 
