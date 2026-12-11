@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-12 05:02 Beijing time (UTC+8) / 13:02 PST
+**Scan time**: 2026-12-12 06:04 Beijing time (UTC+8) / 14:04 PST
 
 **New activity**: Yes
 
@@ -12,7 +12,7 @@
 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
 
 Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
-**Engagement**: ❤ 766 | 🔁 52 | 💬 144 | 📅 48 | 👁 21.9K
+**Engagement**: ❤ 7000 | 🔁 359 | 💬 791 | 📅 547 | 👁 253.5K
 **Link**: https://x.com/thsottiaux/status/2131494304573215049
 
 **Time**: 04:50 Beijing (UTC+8) / 12:50 PST (Dec 11)
@@ -26,18 +26,46 @@ You can do pretty much anything with this model, I have been having way too much
 First, this is a very early concept for something much bigger I'm working on
 
 1/7
-**Engagement**: ❤ 865 | 🔁 38 | 💬 124 | 📅 122 | 👁 44.6K
+**Engagement**: ❤ 2444 | 🔁 97 | 💬 190 | 📅 471 | 👁 156.2K
 **Link**: https://x.com/thsottiaux/status/2131491903376175315
 **Quoted link**: https://x.com/davis7/status/2131482130106773628
 
 ### Most recent replies
 
-**Time**: 04:52 Beijing (UTC+8) / 12:52 PST (Dec 11)
-**His words**: The emperor has spoken
-**Original post**: @AcerFur — I am pleased with GPT-6.3 Astra :)
-**Engagement**: ❤ 48 | 🔁 1 | 💬 10 | 📅 2 | 👁 3.7K
-**Link**: https://x.com/thsottiaux/status/2131492392696250471
-**Original link**: https://x.com/AcerFur/status/2131486847188500715
+**Time**: 05:15 Beijing (UTC+8) / 13:15 PST (Dec 11)
+**His words**: Silly goose. Try it first. We also have 3X usage in the plans!
+**Original post**: @shownotover — 🚨 codex users!!!
+
+DO NOT USE GPT-6.3 ASTRA on $20 plan!!!
+
+I repeat!!
+
+DO NOT USE GPT-6.3 ASTRA!!
+
+It is 50% more token hungry than GPT-6.2 Astra
+
+you are gonna get way LESS usage
+
+Stick to GPT-6.2 Sol for now and wait for GPT-6.3 Sol
+**Engagement**: ❤ 963 | 🔁 11 | 💬 53 | 📅 21 | 👁 17.4K
+**Link**: https://x.com/thsottiaux/status/2131498097675243777
+**Original link**: https://x.com/shownotover/status/2131477888826548228
+
+**Time**: 05:13 Beijing (UTC+8) / 13:13 PST (Dec 11)
+**His words**: Deja Vu
+**Original post**: @vu0tran — I've been piloting Astra 6.3 for the past week. OAI cooked with this one!
+
+Astra 6.3 > Neon > Opus 5.5
+**Engagement**: ❤ 120 | 🔁 2 | 💬 7 | 📅 1 | 👁 8.7K
+**Link**: https://x.com/thsottiaux/status/2131497679494726013
+**Original link**: https://x.com/vu0tran/status/2131471943656513616
+
+**Time**: 05:11 Beijing (UTC+8) / 13:11 PST (Dec 11)
+**His words**: Model did pretty much everything for this release
+**Original post**: @Tuteth_ — Very cool - let me guess, you cooked this video in 6.3 too? (in Tibo's birthday/reset thread)
+**Engagement**: ❤ 207 | 🔁 1 | 💬 16 | 📅 2 | 👁 18.6K
+**Link**: https://x.com/thsottiaux/status/2131497046062571568
+**Original link**: https://x.com/Tuteth_/status/2131494824876576958
 
 Previous items remain available in the logs.
 
