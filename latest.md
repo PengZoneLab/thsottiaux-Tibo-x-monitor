@@ -1,10 +1,15 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 04:02 Beijing time (UTC+8) / 12:02 PST (Dec 12)
+**Scan time**: 2026-12-13 05:03 Beijing time (UTC+8) / 13:03 PST (Dec 12)
 
 **New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 05:01 Beijing (UTC+8) / 13:01 PST (Dec 12)
+**Content**: Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...
+**Engagement**: ❤ 148 | 🔁 3 | 💬 32 | 📅 23 | 👁 13.2K
+**Link**: https://x.com/thsottiaux/status/2131857045674680493
 
 **Time**: 02:12 Beijing (UTC+8) / 10:12 PST (Dec 12)
 **Content**: We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. 
@@ -13,28 +18,21 @@ Speeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on 
 **Engagement**: ❤ 7948 | 🔁 251 | 💬 910 | 📅 408 | 👁 318.3K
 **Link**: https://x.com/thsottiaux/status/2131814510151516209
 
-**Time**: 14:17 Beijing (UTC+8) / 22:17 PST (Dec 11)
-**Content**: GPT-6.3 Astra answers well to time-based constraints. 
-
-Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished".
-**Engagement**: ❤ 18709 | 🔁 738 | 💬 1241 | 📅 2334 | 👁 1.31M
-**Link**: https://x.com/thsottiaux/status/2131634402371518654
-
 ### Most recent replies
 
-**Time**: 04:00 Beijing (UTC+8) / 12:00 PST (Dec 12)
-**His words**: This was meant to be. DM
-**Original post**: @xQc — Hey I didn’t see your tweet yesterday but I was prompting a lot of garbage so it’s np. I’d like to do more elaborate things tomorrow, would you able to spend a minute to chat please?
-**Engagement**: ❤ 59 | 🔁 1 | 💬 4 | 📅 0 | 👁 2.2K
-**Link**: https://x.com/thsottiaux/status/2131841555300585796
-**Original link**: https://x.com/xQc/status/2131722100394393608
+**Time**: 04:55 Beijing (UTC+8) / 12:55 PST (Dec 12)
+**His words**: (image only — meme: "NOW SHOW THEM THE COST")
+**Original post**: @arena — GPT-6.3 Astra (Max) debuts at #2 on the Agent Arena Index, making @OpenAI the #2 lab just behind @AnthropicAI for real-world agentic long-horizon tasks.
+**Engagement**: ❤ 62 | 🔁 0 | 💬 10 | 📅 2 | 👁 1.6K
+**Link**: https://x.com/thsottiaux/status/2131855528116842838
+**Original link**: https://x.com/arena/status/2131851654983221346
 
-**Time**: 02:35 Beijing (UTC+8) / 10:35 PST (Dec 12)
-**His words**: Which reasoning effort are you using? Really recommend low or medium regardless.
-**Original post**: @ritu_twts — GPT-6.3 Astra is unusable on the $20 plan. Don't get me wrong, it's insanely good and I'm loving it, but the usage limits are frustrating. I gave it just 3 prompts on Medium and already hit the limit. I thought I could daily-drive it just like I did with Opus 5.5 and Gemini 4 Neon on the same plan. Unfortunately, that's not the case. How are the limits on the $100 Pro plan?
-**Engagement**: ❤ 793 | 🔁 5 | 💬 139 | 📅 37 | 👁 52.8K
-**Link**: https://x.com/thsottiaux/status/2131820210252587052
-**Original link**: https://x.com/ritu_twts/status/2131781771918549040
+**Time**: 04:52 Beijing (UTC+8) / 12:52 PST (Dec 12)
+**His words**: Get Daybreak access
+**Original post**: @PawelHuryn — After almost 24 hours of testing, I'm disappointed with Astra 6.3. It refused a read-only security audit before reading any files, unlike previous models.
+**Engagement**: ❤ 38 | 🔁 1 | 💬 10 | 📅 1 | 👁 2.9K
+**Link**: https://x.com/thsottiaux/status/2131854610096943282
+**Original link**: https://x.com/PawelHuryn/status/2131748119561814348
 
 Previous items remain available in the logs.
 
