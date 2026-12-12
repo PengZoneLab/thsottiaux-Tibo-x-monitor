@@ -1,1 +1,100 @@
-PLACEHOLDER
+# Latest Scan
+
+**Scan time**: 2026-12-12 13:02 Beijing time (UTC+8) / 21:02 PST
+
+**New activity**: Yes
+
+### Most recent original posts
+
+**Time**: 12:09 Beijing (UTC+8) / 20:09 PST (Dec 11)
+**Content**: Happy GPT-6.3 Astra day. Reset landed.
+**Quoted**: @thsottiaux — Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 
+  
+  Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
+  
+  Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
+**Engagement**: ❤ 4265 | 🔁 215 | 💬 800 | 📅 143 | 👁 177.6K
+**Link**: https://x.com/thsottiaux/status/2131602423676641488
+**Quoted link**: https://x.com/thsottiaux/status/2131494304573215049
+
+**Time**: 05:00 Beijing (UTC+8) / 13:00 PST (Dec 11)
+**Content**: Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀
+
+Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
+
+Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
+**Engagement**: ❤ 10683 | 🔁 559 | 💬 1114 | 📅 862 | 👁 527.3K
+**Link**: https://x.com/thsottiaux/status/2131494304573215049
+
+### Most recent replies
+
+**Time**: 12:20 Beijing (UTC+8) / 20:20 PST (Dec 11)
+**His words**: yw
+**Original post**: @agresorbtw — I am upgrading my Pro subscription to $200. Thanks @thsottiaux
+**Engagement**: ❤ 52 | 🔁 1 | 💬 14 | 📅 2 | 👁 12.6K
+**Link**: https://x.com/thsottiaux/status/2131605063332397160
+**Original link**: https://x.com/agresorbtw/status/2131603573549003202
+
+**Time**: 12:18 Beijing (UTC+8) / 20:18 PST (Dec 11)
+**His words**: Indeed it is SoTA, but do you notice anything else?
+**Original post**: @DanDr1s — GPT-6.3 Astra is the most overhyped launch of the year. OpenAI's brand-new model is only a few points ahead of Claude Fable 5.2 on benchmarks, which has been out for months. I've seen what Anthropic has coming next...
+**Engagement**: ❤ 906 | 🔁 23 | 💬 59 | 📅 40 | 👁 30.0K
+**Link**: https://x.com/thsottiaux/status/2131604665330745766
+**Original link**: https://x.com/DanDr1s/status/2131471559281820081
+
+**Time**: 10:32 Beijing (UTC+8) / 18:32 PST (Dec 11)
+**His words**: !!
+**Original post**: @keegabit — Built this using Astra 6.3 over the last 3 days
+
+we are so back
+**Engagement**: ❤ 88 | 🔁 1 | 💬 8 | 📅 2 | 👁 8.0K
+**Link**: https://x.com/thsottiaux/status/2131577990144569588
+**Original link**: https://x.com/keegabit/status/2131476754468397559
+
+Previous items remain available in the logs.
+
+Full record for Dec 12: [logs/2026-12-12.md](logs/2026-12-12.md).
+Full record for Dec 11: [logs/2026-12-11.md](logs/2026-12-11.md).
+Full record for Dec 10: [logs/2026-12-10.md](logs/2026-12-10.md).
+Full record for Dec 9: [logs/2026-12-09.md](logs/2026-12-09.md).
+Full record for Dec 8: [logs/2026-12-08.md](logs/2026-12-08.md).
+Full record for Dec 7: [logs/2026-12-07.md](logs/2026-12-07.md).
+Full record for Dec 6: [logs/2026-12-06.md](logs/2026-12-06.md).
+Full record for Dec 5: [logs/2026-12-05.md](logs/2026-12-05.md).
+Full record for Dec 4: [logs/2026-12-04.md](logs/2026-12-04.md).
+Full record for Dec 3: [logs/2026-12-03.md](logs/2026-12-03.md).
+Full record for Dec 2: [logs/2026-12-02.md](logs/2026-12-02.md).
+Full record for Dec 1: [logs/2026-12-01.md](logs/2026-12-01.md).
+Full record for Nov 30: [logs/2026-11-30.md](logs/2026-11-30.md).
+Full record for Nov 29: [logs/2026-11-29.md](logs/2026-11-29.md).
+Full record for Nov 28: [logs/2026-11-28.md](logs/2026-11-28.md).
+Full record for Nov 27: [logs/2026-11-27.md](logs/2026-11-27.md).
+Full record for Nov 26: [logs/2026-11-26.md](logs/2026-11-26.md).
+Full record for Nov 25: [logs/2026-11-25.md](logs/2026-11-25.md).
+Full record for Nov 24: [logs/2026-11-24.md](logs/2026-11-24.md).
+Full record for Nov 23: [logs/2026-11-23.md](logs/2026-11-23.md).
+Full record for Nov 22: [logs/2026-11-22.md](logs/2026-11-22.md).
+Full record for Nov 21: [logs/2026-11-21.md](logs/2026-11-21.md).
+Full record for Nov 20: [logs/2026-11-20.md](logs/2026-11-20.md).
+Full record for Nov 19: [logs/2026-11-19.md](logs/2026-11-19.md).
+Full record for Nov 18: [logs/2026-11-18.md](logs/2026-11-18.md).
+Full record for Nov 17: [logs/2026-11-17.md](logs/2026-11-17.md).
+Full record for Nov 16: [logs/2026-11-16.md](logs/2026-11-16.md).
+Full record for Nov 15: [logs/2026-11-15.md](logs/2026-11-15.md).
+Full record for Nov 14: [logs/2026-11-14.md](logs/2026-11-14.md).
+Full record for Nov 13: [logs/2026-11-13.md](logs/2026-11-13.md).
+Full record for Nov 12: [logs/2026-11-12.md](logs/2026-11-12.md).
+Full record for Nov 11: [logs/2026-11-11.md](logs/2026-11-11.md).
+Full record for Nov 10: [logs/2026-11-10.md](logs/2026-11-10.md).
+Full record for Nov 9: [logs/2026-11-09.md](logs/2026-11-09.md).
+Full record for Nov 8: [logs/2026-11-08.md](logs/2026-11-08.md).
+Full record for Nov 7: [logs/2026-11-07.md](logs/2026-11-07.md).
+Full record for Nov 6: [logs/2026-11-06.md](logs/2026-11-06.md).
+Full record for Nov 5: [logs/2026-11-05.md](logs/2026-11-05.md).
+Full record for Nov 4: [logs/2026-11-04.md](logs/2026-11-04.md).
+Full record for Nov 3: [logs/2026-11-03.md](logs/2026-11-03.md).
+Full record for Nov 2: [logs/2026-11-02.md](logs/2026-11-02.md).
+Full record for Nov 1: [logs/2026-11-01.md](logs/2026-11-01.md).
+Full record for Oct 31: [logs/2026-10-31.md](logs/2026-10-31.md).
+Full record for Oct 30: [logs/2026-10-30.md](logs/2026-10-30.md).
+Previous day full record: [logs/2026-10-29.md](logs/2026-10-29.md).
