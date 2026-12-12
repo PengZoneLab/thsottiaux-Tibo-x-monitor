@@ -1,8 +1,10 @@
 # Latest Scan
 
-**Scan time**: 2026-12-12 13:02 Beijing time (UTC+8) / 21:02 PST
+**Scan time**: 2026-12-12 14:03 Beijing time (UTC+8) / 22:03 PST (Dec 11)
 
-**New activity**: Yes
+**New activity**: No
+
+No new posts since the previous scan.
 
 ### Most recent original posts
 
@@ -13,7 +15,7 @@
   Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
   
   Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
-**Engagement**: ❤ 4265 | 🔁 215 | 💬 800 | 📅 143 | 👁 177.6K
+**Engagement**: ❤ 5717 | 🔁 270 | 💬 978 | 📅 206 | 👁 273.5K
 **Link**: https://x.com/thsottiaux/status/2131602423676641488
 **Quoted link**: https://x.com/thsottiaux/status/2131494304573215049
 
@@ -23,7 +25,7 @@
 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
 
 Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
-**Engagement**: ❤ 10683 | 🔁 559 | 💬 1114 | 📅 862 | 👁 527.3K
+**Engagement**: ❤ 16759 | 🔁 924 | 💬 1846 | 📅 1318 | 👁 1.4M
 **Link**: https://x.com/thsottiaux/status/2131494304573215049
 
 ### Most recent replies
@@ -31,14 +33,14 @@ Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
 **Time**: 12:20 Beijing (UTC+8) / 20:20 PST (Dec 11)
 **His words**: yw
 **Original post**: @agresorbtw — I am upgrading my Pro subscription to $200. Thanks @thsottiaux
-**Engagement**: ❤ 52 | 🔁 1 | 💬 14 | 📅 2 | 👁 12.6K
+**Engagement**: ❤ 76 | 🔁 1 | 💬 15 | 📅 2 | 👁 19.2K
 **Link**: https://x.com/thsottiaux/status/2131605063332397160
 **Original link**: https://x.com/agresorbtw/status/2131603573549003202
 
 **Time**: 12:18 Beijing (UTC+8) / 20:18 PST (Dec 11)
 **His words**: Indeed it is SoTA, but do you notice anything else?
 **Original post**: @DanDr1s — GPT-6.3 Astra is the most overhyped launch of the year. OpenAI's brand-new model is only a few points ahead of Claude Fable 5.2 on benchmarks, which has been out for months. I've seen what Anthropic has coming next...
-**Engagement**: ❤ 906 | 🔁 23 | 💬 59 | 📅 40 | 👁 30.0K
+**Engagement**: ❤ 2323 | 🔁 62 | 💬 115 | 📅 97 | 👁 71.0K
 **Link**: https://x.com/thsottiaux/status/2131604665330745766
 **Original link**: https://x.com/DanDr1s/status/2131471559281820081
 
@@ -47,7 +49,7 @@ Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
 **Original post**: @keegabit — Built this using Astra 6.3 over the last 3 days
 
 we are so back
-**Engagement**: ❤ 88 | 🔁 1 | 💬 8 | 📅 2 | 👁 8.0K
+**Engagement**: ❤ 109 | 🔁 2 | 💬 8 | 📅 2 | 👁 11.0K
 **Link**: https://x.com/thsottiaux/status/2131577990144569588
 **Original link**: https://x.com/keegabit/status/2131476754468397559
 
