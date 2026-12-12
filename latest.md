@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-12 11:02 Beijing time (UTC+8) / 19:02 PST
+**Scan time**: 2026-12-12 12:02 Beijing time (UTC+8) / 20:02 PST
 
-**New activity**: Two new replies
+**New activity**: No new posts
 
 ### Most recent original posts
 
@@ -37,7 +37,7 @@ First, this is a very early concept for something much bigger I'm working on
 **Original post**: @keegabit — Built this using Astra 6.3 over the last 3 days
 
 we are so back
-**Engagement**: ❤ 53 | 🔁 1 | 💬 7 | 📅 1 | 👁 4.6K
+**Engagement**: ❤ 88 | 🔁 1 | 💬 8 | 📅 2 | 👁 8.0K
 **Link**: https://x.com/thsottiaux/status/2131577990144569588
 **Original link**: https://x.com/keegabit/status/2131476754468397559
 
@@ -48,7 +48,7 @@ we are so back
 Sora has been discontinued; is OpenAI saying that Astra is good at using third-party AI video generators?
 
 Or using Blender / ThreeJS? How is it "making videos" in these demos?
-**Engagement**: ❤ 236 | 🔁 4 | 💬 17 | 📅 52 | 👁 13.9K
+**Engagement**: ❤ 556 | 🔁 17 | 💬 30 | 📅 136 | 👁 34.0K
 **Link**: https://x.com/thsottiaux/status/2131575519003165157
 **Original link**: https://x.com/BenjaminDEKR/status/2131494372478951808
 
@@ -61,7 +61,7 @@ GPT Astra 6.3 on low is cheaper than deepseek with reasoning off per task.
 Not only that but also miles ahead of deepseek Max effort.
 
 You can literally use Astra as a worker now
-**Engagement**: ❤ 899 | 🔁 20 | 💬 63 | 📅 29 | 👁 29.3K
+**Engagement**: ❤ 1069 | 🔁 23 | 💬 67 | 📅 36 | 👁 34.9K
 **Link**: https://x.com/thsottiaux/status/2131549443787001867
 **Original link**: https://x.com/Elshayib/status/2131492409678983341
 
