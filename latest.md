@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 14:02 Beijing time (UTC+8) / 22:02 PST (Dec 12)
+**Scan time**: 2026-12-13 15:03 Beijing time (UTC+8) / 23:03 PST (Dec 12)
 
 **New activity**: No
 
@@ -12,7 +12,7 @@ No new posts.
 **Content**: GPT-6.3 Astra answers well to time-based constraints. 
 
 Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished".
-**Engagement**: ❤ 16170 | 🔁 678 | 💬 1135 | 📅 2003 | 👁 1.01M
+**Engagement**: ❤ 16887 | 🔁 692 | 💬 1184 | 📅 2100 | 👁 1.09M
 **Link**: https://x.com/thsottiaux/status/2131634402371518654
 
 **Time**: 12:09 Beijing (UTC+8) / 20:09 PST (Dec 11)
@@ -31,7 +31,7 @@ Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, 
 **Time**: 16:36 Beijing (UTC+8) / 00:36 PST (Dec 12)
 **His words**: Agree. But also GPT-6.3 Astra
 **Original post**: @synthwavedd — OpenAI vagueposting culture needs to die. You're supposedly a trillion dollar+ company, stop spending day after day hyping up (a) nothingburgers or (b) things that aren't coming in the immediate future. Long past its expiry date and unserious
-**Engagement**: ❤ 649 | 🔁 5 | 💬 58 | 📅 8 | 👁 54.9K
+**Engagement**: ❤ 695 | 🔁 5 | 💬 61 | 📅 9 | 👁 59.9K
 **Link**: https://x.com/thsottiaux/status/2131669589620891663
 **Original link**: https://x.com/synthwavedd/status/2131126580499947562
 
@@ -40,7 +40,7 @@ Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, 
 **Original post**: @SimonHoiberg — Opus 5.5 can do this just as well (if not better) for half the price.
 
 I mean, good that OpenAI is catching up a bit too, but if this is all the new GPT-6.3 Astra does well, it's still super poor value for the money. (quoting @OpenAI announcement)
-**Engagement**: ❤ 1603 | 🔁 16 | 💬 50 | 📅 18 | 👁 52.1K
+**Engagement**: ❤ 1679 | 🔁 16 | 💬 54 | 📅 19 | 👁 55.3K
 **Link**: https://x.com/thsottiaux/status/2131633993280053410
 **Original link**: https://x.com/SimonHoiberg/status/2131541812833931458
 
