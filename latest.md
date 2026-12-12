@@ -1,24 +1,37 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 05:03 Beijing time (UTC+8) / 13:03 PST (Dec 12)
+**Scan time**: 2026-12-13 06:03 Beijing time (UTC+8) / 14:03 PST (Dec 12)
 
 **New activity**: Yes
 
 ### Most recent original posts
 
+**Time**: 05:50 Beijing (UTC+8) / 13:50 PST (Dec 12)
+**Content**: Speeds are back within target. Go wild.
+(Quoted his earlier post about adoption growth and temporary speed degradation on GPT-6.3 Astra.)
+**Engagement**: ❤ 1011 | 🔁 33 | 💬 153 | 📅 29 | 👁 35.4K
+**Link**: https://x.com/thsottiaux/status/2131869234397696476
+
 **Time**: 05:01 Beijing (UTC+8) / 13:01 PST (Dec 12)
 **Content**: Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...
-**Engagement**: ❤ 148 | 🔁 3 | 💬 32 | 📅 23 | 👁 13.2K
+**Engagement**: ❤ 2137 | 🔁 65 | 💬 528 | 📅 302 | 👁 145.3K
 **Link**: https://x.com/thsottiaux/status/2131857045674680493
 
 **Time**: 02:12 Beijing (UTC+8) / 10:12 PST (Dec 12)
 **Content**: We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. 
 
 Speeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.
-**Engagement**: ❤ 7948 | 🔁 251 | 💬 910 | 📅 408 | 👁 318.3K
+**Engagement**: ❤ 10445 | 🔁 331 | 💬 1030 | 📅 554 | 👁 493.8K
 **Link**: https://x.com/thsottiaux/status/2131814510151516209
 
 ### Most recent replies
+
+**Time**: 05:06 Beijing (UTC+8) / 13:06 PST (Dec 12)
+**His words**: 1h?
+**Original post**: @cbot_build — GPT 6.3 Astra is genuinely insane 😭 I made this in ~ 1 hour. The Siege of Carthage
+**Engagement**: ❤ 58 | 🔁 2 | 💬 5 | 📅 2 | 👁 5.8K
+**Link**: https://x.com/thsottiaux/status/2131858253449744552
+**Original link**: https://x.com/cbot_build/status/2131515350026260753
 
 **Time**: 04:55 Beijing (UTC+8) / 12:55 PST (Dec 12)
 **His words**: (image only — meme: "NOW SHOW THEM THE COST")
