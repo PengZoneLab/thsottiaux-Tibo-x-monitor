@@ -1,12 +1,19 @@
 # Latest Scan
 
-**Scan time**: 2026-12-12 14:03 Beijing time (UTC+8) / 22:03 PST (Dec 11)
+**Scan time**: 2026-12-12 15:03 Beijing time (UTC+8) / 23:03 PST (Dec 11)
 
-**New activity**: No
+**New activity**: Yes
 
-No new posts since the previous scan.
+One new original post and two new replies.
 
 ### Most recent original posts
+
+**Time**: 14:17 Beijing (UTC+8) / 22:17 PST (Dec 11)
+**Content**: GPT-6.3 Astra answers well to time-based constraints. 
+
+Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished".
+**Engagement**: ❤ 3627 | 🔁 202 | 💬 403 | 📅 442 | 👁 137.7K
+**Link**: https://x.com/thsottiaux/status/2131634402371518654
 
 **Time**: 12:09 Beijing (UTC+8) / 20:09 PST (Dec 11)
 **Content**: Happy GPT-6.3 Astra day. Reset landed.
@@ -15,43 +22,34 @@ No new posts since the previous scan.
   Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
   
   Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
-**Engagement**: ❤ 5717 | 🔁 270 | 💬 978 | 📅 206 | 👁 273.5K
+**Engagement**: ❤ 6504 | 🔁 302 | 💬 1060 | 📅 237 | 👁 352.4K
 **Link**: https://x.com/thsottiaux/status/2131602423676641488
 **Quoted link**: https://x.com/thsottiaux/status/2131494304573215049
 
-**Time**: 05:00 Beijing (UTC+8) / 13:00 PST (Dec 11)
-**Content**: Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀
-
-Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
-
-Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
-**Engagement**: ❤ 16759 | 🔁 924 | 💬 1846 | 📅 1318 | 👁 1.4M
-**Link**: https://x.com/thsottiaux/status/2131494304573215049
-
 ### Most recent replies
+
+**Time**: 14:15 Beijing (UTC+8) / 22:15 PST (Dec 11)
+**His words**: Gentlemen, run your benchmarks.
+**Original post**: @SimonHoiberg — Opus 5.5 can do this just as well (if not better) for half the price.
+
+I mean, good that OpenAI is catching up a bit too, but if this is all the new GPT-6.3 Astra does well, it's still super poor value for the money. (quoting @OpenAI announcement)
+**Engagement**: ❤ 266 | 🔁 3 | 💬 21 | 📅 5 | 👁 10.7K
+**Link**: https://x.com/thsottiaux/status/2131633993280053410
+**Original link**: https://x.com/SimonHoiberg/status/2131541812833931458
+
+**Time**: 14:05 Beijing (UTC+8) / 22:05 PST (Dec 11)
+**His words**: What's XQC
+**Original post**: @alexmichael — XQC EXPERIENCES HIS FIRST TIBO CODEX USAGE RESET (with video, quoting the Happy GPT-6.3 Astra day post)
+**Engagement**: ❤ 259 | 🔁 1 | 💬 44 | 📅 11 | 👁 18.9K
+**Link**: https://x.com/thsottiaux/status/2131631435949961222
+**Original link**: https://x.com/alexmichael/status/2131605833700266350
 
 **Time**: 12:20 Beijing (UTC+8) / 20:20 PST (Dec 11)
 **His words**: yw
 **Original post**: @agresorbtw — I am upgrading my Pro subscription to $200. Thanks @thsottiaux
-**Engagement**: ❤ 76 | 🔁 1 | 💬 15 | 📅 2 | 👁 19.2K
+**Engagement**: ❤ 86 | 🔁 1 | 💬 17 | 📅 2 | 👁 23.0K
 **Link**: https://x.com/thsottiaux/status/2131605063332397160
 **Original link**: https://x.com/agresorbtw/status/2131603573549003202
-
-**Time**: 12:18 Beijing (UTC+8) / 20:18 PST (Dec 11)
-**His words**: Indeed it is SoTA, but do you notice anything else?
-**Original post**: @DanDr1s — GPT-6.3 Astra is the most overhyped launch of the year. OpenAI's brand-new model is only a few points ahead of Claude Fable 5.2 on benchmarks, which has been out for months. I've seen what Anthropic has coming next...
-**Engagement**: ❤ 2323 | 🔁 62 | 💬 115 | 📅 97 | 👁 71.0K
-**Link**: https://x.com/thsottiaux/status/2131604665330745766
-**Original link**: https://x.com/DanDr1s/status/2131471559281820081
-
-**Time**: 10:32 Beijing (UTC+8) / 18:32 PST (Dec 11)
-**His words**: !!
-**Original post**: @keegabit — Built this using Astra 6.3 over the last 3 days
-
-we are so back
-**Engagement**: ❤ 109 | 🔁 2 | 💬 8 | 📅 2 | 👁 11.0K
-**Link**: https://x.com/thsottiaux/status/2131577990144569588
-**Original link**: https://x.com/keegabit/status/2131476754468397559
 
 Previous items remain available in the logs.
 
