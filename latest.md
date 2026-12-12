@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-12 10:03 Beijing time (UTC+8) / 18:03 PST
+**Scan time**: 2026-12-12 11:02 Beijing time (UTC+8) / 19:02 PST
 
-**New activity**: No new posts
+**New activity**: Two new replies
 
 ### Most recent original posts
 
@@ -32,6 +32,26 @@ First, this is a very early concept for something much bigger I'm working on
 
 ### Most recent replies
 
+**Time**: 10:32 Beijing (UTC+8) / 18:32 PST (Dec 11)
+**His words**: !!
+**Original post**: @keegabit — Built this using Astra 6.3 over the last 3 days
+
+we are so back
+**Engagement**: ❤ 53 | 🔁 1 | 💬 7 | 📅 1 | 👁 4.6K
+**Link**: https://x.com/thsottiaux/status/2131577990144569588
+**Original link**: https://x.com/keegabit/status/2131476754468397559
+
+**Time**: 10:23 Beijing (UTC+8) / 18:23 PST (Dec 11)
+**His words**: Any tool you give it. You can ask it to write everything in assembly, write its own engine in C++, use threejs or do everything using Blender or other animation tools. I was most impressed when asking it to work purely in C++ and write everything from scratch personally.
+**Original post**: @BenjaminDEKR — Astra 6.3 is repeatedly bragging about its "video creation" capabilities, but is vague on method.
+
+Sora has been discontinued; is OpenAI saying that Astra is good at using third-party AI video generators?
+
+Or using Blender / ThreeJS? How is it "making videos" in these demos?
+**Engagement**: ❤ 236 | 🔁 4 | 💬 17 | 📅 52 | 👁 13.9K
+**Link**: https://x.com/thsottiaux/status/2131575519003165157
+**Original link**: https://x.com/BenjaminDEKR/status/2131494372478951808
+
 **Time**: 08:39 Beijing (UTC+8) / 16:39 PST (Dec 11)
 **His words**: Efficient, smart, usable. Pick three.
 **Original post**: @Elshayib — Wait wait is this actually the case?
@@ -41,27 +61,9 @@ GPT Astra 6.3 on low is cheaper than deepseek with reasoning off per task.
 Not only that but also miles ahead of deepseek Max effort.
 
 You can literally use Astra as a worker now
-**Engagement**: ❤ 697 | 🔁 17 | 💬 56 | 📅 26 | 👁 23.8K
+**Engagement**: ❤ 899 | 🔁 20 | 💬 63 | 📅 29 | 👁 29.3K
 **Link**: https://x.com/thsottiaux/status/2131549443787001867
 **Original link**: https://x.com/Elshayib/status/2131492409678983341
-
-**Time**: 08:38 Beijing (UTC+8) / 16:38 PST (Dec 11)
-**His words**: Only one way to find out
-**Original post**: @martyamark — ive been claude-maxing and literally only using opus for everything.
-
-starting to feel fomo.
-
-be honest, is neon / astra that much better than opus?
-**Engagement**: ❤ 205 | 🔁 4 | 💬 13 | 📅 2 | 👁 10.7K
-**Link**: https://x.com/thsottiaux/status/2131549316649214340
-**Original link**: https://x.com/martyamark/status/2131488519465914827
-
-**Time**: 08:22 Beijing (UTC+8) / 16:22 PST (Dec 11)
-**His words**: Not the tweet we expected, but the tweet we deserved
-**Original post**: @clavicular — Can confirm 6.3 is an amazing model. Well done OpenAI.
-**Engagement**: ❤ 446 | 🔁 6 | 💬 43 | 📅 7 | 👁 19.7K
-**Link**: https://x.com/thsottiaux/status/2131545206873030812
-**Original link**: https://x.com/clavicular/status/2131498515415355899
 
 Previous items remain available in the logs.
 
