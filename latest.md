@@ -1,10 +1,10 @@
 # Latest Scan
 
-**Scan time**: 2026-12-12 15:03 Beijing time (UTC+8) / 23:03 PST (Dec 11)
+**Scan time**: 2026-12-12 16:03 Beijing time (UTC+8) / 00:03 PST (Dec 12)
 
-**New activity**: Yes
+**New activity**: No
 
-One new original post and two new replies.
+No new posts.
 
 ### Most recent original posts
 
@@ -12,7 +12,7 @@ One new original post and two new replies.
 **Content**: GPT-6.3 Astra answers well to time-based constraints. 
 
 Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished".
-**Engagement**: ❤ 3627 | 🔁 202 | 💬 403 | 📅 442 | 👁 137.7K
+**Engagement**: ❤ 6409 | 🔁 328 | 💬 572 | 📅 815 | 👁 275.1K
 **Link**: https://x.com/thsottiaux/status/2131634402371518654
 
 **Time**: 12:09 Beijing (UTC+8) / 20:09 PST (Dec 11)
@@ -22,7 +22,7 @@ Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, 
   Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
   
   Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
-**Engagement**: ❤ 6504 | 🔁 302 | 💬 1060 | 📅 237 | 👁 352.4K
+**Engagement**: ❤ 7022 | 🔁 319 | 💬 1090 | 📅 256 | 👁 409.3K
 **Link**: https://x.com/thsottiaux/status/2131602423676641488
 **Quoted link**: https://x.com/thsottiaux/status/2131494304573215049
 
@@ -33,21 +33,21 @@ Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, 
 **Original post**: @SimonHoiberg — Opus 5.5 can do this just as well (if not better) for half the price.
 
 I mean, good that OpenAI is catching up a bit too, but if this is all the new GPT-6.3 Astra does well, it's still super poor value for the money. (quoting @OpenAI announcement)
-**Engagement**: ❤ 266 | 🔁 3 | 💬 21 | 📅 5 | 👁 10.7K
+**Engagement**: ❤ 537 | 🔁 6 | 💬 29 | 📅 7 | 👁 18.1K
 **Link**: https://x.com/thsottiaux/status/2131633993280053410
 **Original link**: https://x.com/SimonHoiberg/status/2131541812833931458
 
 **Time**: 14:05 Beijing (UTC+8) / 22:05 PST (Dec 11)
 **His words**: What's XQC
 **Original post**: @alexmichael — XQC EXPERIENCES HIS FIRST TIBO CODEX USAGE RESET (with video, quoting the Happy GPT-6.3 Astra day post)
-**Engagement**: ❤ 259 | 🔁 1 | 💬 44 | 📅 11 | 👁 18.9K
+**Engagement**: ❤ 565 | 🔁 5 | 💬 57 | 📅 19 | 👁 35.5K
 **Link**: https://x.com/thsottiaux/status/2131631435949961222
 **Original link**: https://x.com/alexmichael/status/2131605833700266350
 
 **Time**: 12:20 Beijing (UTC+8) / 20:20 PST (Dec 11)
 **His words**: yw
 **Original post**: @agresorbtw — I am upgrading my Pro subscription to $200. Thanks @thsottiaux
-**Engagement**: ❤ 86 | 🔁 1 | 💬 17 | 📅 2 | 👁 23.0K
+**Engagement**: ❤ 99 | 🔁 1 | 💬 17 | 📅 2 | 👁 25.3K
 **Link**: https://x.com/thsottiaux/status/2131605063332397160
 **Original link**: https://x.com/agresorbtw/status/2131603573549003202
 
