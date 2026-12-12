@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-12 07:02 Beijing time (UTC+8) / 15:02 PST
+**Scan time**: 2026-12-12 08:04 Beijing time (UTC+8) / 16:04 PST
 
 **New activity**: No
 
@@ -12,7 +12,7 @@
 Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
 
 Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
-**Engagement**: ❤ 7000 | 🔁 359 | 💬 791 | 📅 547 | 👁 253.5K
+**Engagement**: ❤ 10683 | 🔁 559 | 💬 1114 | 📅 862 | 👁 527.3K
 **Link**: https://x.com/thsottiaux/status/2131494304573215049
 
 **Time**: 04:50 Beijing (UTC+8) / 12:50 PST (Dec 11)
@@ -47,7 +47,7 @@ It is 50% more token hungry than GPT-6.2 Astra
 you are gonna get way LESS usage
 
 Stick to GPT-6.2 Sol for now and wait for GPT-6.3 Sol
-**Engagement**: ❤ 2088 | 🔁 24 | 💬 100 | 📅 36 | 👁 42.2K
+**Engagement**: ❤ 2783 | 🔁 29 | 💬 119 | 📅 53 | 👁 66.7K
 **Link**: https://x.com/thsottiaux/status/2131498097675243777
 **Original link**: https://x.com/shownotover/status/2131477888826548228
 
@@ -56,14 +56,14 @@ Stick to GPT-6.2 Sol for now and wait for GPT-6.3 Sol
 **Original post**: @vu0tran — I've been piloting Astra 6.3 for the past week. OAI cooked with this one!
 
 Astra 6.3 > Neon > Opus 5.5
-**Engagement**: ❤ 160 | 🔁 2 | 💬 7 | 📅 1 | 👁 11.8K
+**Engagement**: ❤ 191 | 🔁 2 | 💬 9 | 📅 1 | 👁 14.4K
 **Link**: https://x.com/thsottiaux/status/2131497679494726013
 **Original link**: https://x.com/vu0tran/status/2131471943656513616
 
 **Time**: 05:11 Beijing (UTC+8) / 13:11 PST (Dec 11)
 **His words**: Model did pretty much everything for this release
 **Original post**: @Tuteth_ — Very cool - let me guess, you cooked this video in 6.3 too? (in Tibo's birthday/reset thread)
-**Engagement**: ❤ 317 | 🔁 2 | 💬 19 | 📅 3 | 👁 31.0K
+**Engagement**: ❤ 372 | 🔁 2 | 💬 21 | 📅 5 | 👁 45.6K
 **Link**: https://x.com/thsottiaux/status/2131497046062571568
 **Original link**: https://x.com/Tuteth_/status/2131494824876576958
 
