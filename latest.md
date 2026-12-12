@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-12 08:04 Beijing time (UTC+8) / 16:04 PST
+**Scan time**: 2026-12-12 09:04 Beijing time (UTC+8) / 17:04 PST
 
-**New activity**: No
+**New activity**: Yes (3 new replies)
 
 ### Most recent original posts
 
@@ -32,40 +32,36 @@ First, this is a very early concept for something much bigger I'm working on
 
 ### Most recent replies
 
-**Time**: 05:15 Beijing (UTC+8) / 13:15 PST (Dec 11)
-**His words**: Silly goose. Try it first. We also have 3X usage in the plans!
-**Original post**: @shownotover — 🚨 codex users!!!
+**Time**: 08:39 Beijing (UTC+8) / 16:39 PST (Dec 11)
+**His words**: Efficient, smart, usable. Pick three.
+**Original post**: @Elshayib — Wait wait is this actually the case?
 
-DO NOT USE GPT-6.3 ASTRA on $20 plan!!!
+GPT Astra 6.3 on low is cheaper than deepseek with reasoning off per task.
 
-I repeat!!
+Not only that but also miles ahead of deepseek Max effort.
 
-DO NOT USE GPT-6.3 ASTRA!!
+You can literally use Astra as a worker now
+**Engagement**: ❤ 326 | 🔁 11 | 💬 36 | 📅 16 | 👁 13.1K
+**Link**: https://x.com/thsottiaux/status/2131549443787001867
+**Original link**: https://x.com/Elshayib/status/2131492409678983341
 
-It is 50% more token hungry than GPT-6.2 Astra
+**Time**: 08:38 Beijing (UTC+8) / 16:38 PST (Dec 11)
+**His words**: Only one way to find out
+**Original post**: @martyamark — ive been claude-maxing and literally only using opus for everything.
 
-you are gonna get way LESS usage
+starting to feel fomo.
 
-Stick to GPT-6.2 Sol for now and wait for GPT-6.3 Sol
-**Engagement**: ❤ 2783 | 🔁 29 | 💬 119 | 📅 53 | 👁 66.7K
-**Link**: https://x.com/thsottiaux/status/2131498097675243777
-**Original link**: https://x.com/shownotover/status/2131477888826548228
+be honest, is neon / astra that much better than opus?
+**Engagement**: ❤ 100 | 🔁 1 | 💬 10 | 📅 0 | 👁 5.3K
+**Link**: https://x.com/thsottiaux/status/2131549316649214340
+**Original link**: https://x.com/martyamark/status/2131488519465914827
 
-**Time**: 05:13 Beijing (UTC+8) / 13:13 PST (Dec 11)
-**His words**: Deja Vu
-**Original post**: @vu0tran — I've been piloting Astra 6.3 for the past week. OAI cooked with this one!
-
-Astra 6.3 > Neon > Opus 5.5
-**Engagement**: ❤ 191 | 🔁 2 | 💬 9 | 📅 1 | 👁 14.4K
-**Link**: https://x.com/thsottiaux/status/2131497679494726013
-**Original link**: https://x.com/vu0tran/status/2131471943656513616
-
-**Time**: 05:11 Beijing (UTC+8) / 13:11 PST (Dec 11)
-**His words**: Model did pretty much everything for this release
-**Original post**: @Tuteth_ — Very cool - let me guess, you cooked this video in 6.3 too? (in Tibo's birthday/reset thread)
-**Engagement**: ❤ 372 | 🔁 2 | 💬 21 | 📅 5 | 👁 45.6K
-**Link**: https://x.com/thsottiaux/status/2131497046062571568
-**Original link**: https://x.com/Tuteth_/status/2131494824876576958
+**Time**: 08:22 Beijing (UTC+8) / 16:22 PST (Dec 11)
+**His words**: Not the tweet we expected, but the tweet we deserved
+**Original post**: @clavicular — Can confirm 6.3 is an amazing model. Well done OpenAI.
+**Engagement**: ❤ 251 | 🔁 3 | 💬 30 | 📅 5 | 👁 10.7K
+**Link**: https://x.com/thsottiaux/status/2131545206873030812
+**Original link**: https://x.com/clavicular/status/2131498515415355899
 
 Previous items remain available in the logs.
 
