@@ -1,18 +1,23 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 16:02 Beijing time (UTC+8) / 00:02 PST (Dec 13)
+**Scan time**: 2026-12-13 17:05 Beijing time (UTC+8) / 01:05 PST (Dec 13)
 
-**New activity**: No
-
-No new posts.
+**New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 02:12 Beijing (UTC+8) / 10:12 PST (Dec 12)
+**Content**: We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. 
+
+Speeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.
+**Engagement**: ❤ 5265 | 🔁 171 | 💬 715 | 📅 261 | 👁 181.2K
+**Link**: https://x.com/thsottiaux/status/2131814510151516209
 
 **Time**: 14:17 Beijing (UTC+8) / 22:17 PST (Dec 11)
 **Content**: GPT-6.3 Astra answers well to time-based constraints. 
 
 Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished".
-**Engagement**: ❤ 17580 | 🔁 709 | 💬 1216 | 📅 2186 | 👁 1.16M
+**Engagement**: ❤ 18270 | 🔁 726 | 💬 1234 | 📅 2283 | 👁 1.25M
 **Link**: https://x.com/thsottiaux/status/2131634402371518654
 
 **Time**: 12:09 Beijing (UTC+8) / 20:09 PST (Dec 11)
@@ -22,16 +27,23 @@ Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, 
   Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.
   
   Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.
-**Engagement**: ❤ 9627 | 🔁 390 | 💬 1245 | 📅 355 | 👁 765.4K
+**Engagement**: ❤ 9748 | 🔁 391 | 💬 1246 | 📅 359 | 👁 792.9K
 **Link**: https://x.com/thsottiaux/status/2131602423676641488
 **Quoted link**: https://x.com/thsottiaux/status/2131494304573215049
 
 ### Most recent replies
 
+**Time**: 02:35 Beijing (UTC+8) / 10:35 PST (Dec 12)
+**His words**: Which reasoning effort are you using? Really recommend low or medium regardless.
+**Original post**: @ritu_twts — GPT-6.3 Astra is unusable on the $20 plan. Don't get me wrong, it's insanely good and I'm loving it, but the usage limits are frustrating. I gave it just 3 prompts on Medium and already hit the limit. I thought I could daily-drive it just like I did with Opus 5.5 and Gemini 4 Neon on the same plan. Unfortunately, that's not the case. How are the limits on the $100 Pro plan?
+**Engagement**: ❤ 300 | 🔁 2 | 💬 67 | 📅 14 | 👁 17.8K
+**Link**: https://x.com/thsottiaux/status/2131820210252587052
+**Original link**: https://x.com/ritu_twts/status/2131781771918549040
+
 **Time**: 16:36 Beijing (UTC+8) / 00:36 PST (Dec 12)
 **His words**: Agree. But also GPT-6.3 Astra
 **Original post**: @synthwavedd — OpenAI vagueposting culture needs to die. You're supposedly a trillion dollar+ company, stop spending day after day hyping up (a) nothingburgers or (b) things that aren't coming in the immediate future. Long past its expiry date and unserious
-**Engagement**: ❤ 728 | 🔁 6 | 💬 63 | 📅 9 | 👁 63.6K
+**Engagement**: ❤ 761 | 🔁 6 | 💬 64 | 📅 9 | 👁 67.4K
 **Link**: https://x.com/thsottiaux/status/2131669589620891663
 **Original link**: https://x.com/synthwavedd/status/2131126580499947562
 
@@ -40,16 +52,9 @@ Try telling it "Quick, I need this in 2 mins" or "You can take 20 mins on this, 
 **Original post**: @SimonHoiberg — Opus 5.5 can do this just as well (if not better) for half the price.
 
 I mean, good that OpenAI is catching up a bit too, but if this is all the new GPT-6.3 Astra does well, it's still super poor value for the money. (quoting @OpenAI announcement)
-**Engagement**: ❤ 1740 | 🔁 18 | 💬 54 | 📅 19 | 👁 57.8K
+**Engagement**: ❤ 1805 | 🔁 18 | 💬 54 | 📅 20 | 👁 60.6K
 **Link**: https://x.com/thsottiaux/status/2131633993280053410
 **Original link**: https://x.com/SimonHoiberg/status/2131541812833931458
-
-**Time**: 14:05 Beijing (UTC+8) / 22:05 PST (Dec 11)
-**His words**: What's XQC
-**Original post**: @alexmichael — XQC EXPERIENCES HIS FIRST TIBO CODEX USAGE RESET (with video, quoting the Happy GPT-6.3 Astra day post)
-**Engagement**: ❤ 2931 | 🔁 29 | 💬 101 | 📅 73 | 👁 189.4K
-**Link**: https://x.com/thsottiaux/status/2131631435949961222
-**Original link**: https://x.com/alexmichael/status/2131605833700266350
 
 Previous items remain available in the logs.
 
