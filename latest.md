@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-12 09:04 Beijing time (UTC+8) / 17:04 PST
+**Scan time**: 2026-12-12 10:03 Beijing time (UTC+8) / 18:03 PST
 
-**New activity**: Yes (3 new replies)
+**New activity**: No new posts
 
 ### Most recent original posts
 
@@ -41,7 +41,7 @@ GPT Astra 6.3 on low is cheaper than deepseek with reasoning off per task.
 Not only that but also miles ahead of deepseek Max effort.
 
 You can literally use Astra as a worker now
-**Engagement**: ❤ 326 | 🔁 11 | 💬 36 | 📅 16 | 👁 13.1K
+**Engagement**: ❤ 697 | 🔁 17 | 💬 56 | 📅 26 | 👁 23.8K
 **Link**: https://x.com/thsottiaux/status/2131549443787001867
 **Original link**: https://x.com/Elshayib/status/2131492409678983341
 
@@ -52,14 +52,14 @@ You can literally use Astra as a worker now
 starting to feel fomo.
 
 be honest, is neon / astra that much better than opus?
-**Engagement**: ❤ 100 | 🔁 1 | 💬 10 | 📅 0 | 👁 5.3K
+**Engagement**: ❤ 205 | 🔁 4 | 💬 13 | 📅 2 | 👁 10.7K
 **Link**: https://x.com/thsottiaux/status/2131549316649214340
 **Original link**: https://x.com/martyamark/status/2131488519465914827
 
 **Time**: 08:22 Beijing (UTC+8) / 16:22 PST (Dec 11)
 **His words**: Not the tweet we expected, but the tweet we deserved
 **Original post**: @clavicular — Can confirm 6.3 is an amazing model. Well done OpenAI.
-**Engagement**: ❤ 251 | 🔁 3 | 💬 30 | 📅 5 | 👁 10.7K
+**Engagement**: ❤ 446 | 🔁 6 | 💬 43 | 📅 7 | 👁 19.7K
 **Link**: https://x.com/thsottiaux/status/2131545206873030812
 **Original link**: https://x.com/clavicular/status/2131498515415355899
 
