@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 23:05 Beijing time (UTC+8) / 07:05 PST
+**Scan time**: 2026-12-14 00:04 Beijing time (UTC+8) / 08:04 PST
 
 **New activity**: No
 
@@ -12,7 +12,7 @@ No new posts.
 **Content**: If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.
 
 I have 500 codes to hand out.
-**Engagement**: ❤ 19781 | 🔁 926 | 💬 11139 | 📅 2056 | 👁 2.22M
+**Engagement**: ❤ 20625 | 🔁 966 | 💬 11679 | 📅 2142 | 👁 2.44M
 **Link**: https://x.com/thsottiaux/status/2131982894872789205
 
 **Time**: 10:51 Beijing (UTC+8) / 18:51 PST (Dec 12)
@@ -34,19 +34,20 @@ I have 500 codes to hand out.
 **Time**: 13:18 Beijing (UTC+8) / 21:18 PST (Dec 12)
 **His words**: The 3X is permanent on GPT-6.3 Astra.
 **Original post**: @kimmonismus — Really hoping we get to keep the generous limits on 6.3 Astra. It feels like a superpower that barely runs out.
-**Engagement**: ❤ 10794 | 🔁 470 | 💬 578 | 📅 435 | 👁 474K
+**Engagement**: ❤ 11408 | 🔁 489 | 💬 600 | 📅 457 | 👁 520K
 **Link**: https://x.com/thsottiaux/status/2131981965352116608
 **Original link**: https://x.com/kimmonismus/status/2131873646918750486
 
 **Time**: 12:58 Beijing (UTC+8) / 20:58 PST (Dec 12)
 **His words**: $
 **Original post**: @nevrekaraishwa2 — I have to cancel my claude subscription asap 😭
-**Engagement**: ❤ 400 | 🔁 0 | 💬 20 | 📅 8 | 👁 22.1K
+**Engagement**: ❤ 435 | 🔁 0 | 💬 21 | 📅 8 | 👁 23.9K
 **Link**: https://x.com/thsottiaux/status/2131976928626381096
 **Original link**: https://x.com/nevrekaraishwa2/status/2131706254959792629
 
 Previous items remain available in the logs.
 
+Full record for Dec 14: [logs/2026-12-14.md](logs/2026-12-14.md).
 Full record for Dec 13: [logs/2026-12-13.md](logs/2026-12-13.md).
 Full record for Dec 12: [logs/2026-12-12.md](logs/2026-12-12.md).
 Full record for Dec 11: [logs/2026-12-11.md](logs/2026-12-11.md).
