@@ -1,10 +1,10 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 14:03 Beijing time (UTC+8) / 22:03 PST (Dec 12)
+**Scan time**: 2026-12-13 15:03 Beijing time (UTC+8) / 23:03 PST (Dec 12)
 
-**New activity**: Yes
+**New activity**: No
 
-New original post and new reply detected.
+No new posts.
 
 ### Most recent original posts
 
@@ -12,12 +12,12 @@ New original post and new reply detected.
 **Content**: If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.
 
 I have 500 codes to hand out.
-**Engagement**: ❤ 4013 | 🔁 248 | 💬 2790 | 📅 351 | 👁 201.9K
+**Engagement**: ❤ 8315 | 🔁 451 | 💬 5112 | 📅 801 | 👁 553.3K
 **Link**: https://x.com/thsottiaux/status/2131982894872789205
 
 **Time**: 10:51 Beijing (UTC+8) / 18:51 PST (Dec 12)
 **Content**: RT @DeryaTR_: GPT-6.3 Astra created what I believe is the most complex immune cell signaling simulator ever built! I feel this is my first truly research-grade simulation & I'm now convinced that I will be able to build an entire virtual immune cell with 6.3! This model is unbelievably good!
-**Engagement**: ❤ 0 | 🔁 224 | 💬 0 | 📅 0 | 👁 24.2K
+**Engagement**: ❤ 0 | 🔁 228 | 💬 0 | 📅 0 | 👁 25.6K
 **Link**: https://x.com/thsottiaux/status/2131945160154272247
 **Original link**: https://x.com/DeryaTR_/status/2131507984966504682
 
@@ -26,7 +26,7 @@ I have 500 codes to hand out.
 
 "Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already."
 (Quoted his earlier post inviting non-visual novel results with GPT-6.3 Astra. Includes video.)
-**Engagement**: ❤ 1521 | 🔁 106 | 💬 243 | 📅 557 | 👁 183.8K
+**Engagement**: ❤ 1655 | 🔁 118 | 💬 247 | 📅 616 | 👁 219.9K
 **Link**: https://x.com/thsottiaux/status/2131944016975696273
 
 ### Most recent replies
@@ -34,14 +34,14 @@ I have 500 codes to hand out.
 **Time**: 13:18 Beijing (UTC+8) / 21:18 PST (Dec 12)
 **His words**: The 3X is permanent on GPT-6.3 Astra.
 **Original post**: @kimmonismus — Really hoping we get to keep the generous limits on 6.3 Astra. It feels like a superpower that barely runs out.
-**Engagement**: ❤ 1697 | 🔁 90 | 💬 150 | 📅 71 | 👁 37.8K
+**Engagement**: ❤ 3462 | 🔁 179 | 💬 257 | 📅 156 | 👁 91.7K
 **Link**: https://x.com/thsottiaux/status/2131981965352116608
 **Original link**: https://x.com/kimmonismus/status/2131873646918750486
 
 **Time**: 12:58 Beijing (UTC+8) / 20:58 PST (Dec 12)
 **His words**: $
 **Original post**: @nevrekaraishwa2 — I have to cancel my claude subscription asap 😭
-**Engagement**: ❤ 146 | 🔁 0 | 💬 14 | 📅 2 | 👁 7.7K
+**Engagement**: ❤ 178 | 🔁 0 | 💬 16 | 📅 2 | 👁 9.9K
 **Link**: https://x.com/thsottiaux/status/2131976928626381096
 **Original link**: https://x.com/nevrekaraishwa2/status/2131706254959792629
 
