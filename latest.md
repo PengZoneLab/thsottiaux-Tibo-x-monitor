@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 09:03 Beijing time (UTC+8) / 17:03 PST (Dec 12)
+**Scan time**: 2026-12-13 10:03 Beijing time (UTC+8) / 18:03 PST (Dec 12)
 
 **New activity**: No
 
@@ -11,7 +11,7 @@ No new posts since the previous scan.
 **Time**: 05:50 Beijing (UTC+8) / 13:50 PST (Dec 12)
 **Content**: Speeds are back within target. Go wild.
 (Quoted his earlier post about adoption growth and temporary speed degradation on GPT-6.3 Astra.)
-**Engagement**: ❤ 3926 | 🔁 101 | 💬 398 | 📅 121 | 👁 180.5K
+**Engagement**: ❤ 4355 | 🔁 113 | 💬 439 | 📅 134 | 👁 217K
 **Link**: https://x.com/thsottiaux/status/2131869234397696476
 
 **Time**: 05:01 Beijing (UTC+8) / 13:01 PST (Dec 12)
@@ -30,14 +30,14 @@ No new posts since the previous scan.
 **Time**: 07:31 Beijing (UTC+8) / 15:31 PST (Dec 12)
 **His words**: Oh no
 **Original post**: @ajambrosino — I’m sort of wondering if the ChatGPT app should itself be an immersive 3D game
-**Engagement**: ❤ 97 | 🔁 1 | 💬 21 | 📅 2 | 👁 9.7K
+**Engagement**: ❤ 122 | 🔁 2 | 💬 21 | 📅 2 | 👁 12.9K
 **Link**: https://x.com/thsottiaux/status/2131894742476890201
 **Original link**: https://x.com/ajambrosino/status/2131860010154230146
 
 **Time**: 05:06 Beijing (UTC+8) / 13:06 PST (Dec 12)
 **His words**: 1h?
 **Original post**: @cbot_build — GPT 6.3 Astra is genuinely insane 😭 I made this in ~ 1 hour. The Siege of Carthage
-**Engagement**: ❤ 117 | 🔁 3 | 💬 12 | 📅 3 | 👁 19.2K
+**Engagement**: ❤ 135 | 🔁 3 | 💬 12 | 📅 5 | 👁 22.5K
 **Link**: https://x.com/thsottiaux/status/2131858253449744552
 **Original link**: https://x.com/cbot_build/status/2131515350026260753
 
