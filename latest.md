@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 07:03 Beijing time (UTC+8) / 15:03 PST (Dec 12)
+**Scan time**: 2026-12-13 22:03 Beijing time (UTC+8) / 06:03 PST (Dec 13)
 
 **New activity**: Yes
 
@@ -9,49 +9,49 @@
 **Time**: 05:50 Beijing (UTC+8) / 13:50 PST (Dec 12)
 **Content**: Speeds are back within target. Go wild.
 (Quoted his earlier post about adoption growth and temporary speed degradation on GPT-6.3 Astra.)
-**Engagement**: ❤ 2599 | 🔁 61 | 💬 278 | 📅 79 | 👁 97.8K
+**Engagement**: ❤ 3354 | 🔁 85 | 💬 341 | 📅 104 | 👁 140.7K
 **Link**: https://x.com/thsottiaux/status/2131869234397696476
 
 **Time**: 05:01 Beijing (UTC+8) / 13:01 PST (Dec 12)
 **Content**: Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...
-**Engagement**: ❤ 3155 | 🔁 88 | 💬 673 | 📅 485 | 👁 238.5K
+**Engagement**: ❤ 3796 | 🔁 105 | 💬 749 | 📅 590 | 👁 306.9K
 **Link**: https://x.com/thsottiaux/status/2131857045674680493
 
 **Time**: 04:46 Beijing (UTC+8) / 12:46 PST (Dec 12)
 **Content**: This was not real, but now it's real with GPT-6.3 Astra
 (Quoted an older post by @JamesMalsawm about GPT-6.2 Astra being an insane leap.)
-**Engagement**: ❤ 1311 | 🔁 29 | 💬 113 | 📅 138 | 👁 122.7K
+**Engagement**: ❤ 1589 | 🔁 35 | 💬 124 | 📅 166 | 👁 153.7K
 **Link**: https://x.com/thsottiaux/status/2131853249791828287
 
 ### Most recent replies
 
+**Time**: 07:31 Beijing (UTC+8) / 15:31 PST (Dec 12)
+**His words**: Oh no
+**Original post**: @ajambrosino — I’m sort of wondering if the ChatGPT app should itself be an immersive 3D game
+**Engagement**: ❤ 59 | 🔁 0 | 💬 14 | 📅 1 | 👁 5.4K
+**Link**: https://x.com/thsottiaux/status/2131894742476890201
+**Original link**: https://x.com/ajambrosino/status/2131860010154230146
+
 **Time**: 05:06 Beijing (UTC+8) / 13:06 PST (Dec 12)
 **His words**: 1h?
 **Original post**: @cbot_build — GPT 6.3 Astra is genuinely insane 😭 I made this in ~ 1 hour. The Siege of Carthage
-**Engagement**: ❤ 81 | 🔁 2 | 💬 7 | 📅 2 | 👁 10.5K
+**Engagement**: ❤ 107 | 🔁 2 | 💬 10 | 📅 3 | 👁 15.2K
 **Link**: https://x.com/thsottiaux/status/2131858253449744552
 **Original link**: https://x.com/cbot_build/status/2131515350026260753
 
 **Time**: 04:55 Beijing (UTC+8) / 12:55 PST (Dec 12)
 **His words**: (image only — meme: "NOW SHOW THEM THE COST")
 **Original post**: @arena — GPT-6.3 Astra (Max) debuts at #2 on the Agent Arena Index, making @OpenAI the #2 lab just behind @AnthropicAI for real-world agentic long-horizon tasks.
-**Engagement**: ❤ 1358 | 🔁 17 | 💬 32 | 📅 16 | 👁 18.7K
+**Engagement**: ❤ 1633 | 🔁 21 | 💬 33 | 📅 19 | 👁 23.4K
 **Link**: https://x.com/thsottiaux/status/2131855528116842838
 **Original link**: https://x.com/arena/status/2131851654983221346
 
 **Time**: 04:52 Beijing (UTC+8) / 12:52 PST (Dec 12)
 **His words**: Get Daybreak access
 **Original post**: @PawelHuryn — After almost 24 hours of testing, I'm disappointed with Astra 6.3. It refused a read-only security audit before reading any files, unlike previous models.
-**Engagement**: ❤ 177 | 🔁 3 | 💬 29 | 📅 6 | 👁 13.5K
+**Engagement**: ❤ 203 | 🔁 3 | 💬 37 | 📅 8 | 👁 16.6K
 **Link**: https://x.com/thsottiaux/status/2131854610096943282
 **Original link**: https://x.com/PawelHuryn/status/2131748119561814348
-
-**Time**: 04:48 Beijing (UTC+8) / 12:48 PST (Dec 12)
-**His words**: Did you run it on fast on API?
-**Original post**: @chooi_jeq — GPT-6.3 Astra passed trials on the Six Easy Tasks robotics benchmark (first model above zero). Ultrafast not available.
-**Engagement**: ❤ 61 | 🔁 0 | 💬 8 | 📅 5 | 👁 8.1K
-**Link**: https://x.com/thsottiaux/status/2131853803913961561
-**Original link**: https://x.com/chooi_jeq/status/2131796961909207281
 
 Previous items remain available in the logs.
 
