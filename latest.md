@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 17:04 Beijing time (UTC+8) / 01:04 PST
+**Scan time**: 2026-12-13 18:02 Beijing time (UTC+8) / 02:02 PST
 
 **New activity**: No
 
@@ -12,12 +12,12 @@ No new posts.
 **Content**: If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.
 
 I have 500 codes to hand out.
-**Engagement**: ❤ 12743 | 🔁 627 | 💬 7515 | 📅 1303 | 👁 1.07M
+**Engagement**: ❤ 14151 | 🔁 690 | 💬 8146 | 📅 1460 | 👁 1.26M
 **Link**: https://x.com/thsottiaux/status/2131982894872789205
 
 **Time**: 10:51 Beijing (UTC+8) / 18:51 PST (Dec 12)
 **Content**: RT @DeryaTR_: GPT-6.3 Astra created what I believe is the most complex immune cell signaling simulator ever built! I feel this is my first truly research-grade simulation & I'm now convinced that I will be able to build an entire virtual immune cell with 6.3! This model is unbelievably good!
-**Engagement**: ❤ 0 | 🔁 228 | 💬 0 | 📅 0 | 👁 25.6K
+**Engagement**: ❤ 0 | 🔁 244 | 💬 0 | 📅 0 | 👁 28.9K
 **Link**: https://x.com/thsottiaux/status/2131945160154272247
 **Original link**: https://x.com/DeryaTR_/status/2131507984966504682
 
@@ -26,7 +26,7 @@ I have 500 codes to hand out.
 
 "Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already."
 (Quoted his earlier post inviting non-visual novel results with GPT-6.3 Astra. Includes video.)
-**Engagement**: ❤ 1655 | 🔁 118 | 💬 247 | 📅 616 | 👁 219.9K
+**Engagement**: ❤ 2009 | 🔁 135 | 💬 272 | 📅 802 | 👁 300.1K
 **Link**: https://x.com/thsottiaux/status/2131944016975696273
 
 ### Most recent replies
@@ -34,14 +34,14 @@ I have 500 codes to hand out.
 **Time**: 13:18 Beijing (UTC+8) / 21:18 PST (Dec 12)
 **His words**: The 3X is permanent on GPT-6.3 Astra.
 **Original post**: @kimmonismus — Really hoping we get to keep the generous limits on 6.3 Astra. It feels like a superpower that barely runs out.
-**Engagement**: ❤ 5833 | 🔁 284 | 💬 380 | 📅 248 | 👁 187.0K
+**Engagement**: ❤ 6649 | 🔁 308 | 💬 404 | 📅 281 | 👁 228.4K
 **Link**: https://x.com/thsottiaux/status/2131981965352116608
 **Original link**: https://x.com/kimmonismus/status/2131873646918750486
 
 **Time**: 12:58 Beijing (UTC+8) / 20:58 PST (Dec 12)
 **His words**: $
 **Original post**: @nevrekaraishwa2 — I have to cancel my claude subscription asap 😭
-**Engagement**: ❤ 244 | 🔁 0 | 💬 19 | 📅 5 | 👁 13.3K
+**Engagement**: ❤ 262 | 🔁 0 | 💬 19 | 📅 5 | 👁 14.6K
 **Link**: https://x.com/thsottiaux/status/2131976928626381096
 **Original link**: https://x.com/nevrekaraishwa2/status/2131706254959792629
 
