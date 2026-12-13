@@ -1,54 +1,46 @@
 # Latest Scan
 
-**Scan time**: 2026-12-14 06:04 Beijing time (UTC+8) / 14:04 PST (Dec 13)
+**Scan time**: 2026-12-14 21:03 Beijing time (UTC+8) / 05:03 PST
 
 **New activity**: Yes
 
 ### Most recent original posts
 
+**Time**: 06:18 Beijing (UTC+8) / 14:18 PST (Dec 13)
+**Content**: Ended up handing out 600 codes. Here is a small recap of what happened.
+(Quoted his earlier post offering 500 codes for a free month of Pro 100 to try GPT-6.3 Astra. Includes 4 photos.)
+**Engagement**: ❤ 1825 | 🔁 38 | 💬 748 | 📅 126 | 👁 104.6K
+**Link**: https://x.com/thsottiaux/status/2132238759802675613
+
 **Time**: 13:21 Beijing (UTC+8) / 21:21 PST (Dec 12)
 **Content**: If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.
 
 I have 500 codes to hand out.
-**Engagement**: ❤ 23273 | 🔁 1036 | 💬 13118 | 📅 2471 | 👁 3.03M
+**Engagement**: ❤ 23534 | 🔁 1043 | 💬 13213 | 📅 2498 | 👁 3.16M
 **Link**: https://x.com/thsottiaux/status/2131982894872789205
-
-**Time**: 10:51 Beijing (UTC+8) / 18:51 PST (Dec 12)
-**Content**: RT @DeryaTR_: GPT-6.3 Astra created what I believe is the most complex immune cell signaling simulator ever built! I feel this is my first…
-**Engagement**: ❤ 0 | 🔁 267 | 💬 0 | 📅 0 | 👁 33.1K
-**Link**: https://x.com/thsottiaux/status/2131945160154272247
-**Original link**: https://x.com/DeryaTR_/status/2131507984966504682
-
-**Time**: 10:47 Beijing (UTC+8) / 18:47 PST (Dec 12)
-**Content**: Asked Astra to pick 10 things from the thread and make an edit.
-
-\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"
-(Quoted his earlier post inviting non-visual novel results with GPT-6.3 Astra. Includes video.)
-**Engagement**: ❤ 2684 | 🔁 170 | 💬 327 | 📅 1081 | 👁 478K
-**Link**: https://x.com/thsottiaux/status/2131944016975696273
 
 ### Most recent replies
 
-**Time**: 05:39 Beijing (UTC+8) / 13:39 PST (Dec 13)
-**His words**: Actually it's a 1-parameter model running on a single raspberry pi for everyone.
-**Original post**: @mark_k — Some experts on 𝕏 are speculating that GPT-6.3 Astra might actually be a Sol model in disguise. That would certainly explain the unusually generous usage limits. Crazy conspiracy theory or could there be some truth to it? 🤔
-**Engagement**: ❤ 403 | 🔁 5 | 💬 44 | 📅 4 | 👁 9.6K
-**Link**: https://x.com/thsottiaux/status/2132228983186162023
-**Original link**: https://x.com/mark_k/status/2132124455853822103
+**Time**: 06:32 Beijing (UTC+8) / 14:32 PST (Dec 13)
+**His words**: Thanks!
+**Original post**: @vxbe_dev — Wild times y’all should’ve been there - I’ve sent some feedback on the model so far! Thanks again. (in the recap thread)
+**Engagement**: ❤ 27 | 🔁 0 | 💬 19 | 📅 0 | 👁 5.9K
+**Link**: https://x.com/thsottiaux/status/2132242249937494486
+**Original link**: https://x.com/vxbe_dev/status/2132240683541176661
 
-**Time**: 05:38 Beijing (UTC+8) / 13:38 PST (Dec 13)
-**His words**: Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.
-**Original post**: @aibuilderclub_ — Tibo confirmed it: the 3X limits on GPT-6.3 Astra are permanent. The catch is that 3X only applies on low or medium reasoning effort. On high, your usage burns at a different rate. If your limits still run out fast, check that setting first. Use medium by default, and switch to high only when a task really needs it.
-**Engagement**: ❤ 1103 | 🔁 23 | 💬 80 | 📅 25 | 👁 17.5K
-**Link**: https://x.com/thsottiaux/status/2132228712339001574
-**Original link**: https://x.com/aibuilderclub_/status/2132051208324124819
+**Time**: 06:22 Beijing (UTC+8) / 14:22 PST (Dec 13)
+**His words**: But did you win
+**Original post**: @bentlegen — Me shit talking in Counterstrike after losing 10 matches in a row (quoting Tibo's earlier post "We were not really trying before in this category")
+**Engagement**: ❤ 92 | 🔁 1 | 💬 19 | 📅 1 | 👁 6.3K
+**Link**: https://x.com/thsottiaux/status/2132239810144477510
+**Original link**: https://x.com/bentlegen/status/2131929257387663599
 
-**Time**: 05:37 Beijing (UTC+8) / 13:37 PST (Dec 13)
-**His words**: Enjoy
-**Original post**: @vulnix0x4 — HOLY SHIT THANK YOU SO MUCH TIBO (replying in Tibo's free Pro codes thread)
-**Engagement**: ❤ 23 | 🔁 1 | 💬 14 | 📅 0 | 👁 3.4K
-**Link**: https://x.com/thsottiaux/status/2132228425872199909
-**Original link**: https://x.com/vulnix0x4/status/2132068944504893508
+**Time**: 06:12 Beijing (UTC+8) / 14:12 PST (Dec 13)
+**His words**: @AdamHoltererer Do your magic.
+**Original post**: @thomasahle — Not seeing any improvements in Astra 6.3 usage/limits over 6.2 @thsottiaux
+**Engagement**: ❤ 224 | 🔁 0 | 💬 32 | 📅 11 | 👁 18.4K
+**Link**: https://x.com/thsottiaux/status/2132237310758633485
+**Original link**: https://x.com/thomasahle/status/2132073690997153853
 
 Previous items remain available in the logs.
 
