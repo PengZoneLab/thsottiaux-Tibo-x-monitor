@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-14 05:03 Beijing time (UTC+8) / 13:03 PST (Dec 13)
+**Scan time**: 2026-12-14 06:04 Beijing time (UTC+8) / 14:04 PST (Dec 13)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original posts
 
@@ -10,7 +10,7 @@
 **Content**: If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.
 
 I have 500 codes to hand out.
-**Engagement**: ❤ 23045 | 🔁 1029 | 💬 13000 | 📅 2441 | 👁 2.98M
+**Engagement**: ❤ 23273 | 🔁 1036 | 💬 13118 | 📅 2471 | 👁 3.03M
 **Link**: https://x.com/thsottiaux/status/2131982894872789205
 
 **Time**: 10:51 Beijing (UTC+8) / 18:51 PST (Dec 12)
@@ -29,19 +29,26 @@ I have 500 codes to hand out.
 
 ### Most recent replies
 
-**Time**: 02:16 Beijing (UTC+8) / 10:16 PST (Dec 13)
-**His words**: Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.
-**Original post**: @StefanoGPT — Hey @thsottiaux if the 3X is permanent, why are Plus users still hitting the limit after a few prompts on Medium?
-**Engagement**: ❤ 1580 | 🔁 20 | 💬 163 | 📅 74 | 👁 67.2K
-**Link**: https://x.com/thsottiaux/status/2132177882277662828
-**Original link**: https://x.com/StefanoGPT/status/2132121329201782910
+**Time**: 05:39 Beijing (UTC+8) / 13:39 PST (Dec 13)
+**His words**: Actually it's a 1-parameter model running on a single raspberry pi for everyone.
+**Original post**: @mark_k — Some experts on 𝕏 are speculating that GPT-6.3 Astra might actually be a Sol model in disguise. That would certainly explain the unusually generous usage limits. Crazy conspiracy theory or could there be some truth to it? 🤔
+**Engagement**: ❤ 403 | 🔁 5 | 💬 44 | 📅 4 | 👁 9.6K
+**Link**: https://x.com/thsottiaux/status/2132228983186162023
+**Original link**: https://x.com/mark_k/status/2132124455853822103
 
-**Time**: 13:18 Beijing (UTC+8) / 21:18 PST (Dec 12)
-**His words**: The 3X is permanent on GPT-6.3 Astra.
-**Original post**: @kimmonismus — Really hoping we get to keep the generous limits on 6.3 Astra. It feels like a superpower that barely runs out.
-**Engagement**: ❤ 13405 | 🔁 547 | 💬 664 | 📅 538 | 👁 750K
-**Link**: https://x.com/thsottiaux/status/2131981965352116608
-**Original link**: https://x.com/kimmonismus/status/2131873646918750486
+**Time**: 05:38 Beijing (UTC+8) / 13:38 PST (Dec 13)
+**His words**: Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.
+**Original post**: @aibuilderclub_ — Tibo confirmed it: the 3X limits on GPT-6.3 Astra are permanent. The catch is that 3X only applies on low or medium reasoning effort. On high, your usage burns at a different rate. If your limits still run out fast, check that setting first. Use medium by default, and switch to high only when a task really needs it.
+**Engagement**: ❤ 1103 | 🔁 23 | 💬 80 | 📅 25 | 👁 17.5K
+**Link**: https://x.com/thsottiaux/status/2132228712339001574
+**Original link**: https://x.com/aibuilderclub_/status/2132051208324124819
+
+**Time**: 05:37 Beijing (UTC+8) / 13:37 PST (Dec 13)
+**His words**: Enjoy
+**Original post**: @vulnix0x4 — HOLY SHIT THANK YOU SO MUCH TIBO (replying in Tibo's free Pro codes thread)
+**Engagement**: ❤ 23 | 🔁 1 | 💬 14 | 📅 0 | 👁 3.4K
+**Link**: https://x.com/thsottiaux/status/2132228425872199909
+**Original link**: https://x.com/vulnix0x4/status/2132068944504893508
 
 Previous items remain available in the logs.
 
