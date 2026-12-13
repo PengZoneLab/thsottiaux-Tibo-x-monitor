@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-14 18:02 Beijing time (UTC+8) / 02:02 PST (Dec 14)
+**Scan time**: 2026-12-14 05:03 Beijing time (UTC+8) / 13:03 PST (Dec 13)
 
 **New activity**: No
 
@@ -10,7 +10,7 @@
 **Content**: If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.
 
 I have 500 codes to hand out.
-**Engagement**: ❤ 22781 | 🔁 1024 | 💬 12889 | 📅 2411 | 👁 2.92M
+**Engagement**: ❤ 23045 | 🔁 1029 | 💬 13000 | 📅 2441 | 👁 2.98M
 **Link**: https://x.com/thsottiaux/status/2131982894872789205
 
 **Time**: 10:51 Beijing (UTC+8) / 18:51 PST (Dec 12)
@@ -32,14 +32,14 @@ I have 500 codes to hand out.
 **Time**: 02:16 Beijing (UTC+8) / 10:16 PST (Dec 13)
 **His words**: Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.
 **Original post**: @StefanoGPT — Hey @thsottiaux if the 3X is permanent, why are Plus users still hitting the limit after a few prompts on Medium?
-**Engagement**: ❤ 1301 | 🔁 20 | 💬 137 | 📅 56 | 👁 51.8K
+**Engagement**: ❤ 1580 | 🔁 20 | 💬 163 | 📅 74 | 👁 67.2K
 **Link**: https://x.com/thsottiaux/status/2132177882277662828
 **Original link**: https://x.com/StefanoGPT/status/2132121329201782910
 
 **Time**: 13:18 Beijing (UTC+8) / 21:18 PST (Dec 12)
 **His words**: The 3X is permanent on GPT-6.3 Astra.
 **Original post**: @kimmonismus — Really hoping we get to keep the generous limits on 6.3 Astra. It feels like a superpower that barely runs out.
-**Engagement**: ❤ 13229 | 🔁 546 | 💬 662 | 📅 529 | 👁 720K
+**Engagement**: ❤ 13405 | 🔁 547 | 💬 664 | 📅 538 | 👁 750K
 **Link**: https://x.com/thsottiaux/status/2131981965352116608
 **Original link**: https://x.com/kimmonismus/status/2131873646918750486
 
