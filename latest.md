@@ -1,15 +1,17 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 22:03 Beijing time (UTC+8) / 06:03 PST (Dec 13)
+**Scan time**: 2026-12-13 09:03 Beijing time (UTC+8) / 17:03 PST (Dec 12)
 
-**New activity**: Yes
+**New activity**: No
+
+No new posts since the previous scan.
 
 ### Most recent original posts
 
 **Time**: 05:50 Beijing (UTC+8) / 13:50 PST (Dec 12)
 **Content**: Speeds are back within target. Go wild.
 (Quoted his earlier post about adoption growth and temporary speed degradation on GPT-6.3 Astra.)
-**Engagement**: ❤ 3354 | 🔁 85 | 💬 341 | 📅 104 | 👁 140.7K
+**Engagement**: ❤ 3926 | 🔁 101 | 💬 398 | 📅 121 | 👁 180.5K
 **Link**: https://x.com/thsottiaux/status/2131869234397696476
 
 **Time**: 05:01 Beijing (UTC+8) / 13:01 PST (Dec 12)
@@ -28,14 +30,14 @@
 **Time**: 07:31 Beijing (UTC+8) / 15:31 PST (Dec 12)
 **His words**: Oh no
 **Original post**: @ajambrosino — I’m sort of wondering if the ChatGPT app should itself be an immersive 3D game
-**Engagement**: ❤ 59 | 🔁 0 | 💬 14 | 📅 1 | 👁 5.4K
+**Engagement**: ❤ 97 | 🔁 1 | 💬 21 | 📅 2 | 👁 9.7K
 **Link**: https://x.com/thsottiaux/status/2131894742476890201
 **Original link**: https://x.com/ajambrosino/status/2131860010154230146
 
 **Time**: 05:06 Beijing (UTC+8) / 13:06 PST (Dec 12)
 **His words**: 1h?
 **Original post**: @cbot_build — GPT 6.3 Astra is genuinely insane 😭 I made this in ~ 1 hour. The Siege of Carthage
-**Engagement**: ❤ 107 | 🔁 2 | 💬 10 | 📅 3 | 👁 15.2K
+**Engagement**: ❤ 117 | 🔁 3 | 💬 12 | 📅 3 | 👁 19.2K
 **Link**: https://x.com/thsottiaux/status/2131858253449744552
 **Original link**: https://x.com/cbot_build/status/2131515350026260753
 
@@ -45,13 +47,6 @@
 **Engagement**: ❤ 1633 | 🔁 21 | 💬 33 | 📅 19 | 👁 23.4K
 **Link**: https://x.com/thsottiaux/status/2131855528116842838
 **Original link**: https://x.com/arena/status/2131851654983221346
-
-**Time**: 04:52 Beijing (UTC+8) / 12:52 PST (Dec 12)
-**His words**: Get Daybreak access
-**Original post**: @PawelHuryn — After almost 24 hours of testing, I'm disappointed with Astra 6.3. It refused a read-only security audit before reading any files, unlike previous models.
-**Engagement**: ❤ 203 | 🔁 3 | 💬 37 | 📅 8 | 👁 16.6K
-**Link**: https://x.com/thsottiaux/status/2131854610096943282
-**Original link**: https://x.com/PawelHuryn/status/2131748119561814348
 
 Previous items remain available in the logs.
 
