@@ -1,12 +1,26 @@
 # Latest Scan
 
-**Scan time**: 2026-12-13 10:03 Beijing time (UTC+8) / 18:03 PST (Dec 12)
+**Scan time**: 2026-12-13 11:02 Beijing time (UTC+8) / 19:02 PST (Dec 12)
 
-**New activity**: No
+**New activity**: Yes
 
-No new posts since the previous scan.
+Two new original posts.
 
 ### Most recent original posts
+
+**Time**: 10:51 Beijing (UTC+8) / 18:51 PST (Dec 12)
+**Content**: RT @DeryaTR_: GPT-6.3 Astra created what I believe is the most complex immune cell signaling simulator ever built! I feel this is my first truly research-grade simulation & I'm now convinced that I will be able to build an entire virtual immune cell with 6.3! This model is unbelievably good!
+**Engagement**: ❤ 0 | 🔁 198 | 💬 0 | 📅 0 | 👁 12.6K
+**Link**: https://x.com/thsottiaux/status/2131945160154272247
+**Original link**: https://x.com/DeryaTR_/status/2131507984966504682
+
+**Time**: 10:47 Beijing (UTC+8) / 18:47 PST (Dec 12)
+**Content**: Asked Astra to pick 10 things from the thread and make an edit.
+
+"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already."
+(Quoted his earlier post inviting non-visual novel results with GPT-6.3 Astra. Includes video.)
+**Engagement**: ❤ 506 | 🔁 34 | 💬 95 | 📅 138 | 👁 44.9K
+**Link**: https://x.com/thsottiaux/status/2131944016975696273
 
 **Time**: 05:50 Beijing (UTC+8) / 13:50 PST (Dec 12)
 **Content**: Speeds are back within target. Go wild.
@@ -14,85 +28,17 @@ No new posts since the previous scan.
 **Engagement**: ❤ 4355 | 🔁 113 | 💬 439 | 📅 134 | 👁 217K
 **Link**: https://x.com/thsottiaux/status/2131869234397696476
 
-**Time**: 05:01 Beijing (UTC+8) / 13:01 PST (Dec 12)
-**Content**: Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...
-**Engagement**: ❤ 3796 | 🔁 105 | 💬 749 | 📅 590 | 👁 306.9K
-**Link**: https://x.com/thsottiaux/status/2131857045674680493
-
-**Time**: 04:46 Beijing (UTC+8) / 12:46 PST (Dec 12)
-**Content**: This was not real, but now it's real with GPT-6.3 Astra
-(Quoted an older post by @JamesMalsawm about GPT-6.2 Astra being an insane leap.)
-**Engagement**: ❤ 1589 | 🔁 35 | 💬 124 | 📅 166 | 👁 153.7K
-**Link**: https://x.com/thsottiaux/status/2131853249791828287
-
 ### Most recent replies
 
 **Time**: 07:31 Beijing (UTC+8) / 15:31 PST (Dec 12)
 **His words**: Oh no
 **Original post**: @ajambrosino — I’m sort of wondering if the ChatGPT app should itself be an immersive 3D game
-**Engagement**: ❤ 122 | 🔁 2 | 💬 21 | 📅 2 | 👁 12.9K
+**Engagement**: ❤ 140 | 🔁 2 | 💬 22 | 📅 3 | 👁 16.1K
 **Link**: https://x.com/thsottiaux/status/2131894742476890201
 **Original link**: https://x.com/ajambrosino/status/2131860010154230146
-
-**Time**: 05:06 Beijing (UTC+8) / 13:06 PST (Dec 12)
-**His words**: 1h?
-**Original post**: @cbot_build — GPT 6.3 Astra is genuinely insane 😭 I made this in ~ 1 hour. The Siege of Carthage
-**Engagement**: ❤ 135 | 🔁 3 | 💬 12 | 📅 5 | 👁 22.5K
-**Link**: https://x.com/thsottiaux/status/2131858253449744552
-**Original link**: https://x.com/cbot_build/status/2131515350026260753
-
-**Time**: 04:55 Beijing (UTC+8) / 12:55 PST (Dec 12)
-**His words**: (image only — meme: "NOW SHOW THEM THE COST")
-**Original post**: @arena — GPT-6.3 Astra (Max) debuts at #2 on the Agent Arena Index, making @OpenAI the #2 lab just behind @AnthropicAI for real-world agentic long-horizon tasks.
-**Engagement**: ❤ 1633 | 🔁 21 | 💬 33 | 📅 19 | 👁 23.4K
-**Link**: https://x.com/thsottiaux/status/2131855528116842838
-**Original link**: https://x.com/arena/status/2131851654983221346
 
 Previous items remain available in the logs.
 
 Full record for Dec 13: [logs/2026-12-13.md](logs/2026-12-13.md).
 Full record for Dec 12: [logs/2026-12-12.md](logs/2026-12-12.md).
 Full record for Dec 11: [logs/2026-12-11.md](logs/2026-12-11.md).
-Full record for Dec 10: [logs/2026-12-10.md](logs/2026-12-10.md).
-Full record for Dec 9: [logs/2026-12-09.md](logs/2026-12-09.md).
-Full record for Dec 8: [logs/2026-12-08.md](logs/2026-12-08.md).
-Full record for Dec 7: [logs/2026-12-07.md](logs/2026-12-07.md).
-Full record for Dec 6: [logs/2026-12-06.md](logs/2026-12-06.md).
-Full record for Dec 5: [logs/2026-12-05.md](logs/2026-12-05.md).
-Full record for Dec 4: [logs/2026-12-04.md](logs/2026-12-04.md).
-Full record for Dec 3: [logs/2026-12-03.md](logs/2026-12-03.md).
-Full record for Dec 2: [logs/2026-12-02.md](logs/2026-12-02.md).
-Full record for Dec 1: [logs/2026-12-01.md](logs/2026-12-01.md).
-Full record for Nov 30: [logs/2026-11-30.md](logs/2026-11-30.md).
-Full record for Nov 29: [logs/2026-11-29.md](logs/2026-11-29.md).
-Full record for Nov 28: [logs/2026-11-28.md](logs/2026-11-28.md).
-Full record for Nov 27: [logs/2026-11-27.md](logs/2026-11-27.md).
-Full record for Nov 26: [logs/2026-11-26.md](logs/2026-11-26.md).
-Full record for Nov 25: [logs/2026-11-25.md](logs/2026-11-25.md).
-Full record for Nov 24: [logs/2026-11-24.md](logs/2026-11-24.md).
-Full record for Nov 23: [logs/2026-11-23.md](logs/2026-11-23.md).
-Full record for Nov 22: [logs/2026-11-22.md](logs/2026-11-22.md).
-Full record for Nov 21: [logs/2026-11-21.md](logs/2026-11-21.md).
-Full record for Nov 20: [logs/2026-11-20.md](logs/2026-11-20.md).
-Full record for Nov 19: [logs/2026-11-19.md](logs/2026-11-19.md).
-Full record for Nov 18: [logs/2026-11-18.md](logs/2026-11-18.md).
-Full record for Nov 17: [logs/2026-11-17.md](logs/2026-11-17.md).
-Full record for Nov 16: [logs/2026-11-16.md](logs/2026-11-16.md).
-Full record for Nov 15: [logs/2026-11-15.md](logs/2026-11-15.md).
-Full record for Nov 14: [logs/2026-11-14.md](logs/2026-11-14.md).
-Full record for Nov 13: [logs/2026-11-13.md](logs/2026-11-13.md).
-Full record for Nov 12: [logs/2026-11-12.md](logs/2026-11-12.md).
-Full record for Nov 11: [logs/2026-11-11.md](logs/2026-11-11.md).
-Full record for Nov 10: [logs/2026-11-10.md](logs/2026-11-10.md).
-Full record for Nov 9: [logs/2026-11-09.md](logs/2026-11-09.md).
-Full record for Nov 8: [logs/2026-11-08.md](logs/2026-11-08.md).
-Full record for Nov 7: [logs/2026-11-07.md](logs/2026-11-07.md).
-Full record for Nov 6: [logs/2026-11-06.md](logs/2026-11-06.md).
-Full record for Nov 5: [logs/2026-11-05.md](logs/2026-11-05.md).
-Full record for Nov 4: [logs/2026-11-04.md](logs/2026-11-04.md).
-Full record for Nov 3: [logs/2026-11-03.md](logs/2026-11-03.md).
-Full record for Nov 2: [logs/2026-11-02.md](logs/2026-11-02.md).
-Full record for Nov 1: [logs/2026-11-01.md](logs/2026-11-01.md).
-Full record for Oct 31: [logs/2026-10-31.md](logs/2026-10-31.md).
-Full record for Oct 30: [logs/2026-10-30.md](logs/2026-10-30.md).
-Previous day full record: [logs/2026-10-29.md](logs/2026-10-29.md).
