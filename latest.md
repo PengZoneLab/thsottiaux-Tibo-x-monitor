@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-15 12:05 Beijing time (UTC+8) / 20:05 PST (Dec 14)
+**Scan time**: 2026-12-15 13:08 Beijing time (UTC+8) / 21:08 PST (Dec 14)
 
 **New activity**: No
 
@@ -10,7 +10,7 @@ No new posts since the previous scan.
 
 **Time**: 15:20 Beijing (UTC+8) / 23:20 PST (Dec 13)
 **Content**: In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.
-**Engagement**: ❤ 9496 | 🔁 260 | 💬 1877 | 📅 385 | 👁 633K
+**Engagement**: ❤ 10010 | 🔁 267 | 💬 1927 | 📅 406 | 👁 684K
 **Link**: https://x.com/thsottiaux/status/2132375249044042232
 
 **Time**: 12:58 Beijing (UTC+8) / 20:58 PST (Dec 13)
@@ -24,7 +24,7 @@ No new posts since the previous scan.
 **Time**: 15:51 Beijing (UTC+8) / 23:51 PST (Dec 13)
 **His words**: That was Thariq lol
 **Original post**: @follistatindev — xQc: "but [gpt-6.3-astra] is the best model now right?" Tibo: "yeah, I dont know... well we will see next week, I used to work at anthropic" (quoting a post about OpenAI wanting xQc testing unreleased models)
-**Engagement**: ❤ 1129 | 🔁 9 | 💬 62 | 📅 18 | 👁 49K
+**Engagement**: ❤ 1245 | 🔁 9 | 💬 62 | 📅 18 | 👁 54K
 **Link**: https://x.com/thsottiaux/status/2132383076655477167
 **Original link**: https://x.com/follistatindev/status/2132269369128575455
 
