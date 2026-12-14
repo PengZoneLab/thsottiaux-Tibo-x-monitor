@@ -1,8 +1,10 @@
 # Latest Scan
 
-**Scan time**: 2026-12-15 20:03 Beijing time (UTC+8) / 04:03 PST (Dec 15)
+**Scan time**: 2026-12-15 07:03 Beijing time (UTC+8) / 15:03 PST (Dec 14)
 
-**New activity**: Yes
+**New activity**: No
+
+No new posts since the previous scan.
 
 ### Most recent original posts
 
@@ -19,21 +21,21 @@ Narrator: It turns out, they indeed had locked in.
 **Time**: 06:01 Beijing (UTC+8) / 14:01 PST (Dec 14)
 **His words**: Fixed today with chat & work merging
 **Original post**: @signulll — a product still so complex that even a former longtime employee struggles to figure out how to use it. (quoting a post about GPT-6.3 Astra availability limited to ChatGPT Work)
-**Engagement**: ❤ 11 | 🔁 0 | 💬 7 | 📅 0 | 👁 1.1K
+**Engagement**: ❤ 235 | 🔁 1 | 💬 77 | 📅 3 | 👁 16.1K
 **Link**: https://x.com/thsottiaux/status/2132596901283504283
 **Original link**: https://x.com/signulll/status/2132338915705344093
 
 **Time**: 06:00 Beijing (UTC+8) / 14:00 PST (Dec 14)
 **His words**: No tricks
 **Original post**: @adonis_singh — is this livestream in real-time? that computer use seems faster than anything i've ever seen goddamn (about the OpenAI computer use livestream)
-**Engagement**: ❤ 10 | 🔁 0 | 💬 9 | 📅 0 | 👁 1.2K
+**Engagement**: ❤ 156 | 🔁 1 | 💬 25 | 📅 0 | 👁 10.3K
 **Link**: https://x.com/thsottiaux/status/2132596687625691515
 **Original link**: https://x.com/adonis_singh/status/2132552232121831429
 
 **Time**: 06:00 Beijing (UTC+8) / 14:00 PST (Dec 14)
 **His words**: Hope so
 **Original post**: @adonis_singh — astra codes the game -> skydive playtests it -> astra fixes the game. I guarantee xqc will discover this soon
-**Engagement**: ❤ 23 | 🔁 1 | 💬 12 | 📅 2 | 👁 1.4K
+**Engagement**: ❤ 139 | 🔁 1 | 💬 31 | 📅 0 | 👁 9.3K
 **Link**: https://x.com/thsottiaux/status/2132596609179623500
 **Original link**: https://x.com/adonis_singh/status/2132584801744105665
 
