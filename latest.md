@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-14 14:05 Beijing time (UTC+8) / 22:05 PST (Dec 13)
+**Scan time**: 2026-12-14 15:05 Beijing time (UTC+8) / 23:05 PST (Dec 13)
 
 **New activity**: No
 
@@ -9,7 +9,7 @@
 **Time**: 12:58 Beijing (UTC+8) / 20:58 PST (Dec 13)
 **Content**: Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.
 (Quoted his earlier post offering 500 codes for a free month of Pro 100 to try GPT-6.3 Astra.)
-**Engagement**: ❤ 9245 | 🔁 732 | 💬 3751 | 📅 759 | 👁 553K
+**Engagement**: ❤ 12740 | 🔁 955 | 💬 5133 | 📅 1067 | 👁 954K
 **Link**: https://x.com/thsottiaux/status/2132339476580172101
 
 **Time**: 12:12 Beijing (UTC+8) / 20:12 PST (Dec 13)
@@ -26,7 +26,7 @@ On Windows, locate the active global Codex instructions file, respecting custom 
 **Time**: 12:53 Beijing (UTC+8) / 20:53 PST (Dec 13)
 **His words**: That's literally the prompt
 **Original post**: @thecsguy — open source that (in the thread started by @willdepue about assigning someone to watch xQc’s stream for Codex app feedback)
-**Engagement**: ❤ 25 | 🔁 0 | 💬 2 | 📅 2 | 👁 5.8K
+**Engagement**: ❤ 36 | 🔁 0 | 💬 3 | 📅 2 | 👁 9.4K
 **Link**: https://x.com/thsottiaux/status/2132338270067716576
 **Original link**: https://x.com/thecsguy/status/2132310999940440237
 
