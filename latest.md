@@ -1,33 +1,34 @@
 # Latest Scan
 
-**Scan time**: 2026-12-15 04:03 Beijing time (UTC+8) / 12:03 PST (Dec 14)
+**Scan time**: 2026-12-15 19:03 Beijing time (UTC+8) / 03:03 PST (Dec 15)
 
 **New activity**: Yes
 
 ### Most recent original posts
 
-**Time**: 03:23 Beijing (UTC+8) / 11:23 PST (Dec 14)
-**Content**: Skydive
-**Engagement**: ❤ 2746 | 🔁 56 | 💬 655 | 📅 41 | 👁 125K
-**Link**: https://x.com/thsottiaux/status/2132557034906361913
+**Time**: 04:52 Beijing (UTC+8) / 12:52 PST (Dec 14)
+**Content**: 48 days later
+
+Narrator: It turns out, they indeed had locked in.
+(Quoted his own October 4 post about locking in on simplifications, efficiency, features, and models.)
+**Engagement**: ❤ 885 | 🔁 21 | 💬 207 | 📅 28 | 👁 37.8K
+**Link**: https://x.com/thsottiaux/status/2132579380165849579
 
 ### Most recent replies
 
-**Time**: 03:27 Beijing (UTC+8) / 11:27 PST (Dec 14)
-**His words**: Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!
+**Time**: 04:54 Beijing (UTC+8) / 12:54 PST (Dec 14)
+**His words**: Thanks for saying it
+**Original post**: @LukeTsiaras — For the first time in 8 months, I hate to say it, but I think OpenAI is back in the lead. Both these videos are one-shot generations, entirely out of code and free online 3D assets.
+**Engagement**: ❤ 70 | 🔁 0 | 💬 19 | 📅 0 | 👁 2.7K
+**Link**: https://x.com/thsottiaux/status/2132580017188319690
+**Original link**: https://x.com/LukeTsiaras/status/2132310353316901083
 
-Starting on MacOS, with Windows to follow.
-**Original post**: @thsottiaux — Skydive
-**Engagement**: ❤ 984 | 🔁 19 | 💬 181 | 📅 44 | 👁 49K
-**Link**: https://x.com/thsottiaux/status/2132558049995010532
-**Original link**: https://x.com/thsottiaux/status/2132557034906361913
-
-**Time**: 03:26 Beijing (UTC+8) / 11:26 PST (Dec 14)
-**His words**: https://openai.com/index/meet-skydive/
-**Original post**: @thsottiaux — Skydive
-**Engagement**: ❤ 297 | 🔁 17 | 💬 79 | 📅 47 | 👁 34K
-**Link**: https://x.com/thsottiaux/status/2132557741764010469
-**Original link**: https://x.com/thsottiaux/status/2132557034906361913
+**Time**: 04:48 Beijing (UTC+8) / 12:48 PST (Dec 14)
+**His words**: Don't worry, you'll do it again. But we'll keep going
+**Original post**: @imjustnewatai — OpenAI I’m sorry for ever doubting you.
+**Engagement**: ❤ 338 | 🔁 4 | 💬 52 | 📅 4 | 👁 6.3K
+**Link**: https://x.com/thsottiaux/status/2132578560808534415
+**Original link**: https://x.com/imjustnewatai/status/2132549275775099030
 
 Previous items remain available in the logs.
 
