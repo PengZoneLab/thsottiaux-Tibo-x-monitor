@@ -1,43 +1,31 @@
 # Latest Scan
 
-**Scan time**: 2026-12-16 04:02 Beijing time (UTC+8) / 12:02 PST (Dec 15)
+**Scan time**: 2026-12-16 19:02 Beijing time (UTC+8) / 03:02 PST
 
-**New activity**: No
-
-No new posts since the previous scan.
+**New activity**: Yes
 
 ### Most recent original posts
 
-**Time**: 04:52 Beijing (UTC+8) / 12:52 PST (Dec 14)
-**Content**: 48 days later
-
-Narrator: It turns out, they indeed had locked in.
-(Quoted his own October 4 post about locking in on simplifications, efficiency, features, and models.)
-**Engagement**: ❤ 5426 | 🔁 100 | 💬 869 | 📅 208 | 👁 508K
-**Link**: https://x.com/thsottiaux/status/2132579380165849579
+**Time**: 04:57 Beijing (UTC+8) / 12:57 PST (Dec 15)
+**Content**: Skydive + GPT-6.3 Astra in persistent mode
+**Engagement**: ❤ 723 | 🔁 20 | 💬 309 | 📅 33 | 👁 30K
+**Link**: https://x.com/thsottiaux/status/2132943121143239029
 
 ### Most recent replies
+
+**Time**: 04:59 Beijing (UTC+8) / 12:59 PST (Dec 15)
+**His words**: Cool setup
+**Original post**: @mert_gulsun — skydive is a great harness, but it’s hobbled by terra. i made it play age of empires ii against 7 extreme ais. it died in the dark age then i had astra in codex analyze its replays and coach it live in a 1v1 it reached imperial age, queued 65 knights and lost on relics
+**Engagement**: ❤ 9 | 🔁 0 | 💬 3 | 📅 0 | 👁 1.4K
+**Link**: https://x.com/thsottiaux/status/2132943667291984182
+**Original link**: https://x.com/mert_gulsun/status/2132930294047195472
 
 **Time**: 23:29 Beijing (UTC+8) / 07:29 PST (Dec 15)
 **His words**: No, we did not.
 **Original post**: @johnennis — Astra is burning way, way faster today than it was on Friday afternoon. I suspect they juiced it for launch. This is the problem with closed solutions, no one really knows what is going on.
-**Engagement**: ❤ 1152 | 🔁 9 | 💬 278 | 📅 16 | 👁 81K
+**Engagement**: ❤ 1222 | 🔁 9 | 💬 291 | 📅 16 | 👁 87K
 **Link**: https://x.com/thsottiaux/status/2132860519732462030
 **Original link**: https://x.com/johnennis/status/2132526444697858303
-
-**Time**: 06:01 Beijing (UTC+8) / 14:01 PST (Dec 14)
-**His words**: Fixed today with chat & work merging
-**Original post**: @signulll — a product still so complex that even a former longtime employee struggles to figure out how to use it. (quoting a post about GPT-6.3 Astra availability limited to ChatGPT Work)
-**Engagement**: ❤ 509 | 🔁 3 | 💬 171 | 📅 16 | 👁 98K
-**Link**: https://x.com/thsottiaux/status/2132596901283504283
-**Original link**: https://x.com/signulll/status/2132338915705344093
-
-**Time**: 06:00 Beijing (UTC+8) / 14:00 PST (Dec 14)
-**His words**: No tricks
-**Original post**: @adonis_singh — is this livestream in real-time? that computer use seems faster than anything i've ever seen goddamn (about the OpenAI computer use livestream)
-**Engagement**: ❤ 399 | 🔁 2 | 💬 33 | 📅 6 | 👁 42K
-**Link**: https://x.com/thsottiaux/status/2132596687625691515
-**Original link**: https://x.com/adonis_singh/status/2132552232121831429
 
 Previous items remain available in the logs.
 
