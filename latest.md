@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-16 00:02 Beijing time (UTC+8) / 08:02 PST (Dec 15)
+**Scan time**: 2026-12-16 01:02 Beijing time (UTC+8) / 09:02 PST (Dec 15)
 
 **New activity**: No
 
@@ -13,7 +13,7 @@ No new posts since the previous scan.
 
 Narrator: It turns out, they indeed had locked in.
 (Quoted his own October 4 post about locking in on simplifications, efficiency, features, and models.)
-**Engagement**: ❤ 885 | 🔁 21 | 💬 207 | 📅 28 | 👁 37.8K
+**Engagement**: ❤ 4914 | 🔁 91 | 💬 764 | 📅 188 | 👁 420.6K
 **Link**: https://x.com/thsottiaux/status/2132579380165849579
 
 ### Most recent replies
@@ -21,21 +21,21 @@ Narrator: It turns out, they indeed had locked in.
 **Time**: 06:01 Beijing (UTC+8) / 14:01 PST (Dec 14)
 **His words**: Fixed today with chat & work merging
 **Original post**: @signulll — a product still so complex that even a former longtime employee struggles to figure out how to use it. (quoting a post about GPT-6.3 Astra availability limited to ChatGPT Work)
-**Engagement**: ❤ 347 | 🔁 2 | 💬 115 | 📅 13 | 👁 35.0K
+**Engagement**: ❤ 365 | 🔁 2 | 💬 125 | 📅 13 | 👁 41.9K
 **Link**: https://x.com/thsottiaux/status/2132596901283504283
 **Original link**: https://x.com/signulll/status/2132338915705344093
 
 **Time**: 06:00 Beijing (UTC+8) / 14:00 PST (Dec 14)
 **His words**: No tricks
 **Original post**: @adonis_singh — is this livestream in real-time? that computer use seems faster than anything i've ever seen goddamn (about the OpenAI computer use livestream)
-**Engagement**: ❤ 225 | 🔁 1 | 💬 28 | 📅 5 | 👁 17.2K
+**Engagement**: ❤ 245 | 🔁 1 | 💬 28 | 📅 6 | 👁 19.2K
 **Link**: https://x.com/thsottiaux/status/2132596687625691515
 **Original link**: https://x.com/adonis_singh/status/2132552232121831429
 
 **Time**: 06:00 Beijing (UTC+8) / 14:00 PST (Dec 14)
 **His words**: Hope so
 **Original post**: @adonis_singh — astra codes the game -> skydive playtests it -> astra fixes the game. I guarantee xqc will discover this soon
-**Engagement**: ❤ 234 | 🔁 2 | 💬 33 | 📅 5 | 👁 18.3K
+**Engagement**: ❤ 257 | 🔁 2 | 💬 33 | 📅 5 | 👁 20.5K
 **Link**: https://x.com/thsottiaux/status/2132596609179623500
 **Original link**: https://x.com/adonis_singh/status/2132584801744105665
 
