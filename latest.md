@@ -1,10 +1,10 @@
 # Latest Scan
 
-**Scan time**: 2026-12-16 13:06 Beijing time (UTC+8) / 21:06 PST (Dec 15)
+**Scan time**: 2026-12-16 00:03 Beijing time (UTC+8) / 08:03 PST (Dec 15)
 
-**New activity**: No
+**New activity**: Yes
 
-No new posts since the previous scan.
+New reply detected.
 
 ### Most recent original posts
 
@@ -18,26 +18,26 @@ Narrator: It turns out, they indeed had locked in.
 
 ### Most recent replies
 
+**Time**: 23:29 Beijing (UTC+8) / 07:29 PST (Dec 15)
+**His words**: No, we did not.
+**Original post**: @johnennis — Astra is burning way, way faster today than it was on Friday afternoon. I suspect they juiced it for launch. This is the problem with closed solutions, no one really knows what is going on.
+**Engagement**: ❤ 402 | 🔁 4 | 💬 137 | 📅 3 | 👁 28K
+**Link**: https://x.com/thsottiaux/status/2132860519732462030
+**Original link**: https://x.com/johnennis/status/2132526444697858303
+
 **Time**: 06:01 Beijing (UTC+8) / 14:01 PST (Dec 14)
 **His words**: Fixed today with chat & work merging
 **Original post**: @signulll — a product still so complex that even a former longtime employee struggles to figure out how to use it. (quoting a post about GPT-6.3 Astra availability limited to ChatGPT Work)
-**Engagement**: ❤ 482 | 🔁 2 | 💬 163 | 📅 16 | 👁 87K
+**Engagement**: ❤ 490 | 🔁 3 | 💬 167 | 📅 16 | 👁 91K
 **Link**: https://x.com/thsottiaux/status/2132596901283504283
 **Original link**: https://x.com/signulll/status/2132338915705344093
 
 **Time**: 06:00 Beijing (UTC+8) / 14:00 PST (Dec 14)
 **His words**: No tricks
 **Original post**: @adonis_singh — is this livestream in real-time? that computer use seems faster than anything i've ever seen goddamn (about the OpenAI computer use livestream)
-**Engagement**: ❤ 381 | 🔁 2 | 💬 32 | 📅 6 | 👁 37K
+**Engagement**: ❤ 386 | 🔁 2 | 💬 32 | 📅 6 | 👁 38K
 **Link**: https://x.com/thsottiaux/status/2132596687625691515
 **Original link**: https://x.com/adonis_singh/status/2132552232121831429
-
-**Time**: 06:00 Beijing (UTC+8) / 14:00 PST (Dec 14)
-**His words**: Hope so
-**Original post**: @adonis_singh — astra codes the game -> skydive playtests it -> astra fixes the game. I guarantee xqc will discover this soon
-**Engagement**: ❤ 513 | 🔁 3 | 💬 36 | 📅 9 | 👁 41K
-**Link**: https://x.com/thsottiaux/status/2132596609179623500
-**Original link**: https://x.com/adonis_singh/status/2132584801744105665
 
 Previous items remain available in the logs.
 
