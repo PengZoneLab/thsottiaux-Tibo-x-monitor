@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-16 12:03 Beijing time (UTC+8) / 20:03 PST (Dec 15)
+**Scan time**: 2026-12-16 13:02 Beijing time (UTC+8) / 21:02 PST (Dec 15)
 
 **New activity**: No
 
@@ -10,7 +10,7 @@ No new posts since the previous scan.
 
 **Time**: 04:57 Beijing (UTC+8) / 12:57 PST (Dec 15)
 **Content**: Skydive + GPT-6.3 Astra in persistent mode
-**Engagement**: ❤ 7394 | 🔁 173 | 💬 1586 | 📅 441 | 👁 557K
+**Engagement**: ❤ 7819 | 🔁 181 | 💬 1669 | 📅 483 | 👁 609K
 **Link**: https://x.com/thsottiaux/status/2132943121143239029
 
 ### Most recent replies
@@ -18,14 +18,14 @@ No new posts since the previous scan.
 **Time**: 11:02 Beijing (UTC+8) / 19:02 PST (Dec 15)
 **His words**: Plot twist would be that top left is also a model
 **Original post**: @Nonsolay — I gave ChatGPT, Gemini and Claude the same photo and the exact same prompt to recreate me in Blender, all on high effort. Here’s what they came back with. Astra 6.3 is miles clear.
-**Engagement**: ❤ 188 | 🔁 3 | 💬 36 | 📅 3 | 👁 16.8K
+**Engagement**: ❤ 282 | 🔁 3 | 💬 46 | 📅 6 | 👁 25.6K
 **Link**: https://x.com/thsottiaux/status/2133034930909409477
 **Original link**: https://x.com/Nonsolay/status/2132848817775182187
 
 **Time**: 04:59 Beijing (UTC+8) / 12:59 PST (Dec 15)
 **His words**: Cool setup
 **Original post**: @mert_gulsun — skydive is a great harness, but it’s hobbled by terra. i made it play age of empires ii against 7 extreme ais. it died in the dark age then i had astra in codex analyze its replays and coach it live in a 1v1 it reached imperial age, queued 65 knights and lost on relics
-**Engagement**: ❤ 167 | 🔁 2 | 💬 25 | 📅 3 | 👁 24.5K
+**Engagement**: ❤ 175 | 🔁 2 | 💬 25 | 📅 3 | 👁 26.2K
 **Link**: https://x.com/thsottiaux/status/2132943667291984182
 **Original link**: https://x.com/mert_gulsun/status/2132930294047195472
 
