@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-18 02:02 Beijing time (UTC+8) / 10:02 PST (Dec 17)
+**Scan time**: 2026-12-18 03:02 Beijing time (UTC+8) / 11:02 PST (Dec 17)
 
 **New activity**: No
 
@@ -24,21 +24,21 @@ Will we see some new computer input methods soon?
 **Time**: 16:04 Beijing (UTC+8) / 00:04 PST
 **His words**: Maybe we should all take 2 months off
 **Original post**: @bcherny — discussing “Tech Credit”: engineers on the team deferring work to the future when newer models will handle it more easily, as a side effect of accelerating progress.
-**Engagement**: ❤ 689 | 🔁 10 | 💬 205 | 📅 18 | 👁 86.1K
+**Engagement**: ❤ 726 | 🔁 10 | 💬 216 | 📅 18 | 👁 90.0K
 **Link**: https://x.com/thsottiaux/status/2133473420990136781
 **Original link**: https://x.com/bcherny/status/2133385146942529738
 
 **Time**: 15:44 Beijing (UTC+8) / 23:44 PST (Dec 16)
 **His words**: Ship it
 **Original post**: @ajambrosino — so I have a PR up for this
-**Engagement**: ❤ 90 | 🔁 3 | 💬 70 | 📅 2 | 👁 35.7K
+**Engagement**: ❤ 93 | 🔁 3 | 💬 70 | 📅 2 | 👁 37.2K
 **Link**: https://x.com/thsottiaux/status/2133468245072163001
 **Original link**: https://x.com/ajambrosino/status/2133441554295709907
 
 **Time**: 15:43 Beijing (UTC+8) / 23:43 PST (Dec 16)
 **His words**: Game is on
 **Original post**: @simonw — I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps
-**Engagement**: ❤ 331 | 🔁 4 | 💬 90 | 📅 6 | 👁 43.2K
+**Engagement**: ❤ 344 | 🔁 4 | 💬 91 | 📅 6 | 👁 44.7K
 **Link**: https://x.com/thsottiaux/status/2133468075425227139
 **Original link**: https://x.com/simonw/status/2133049126451544567
 
