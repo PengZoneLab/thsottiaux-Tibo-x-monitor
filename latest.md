@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-17 16:04 Beijing time (UTC+8) / 00:04 PST
+**Scan time**: 2026-12-17 17:03 Beijing time (UTC+8) / 01:03 PST
 
 **New activity**: Yes
 
@@ -18,6 +18,13 @@ Will we see some new computer input methods soon?
 **Link**: https://x.com/thsottiaux/status/2132943121143239029
 
 ### Most recent replies
+
+**Time**: 16:04 Beijing (UTC+8) / 00:04 PST
+**His words**: Maybe we should all take 2 months off
+**Original post**: @bcherny — discussing “Tech Credit”: engineers on the team deferring work to the future when newer models will handle it more easily, as a side effect of accelerating progress.
+**Engagement**: ❤ 182 | 🔁 4 | 💬 96 | 📅 0 | 👁 21.9K
+**Link**: https://x.com/thsottiaux/status/2133473420990136781
+**Original link**: https://x.com/bcherny/status/2133385146942529738
 
 **Time**: 15:44 Beijing (UTC+8) / 23:44 PST (Dec 16)
 **His words**: Ship it
