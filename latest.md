@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-17 22:06 Beijing time (UTC+8) / 06:06 PST
+**Scan time**: 2026-12-18 13:08 Beijing time (UTC+8) / 21:08 PST (Dec 17)
 
 **New activity**: No
 
@@ -11,7 +11,7 @@ No new posts since the previous scan.
 **Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 16)
 **Content**: RT @localghost: Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place.
 Will we see some new computer input methods soon?
-**Engagement**: ❤ 0 | 🔁 999 | 💬 0 | 📅 0 | 👁 21.3K
+**Engagement**: ❤ 0 | 🔁 1299 | 💬 0 | 📅 0 | 👁 32.1K
 **Link**: https://x.com/thsottiaux/status/2133436434996760604
 
 **Time**: 04:57 Beijing (UTC+8) / 12:57 PST (Dec 15)
@@ -24,26 +24,27 @@ Will we see some new computer input methods soon?
 **Time**: 16:04 Beijing (UTC+8) / 00:04 PST
 **His words**: Maybe we should all take 2 months off
 **Original post**: @bcherny — discussing “Tech Credit”: engineers on the team deferring work to the future when newer models will handle it more easily, as a side effect of accelerating progress.
-**Engagement**: ❤ 497 | 🔁 8 | 💬 176 | 📅 13 | 👁 61.9K
+**Engagement**: ❤ 556 | 🔁 8 | 💬 186 | 📅 16 | 👁 68.9K
 **Link**: https://x.com/thsottiaux/status/2133473420990136781
 **Original link**: https://x.com/bcherny/status/2133385146942529738
 
 **Time**: 15:44 Beijing (UTC+8) / 23:44 PST (Dec 16)
 **His words**: Ship it
 **Original post**: @ajambrosino — so I have a PR up for this
-**Engagement**: ❤ 78 | 🔁 3 | 💬 67 | 📅 2 | 👁 25.7K
+**Engagement**: ❤ 81 | 🔁 3 | 💬 66 | 📅 2 | 👁 28.8K
 **Link**: https://x.com/thsottiaux/status/2133468245072163001
 **Original link**: https://x.com/ajambrosino/status/2133441554295709907
 
 **Time**: 15:43 Beijing (UTC+8) / 23:43 PST (Dec 16)
 **His words**: Game is on
 **Original post**: @simonw — I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps
-**Engagement**: ❤ 253 | 🔁 3 | 💬 81 | 📅 4 | 👁 33.2K
+**Engagement**: ❤ 269 | 🔁 3 | 💬 84 | 📅 5 | 👁 36.3K
 **Link**: https://x.com/thsottiaux/status/2133468075425227139
 **Original link**: https://x.com/simonw/status/2133049126451544567
 
 Previous items remain available in the logs.
 
+Full record for Dec 18: [logs/2026-12-18.md](logs/2026-12-18.md).
 Full record for Dec 17: [logs/2026-12-17.md](logs/2026-12-17.md).
 Full record for Dec 16: [logs/2026-12-16.md](logs/2026-12-16.md).
 Full record for Dec 15: [logs/2026-12-15.md](logs/2026-12-15.md).
