@@ -1,14 +1,14 @@
 # Latest Scan
 
-**Scan time**: 2026-12-17 08:04 Beijing time (UTC+8) / 16:04 PST (Dec 16)
+**Scan time**: 2026-12-17 09:02 Beijing time (UTC+8) / 17:02 PST (Dec 16)
 
-**New activity**: Yes
+**New activity**: No
 
 ### Most recent original posts
 
 **Time**: 04:57 Beijing (UTC+8) / 12:57 PST (Dec 15)
 **Content**: Skydive + GPT-6.3 Astra in persistent mode
-**Engagement**: ❤ 11005 | 🔁 243 | 💬 2728 | 📅 703 | 👁 1.136M
+**Engagement**: ❤ 11081 | 🔁 245 | 💬 2766 | 📅 710 | 👁 1.158M
 **Link**: https://x.com/thsottiaux/status/2132943121143239029
 
 ### Most recent replies
@@ -16,21 +16,21 @@
 **Time**: 07:36 Beijing (UTC+8) / 15:36 PST (Dec 16)
 **His words**: Welcome back
 **Original post**: @amorriscode — Today was my (second) first day at Anthropic. Anthropic was founded to develop AI responsibly, and I desperately want AI to go well. With the right approach, humanity can live in a world of unprecedented abundance. When the stakes are this high, it's easy to feel like nothing you do matters. But if you're not at the table, you opt out of having any impact at all. I can't imagine a better place to do my life's work.
-**Engagement**: ❤ 70 | 🔁 1 | 💬 41 | 📅 1 | 👁 10K
+**Engagement**: ❤ 177 | 🔁 1 | 💬 71 | 📅 4 | 👁 27.4K
 **Link**: https://x.com/thsottiaux/status/2133345435494523380
 **Original link**: https://x.com/amorriscode/status/2133081651118838174
 
 **Time**: 11:02 Beijing (UTC+8) / 19:02 PST (Dec 15)
 **His words**: Plot twist would be that top left is also a model
 **Original post**: @Nonsolay — I gave ChatGPT, Gemini and Claude the same photo and the exact same prompt to recreate me in Blender, all on high effort. Here’s what they came back with. Astra 6.3 is miles clear.
-**Engagement**: ❤ 996 | 🔁 4 | 💬 79 | 📅 20 | 👁 96.9K
+**Engagement**: ❤ 1006 | 🔁 4 | 💬 79 | 📅 21 | 👁 99.2K
 **Link**: https://x.com/thsottiaux/status/2133034930909409477
 **Original link**: https://x.com/Nonsolay/status/2132848817775182187
 
 **Time**: 04:59 Beijing (UTC+8) / 12:59 PST (Dec 15)
 **His words**: Cool setup
 **Original post**: @mert_gulsun — skydive is a great harness, but it’s hobbled by terra. i made it play age of empires ii against 7 extreme ais. it died in the dark age then i had astra in codex analyze its replays and coach it live in a 1v1 it reached imperial age, queued 65 knights and lost on relics
-**Engagement**: ❤ 245 | 🔁 2 | 💬 28 | 📅 4 | 👁 47.1K
+**Engagement**: ❤ 246 | 🔁 2 | 💬 28 | 📅 4 | 👁 48.5K
 **Link**: https://x.com/thsottiaux/status/2132943667291984182
 **Original link**: https://x.com/mert_gulsun/status/2132930294047195472
 
