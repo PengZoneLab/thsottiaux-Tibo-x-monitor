@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-18 01:05 Beijing time (UTC+8) / 09:05 PST (Dec 17)
+**Scan time**: 2026-12-18 02:02 Beijing time (UTC+8) / 10:02 PST (Dec 17)
 
 **New activity**: No
 
@@ -11,7 +11,7 @@ No new posts since the previous scan.
 **Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 16)
 **Content**: RT @localghost: Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place.
 Will we see some new computer input methods soon?
-**Engagement**: ❤ 0 | 🔁 1322 | 💬 0 | 📅 0 | 👁 32.7K
+**Engagement**: ❤ 0 | 🔁 1366 | 💬 0 | 📅 0 | 👁 33.6K
 **Link**: https://x.com/thsottiaux/status/2133436434996760604
 
 **Time**: 04:57 Beijing (UTC+8) / 12:57 PST (Dec 15)
@@ -24,21 +24,21 @@ Will we see some new computer input methods soon?
 **Time**: 16:04 Beijing (UTC+8) / 00:04 PST
 **His words**: Maybe we should all take 2 months off
 **Original post**: @bcherny — discussing “Tech Credit”: engineers on the team deferring work to the future when newer models will handle it more easily, as a side effect of accelerating progress.
-**Engagement**: ❤ 655 | 🔁 9 | 💬 198 | 📅 17 | 👁 81.3K
+**Engagement**: ❤ 689 | 🔁 10 | 💬 205 | 📅 18 | 👁 86.1K
 **Link**: https://x.com/thsottiaux/status/2133473420990136781
 **Original link**: https://x.com/bcherny/status/2133385146942529738
 
 **Time**: 15:44 Beijing (UTC+8) / 23:44 PST (Dec 16)
 **His words**: Ship it
 **Original post**: @ajambrosino — so I have a PR up for this
-**Engagement**: ❤ 89 | 🔁 3 | 💬 70 | 📅 2 | 👁 33.9K
+**Engagement**: ❤ 90 | 🔁 3 | 💬 70 | 📅 2 | 👁 35.7K
 **Link**: https://x.com/thsottiaux/status/2133468245072163001
 **Original link**: https://x.com/ajambrosino/status/2133441554295709907
 
 **Time**: 15:43 Beijing (UTC+8) / 23:43 PST (Dec 16)
 **His words**: Game is on
 **Original post**: @simonw — I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps
-**Engagement**: ❤ 310 | 🔁 4 | 💬 89 | 📅 6 | 👁 41.3K
+**Engagement**: ❤ 331 | 🔁 4 | 💬 90 | 📅 6 | 👁 43.2K
 **Link**: https://x.com/thsottiaux/status/2133468075425227139
 **Original link**: https://x.com/simonw/status/2133049126451544567
 
