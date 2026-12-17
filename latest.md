@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-17 15:09 Beijing time (UTC+8) / 23:09 PST (Dec 16)
+**Scan time**: 2026-12-17 16:04 Beijing time (UTC+8) / 00:04 PST
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original posts
 
@@ -19,26 +19,33 @@ Will we see some new computer input methods soon?
 
 ### Most recent replies
 
-**Time**: 13:40 Beijing (UTC+8) / 21:40 PST (Dec 16)
-**His words**: How about we merge all the input boxes in the universe together
-**Original post**: @simonbs — I'm glad OpenAI has merged Chat and Work. Now merge ChatGPT and Codex. We only need one input field for our prompts.
-**Engagement**: ❤ 708 | 🔁 8 | 💬 296 | 📅 16 | 👁 66.0K
-**Link**: https://x.com/thsottiaux/status/2133437198343274887
-**Original link**: https://x.com/simonbs/status/2133113219283607875
+**Time**: 15:44 Beijing (UTC+8) / 23:44 PST (Dec 16)
+**His words**: Ship it
+**Original post**: @ajambrosino — so I have a PR up for this
+**Engagement**: ❤ 19 | 🔁 0 | 💬 27 | 📅 0 | 👁 3.9K
+**Link**: https://x.com/thsottiaux/status/2133468245072163001
+**Original link**: https://x.com/ajambrosino/status/2133441554295709907
 
-**Time**: 07:36 Beijing (UTC+8) / 15:36 PST (Dec 16)
-**His words**: Welcome back
-**Original post**: @amorriscode — Today was my (second) first day at Anthropic. Anthropic was founded to develop AI responsibly, and I desperately want AI to go well. With the right approach, humanity can live in a world of unprecedented abundance. When the stakes are this high, it's easy to feel like nothing you do matters. But if you're not at the table, you opt out of having any impact at all. I can't imagine a better place to do my life's work.
-**Engagement**: ❤ 432 | 🔁 2 | 💬 123 | 📅 9 | 👁 106.2K
-**Link**: https://x.com/thsottiaux/status/2133345435494523380
-**Original link**: https://x.com/amorriscode/status/2133081651118838174
+**Time**: 15:43 Beijing (UTC+8) / 23:43 PST (Dec 16)
+**His words**: Game is on
+**Original post**: @simonw — I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps
+**Engagement**: ❤ 72 | 🔁 1 | 💬 34 | 📅 1 | 👁 6.9K
+**Link**: https://x.com/thsottiaux/status/2133468075425227139
+**Original link**: https://x.com/simonw/status/2133049126451544567
 
-**Time**: 11:02 Beijing (UTC+8) / 19:02 PST (Dec 15)
-**His words**: Plot twist would be that top left is also a model
-**Original post**: @Nonsolay — I gave ChatGPT, Gemini and Claude the same photo and the exact same prompt to recreate me in Blender, all on high effort. Here’s what they came back with. Astra 6.3 is miles clear.
-**Engagement**: ❤ 1028 | 🔁 5 | 💬 81 | 📅 21 | 👁 107.4K
-**Link**: https://x.com/thsottiaux/status/2133034930909409477
-**Original link**: https://x.com/Nonsolay/status/2132848817775182187
+**Time**: 15:40 Beijing (UTC+8) / 23:40 PST (Dec 16)
+**His words**: It's already super fast, but there is a significantly faster version on the Pro 500 if you want.
+**Original post**: @Jason — I was very negative on Skydrive on the pod yesterday, since it’s so slow and annoying to watch it work on your desktop — as opposed to making a bot that uses apis and mcps to get stuff done. HOWEVER I just figured out an insane use case for skydive that makes it really really powerful — but I’m gatekeeping it.
+**Engagement**: ❤ 172 | 🔁 3 | 💬 105 | 📅 6 | 👁 24.5K
+**Link**: https://x.com/thsottiaux/status/2133467480266011127
+**Original link**: https://x.com/Jason/status/2133232939270025681
+
+**Time**: 15:38 Beijing (UTC+8) / 23:38 PST (Dec 16)
+**His words**: Our compute is also shocked
+**Original post**: @jsnnsa — i can't believe how hard openai cooked im shocked
+**Engagement**: ❤ 252 | 🔁 4 | 💬 89 | 📅 3 | 👁 14.8K
+**Link**: https://x.com/thsottiaux/status/2133466801183076782
+**Original link**: https://x.com/jsnnsa/status/2133235007288144331
 
 Previous items remain available in the logs.
 
