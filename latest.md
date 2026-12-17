@@ -1,12 +1,16 @@
 # Latest Scan
 
-**Scan time**: 2026-12-18 03:02 Beijing time (UTC+8) / 11:02 PST (Dec 17)
+**Scan time**: 2026-12-18 04:02 Beijing time (UTC+8) / 12:02 PST (Dec 17)
 
-**New activity**: No
-
-No new posts since the previous scan.
+**New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 03:14 Beijing (UTC+8) / 11:14 PST (Dec 17)
+**Content**: Send this to your admin (quoting @DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID. No extra setup, no additional sign-ins, same permissions.)
+**Engagement**: ❤ 856 | 🔁 32 | 💬 335 | 📅 203 | 👁 90.2K
+**Link**: https://x.com/thsottiaux/status/2133642033437065443
+**Quoted link**: https://x.com/DaniyalMohaa/status/2133637258947235851
 
 **Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 16)
 **Content**: RT @localghost: Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place.
@@ -24,14 +28,14 @@ Will we see some new computer input methods soon?
 **Time**: 16:04 Beijing (UTC+8) / 00:04 PST
 **His words**: Maybe we should all take 2 months off
 **Original post**: @bcherny — discussing “Tech Credit”: engineers on the team deferring work to the future when newer models will handle it more easily, as a side effect of accelerating progress.
-**Engagement**: ❤ 726 | 🔁 10 | 💬 216 | 📅 18 | 👁 90.0K
+**Engagement**: ❤ 767 | 🔁 10 | 💬 222 | 📅 18 | 👁 93.2K
 **Link**: https://x.com/thsottiaux/status/2133473420990136781
 **Original link**: https://x.com/bcherny/status/2133385146942529738
 
 **Time**: 15:44 Beijing (UTC+8) / 23:44 PST (Dec 16)
 **His words**: Ship it
 **Original post**: @ajambrosino — so I have a PR up for this
-**Engagement**: ❤ 93 | 🔁 3 | 💬 70 | 📅 2 | 👁 37.2K
+**Engagement**: ❤ 94 | 🔁 3 | 💬 70 | 📅 2 | 👁 38.8K
 **Link**: https://x.com/thsottiaux/status/2133468245072163001
 **Original link**: https://x.com/ajambrosino/status/2133441554295709907
 
