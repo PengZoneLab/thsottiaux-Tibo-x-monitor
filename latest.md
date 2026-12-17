@@ -1,10 +1,16 @@
 # Latest Scan
 
-**Scan time**: 2026-12-17 13:02 Beijing time (UTC+8) / 21:02 PST (Dec 16)
+**Scan time**: 2026-12-17 14:04 Beijing time (UTC+8) / 22:04 PST (Dec 16)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 16)
+**Content**: RT @localghost: Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place.
+Will we see some new computer input methods soon?
+**Engagement**: ❤ 0 | 🔁 930 | 💬 0 | 📅 0 | 👁 16.1K
+**Link**: https://x.com/thsottiaux/status/2133436434996760604
 
 **Time**: 04:57 Beijing (UTC+8) / 12:57 PST (Dec 15)
 **Content**: Skydive + GPT-6.3 Astra in persistent mode
@@ -13,10 +19,17 @@
 
 ### Most recent replies
 
+**Time**: 13:40 Beijing (UTC+8) / 21:40 PST (Dec 16)
+**His words**: How about we merge all the input boxes in the universe together
+**Original post**: @simonbs — I'm glad OpenAI has merged Chat and Work. Now merge ChatGPT and Codex. We only need one input field for our prompts.
+**Engagement**: ❤ 219 | 🔁 2 | 💬 118 | 📅 4 | 👁 18.1K
+**Link**: https://x.com/thsottiaux/status/2133437198343274887
+**Original link**: https://x.com/simonbs/status/2133113219283607875
+
 **Time**: 07:36 Beijing (UTC+8) / 15:36 PST (Dec 16)
 **His words**: Welcome back
 **Original post**: @amorriscode — Today was my (second) first day at Anthropic. Anthropic was founded to develop AI responsibly, and I desperately want AI to go well. With the right approach, humanity can live in a world of unprecedented abundance. When the stakes are this high, it's easy to feel like nothing you do matters. But if you're not at the table, you opt out of having any impact at all. I can't imagine a better place to do my life's work.
-**Engagement**: ❤ 369 | 🔁 2 | 💬 116 | 📅 8 | 👁 87.0K
+**Engagement**: ❤ 409 | 🔁 2 | 💬 120 | 📅 9 | 👁 97.8K
 **Link**: https://x.com/thsottiaux/status/2133345435494523380
 **Original link**: https://x.com/amorriscode/status/2133081651118838174
 
@@ -26,13 +39,6 @@
 **Engagement**: ❤ 1028 | 🔁 5 | 💬 81 | 📅 21 | 👁 107.4K
 **Link**: https://x.com/thsottiaux/status/2133034930909409477
 **Original link**: https://x.com/Nonsolay/status/2132848817775182187
-
-**Time**: 04:59 Beijing (UTC+8) / 12:59 PST (Dec 15)
-**His words**: Cool setup
-**Original post**: @mert_gulsun — skydive is a great harness, but it’s hobbled by terra. i made it play age of empires ii against 7 extreme ais. it died in the dark age then i had astra in codex analyze its replays and coach it live in a 1v1 it reached imperial age, queued 65 knights and lost on relics
-**Engagement**: ❤ 251 | 🔁 2 | 💬 30 | 📅 4 | 👁 53.3K
-**Link**: https://x.com/thsottiaux/status/2132943667291984182
-**Original link**: https://x.com/mert_gulsun/status/2132930294047195472
 
 Previous items remain available in the logs.
 
