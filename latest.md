@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-19 05:04 Beijing time (UTC+8) / 13:04 PST (Dec 18)
+**Scan time**: 2026-12-19 12:07 Beijing time (UTC+8) / 20:07 PST (Dec 18)
 
 **New activity**: No
 
@@ -8,12 +8,12 @@
 
 **Time**: 09:27 Beijing (UTC+8) / 17:27 PST (Dec 17)
 **Content**: So many tokens, such little time
-**Engagement**: ❤ 10151 | 🔁 274 | 💬 4772 | 📅 352 | 👁 1.52M
+**Engagement**: ❤ 10460 | 🔁 284 | 💬 4883 | 📅 364 | 👁 1.60M
 **Link**: https://x.com/thsottiaux/status/2133735828254077216
 
 **Time**: 03:14 Beijing (UTC+8) / 11:14 PST (Dec 17)
 **Content**: Send this to your admin (quoting @DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID. No extra setup, no additional sign-ins, same permissions.)
-**Engagement**: ❤ 2347 | 🔁 96 | 💬 720 | 📅 707 | 👁 594.7K
+**Engagement**: ❤ 2377 | 🔁 96 | 💬 724 | 📅 712 | 👁 612.9K
 **Link**: https://x.com/thsottiaux/status/2133642033437065443
 **Quoted link**: https://x.com/DaniyalMohaa/status/2133637258947235851
 
@@ -28,7 +28,7 @@ Will we see some new computer input methods soon?
 **Time**: 16:04 Beijing (UTC+8) / 00:04 PST (Dec 17)
 **His words**: Maybe we should all take 2 months off
 **Original post**: @bcherny — As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster. This is a side effect of accelerating progress... (Tech Credit phenomenon).
-**Engagement**: ❤ 1162 | 🔁 13 | 💬 251 | 📅 24 | 👁 149.1K
+**Engagement**: ❤ 1185 | 🔁 14 | 💬 254 | 📅 25 | 👁 152.8K
 **Link**: https://x.com/thsottiaux/status/2133473420990136781
 **Original link**: https://x.com/bcherny/status/2133385146942529738
 
