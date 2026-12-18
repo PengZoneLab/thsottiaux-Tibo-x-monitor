@@ -1,10 +1,15 @@
 # Latest Scan
 
-**Scan time**: 2026-12-19 17:02 Beijing time (UTC+8) / 01:02 PST (Dec 19)
+**Scan time**: 2026-12-19 18:02 Beijing time (UTC+8) / 02:02 PST
 
-**New activity**: No
+**New activity**: Yes (1 original post + 3 replies)
 
 ### Most recent original posts
+
+**Time**: 03:31 Beijing (UTC+8) / 11:31 PST (Dec 18)
+**Content**: What would make your team or company insta switch to GPT-6.3 Astra?
+**Engagement**: ❤ 1400 | 🔁 21 | 💬 1731 | 📅 55 | 👁 107.5K
+**Link**: https://x.com/thsottiaux/status/2134008577266188647
 
 **Time**: 09:27 Beijing (UTC+8) / 17:27 PST (Dec 17)
 **Content**: So many tokens, such little time
@@ -17,34 +22,28 @@
 **Link**: https://x.com/thsottiaux/status/2133642033437065443
 **Quoted link**: https://x.com/DaniyalMohaa/status/2133637258947235851
 
-**Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 16)
-**Content**: RT @localghost: Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place.
-Will we see some new computer input methods soon?
-**Engagement**: ❤ 0 | 🔁 1552 | 💬 0 | 📅 0 | 👁 37.0K
-**Link**: https://x.com/thsottiaux/status/2133436434996760604
-
 ### Most recent replies
 
-**Time**: 16:04 Beijing (UTC+8) / 00:04 PST (Dec 17)
-**His words**: Maybe we should all take 2 months off
-**Original post**: @bcherny — As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster. This is a side effect of accelerating progress... (Tech Credit phenomenon).
-**Engagement**: ❤ 1253 | 🔁 14 | 💬 262 | 📅 27 | 👁 171.2K
-**Link**: https://x.com/thsottiaux/status/2133473420990136781
-**Original link**: https://x.com/bcherny/status/2133385146942529738
+**Time**: 03:58 Beijing (UTC+8) / 11:58 PST (Dec 18)
+**His words**: Persistent is persistent. Mild shock.
+**Original post**: @AdamHoltererer — Persistent mode really burns your limits. It doesn't use more per call than High or xhigh. It just doesn't stop, so one prompt turns into thousands of calls.
+**Engagement**: ❤ 69 | 🔁 0 | 💬 19 | 📅 3 | 👁 2.6K
+**Link**: https://x.com/thsottiaux/status/2134015428137558171
+**Original link**: https://x.com/AdamHoltererer/status/2133996118807835046
 
-**Time**: 15:44 Beijing (UTC+8) / 23:44 PST (Dec 16)
-**His words**: Ship it
-**Original post**: @ajambrosino — so I have a PR up for this
-**Engagement**: ❤ 119 | 🔁 3 | 💬 73 | 📅 3 | 👁 69.4K
-**Link**: https://x.com/thsottiaux/status/2133468245072163001
-**Original link**: https://x.com/ajambrosino/status/2133441554295709907
+**Time**: 03:54 Beijing (UTC+8) / 11:54 PST (Dec 18)
+**His words**: pls fix
+**Original post**: @ajambrosino — these days i drop a screenshot into codex with a "pls fix" and it just seems to work
+**Engagement**: ❤ 53 | 🔁 0 | 💬 30 | 📅 0 | 👁 4.5K
+**Link**: https://x.com/thsottiaux/status/2134014569794417020
+**Original link**: https://x.com/ajambrosino/status/2133955744223691071
 
-**Time**: 15:43 Beijing (UTC+8) / 23:43 PST (Dec 16)
-**His words**: Game is on
-**Original post**: @simonw — I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps
-**Engagement**: ❤ 397 | 🔁 4 | 💬 94 | 📅 6 | 👁 59.4K
-**Link**: https://x.com/thsottiaux/status/2133468075425227139
-**Original link**: https://x.com/simonw/status/2133049126451544567
+**Time**: 03:40 Beijing (UTC+8) / 11:40 PST (Dec 18)
+**His words**: Welcome
+**Original post**: @Xentrilo — Already switched. The extra usage helped a ton. And the quality of 63 Astra orchestration is next level. Kudos! (in reply to Tibo’s thread on what would make teams switch to GPT-6.3 Astra)
+**Engagement**: ❤ 66 | 🔁 0 | 💬 17 | 📅 0 | 👁 12.6K
+**Link**: https://x.com/thsottiaux/status/2134010976093561292
+**Original link**: https://x.com/Xentrilo/status/2134008844510748698
 
 Previous items remain available in the logs.
 
