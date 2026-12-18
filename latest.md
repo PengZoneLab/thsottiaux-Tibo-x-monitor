@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-18 16:04 Beijing time (UTC+8) / 00:04 PST
+**Scan time**: 2026-12-19 07:03 Beijing time (UTC+8) / 15:03 PST (Dec 18)
 
 **New activity**: No
 
@@ -8,12 +8,12 @@
 
 **Time**: 09:27 Beijing (UTC+8) / 17:27 PST (Dec 17)
 **Content**: So many tokens, such little time
-**Engagement**: ❤ 8028 | 🔁 220 | 💬 3864 | 📅 264 | 👁 1.06M
+**Engagement**: ❤ 8587 | 🔁 235 | 💬 4092 | 📅 281 | 👁 1.17M
 **Link**: https://x.com/thsottiaux/status/2133735828254077216
 
 **Time**: 03:14 Beijing (UTC+8) / 11:14 PST (Dec 17)
 **Content**: Send this to your admin (quoting @DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID. No extra setup, no additional sign-ins, same permissions.)
-**Engagement**: ❤ 2144 | 🔁 90 | 💬 689 | 📅 650 | 👁 493.7K
+**Engagement**: ❤ 2197 | 🔁 91 | 💬 690 | 📅 665 | 👁 516.7K
 **Link**: https://x.com/thsottiaux/status/2133642033437065443
 **Quoted link**: https://x.com/DaniyalMohaa/status/2133637258947235851
 
@@ -25,10 +25,10 @@ Will we see some new computer input methods soon?
 
 ### Most recent replies
 
-**Time**: 16:04 Beijing (UTC+8) / 00:04 PST
+**Time**: 16:04 Beijing (UTC+8) / 00:04 PST (Dec 17)
 **His words**: Maybe we should all take 2 months off
-**Original post**: @bcherny — discussing “Tech Credit”: engineers on the team deferring work to the future when newer models will handle it more easily, as a side effect of accelerating progress.
-**Engagement**: ❤ 1080 | 🔁 12 | 💬 242 | 📅 22 | 👁 132.3K
+**Original post**: @bcherny — As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster. This is a side effect of accelerating progress... (Tech Credit phenomenon).
+**Engagement**: ❤ 1095 | 🔁 12 | 💬 243 | 📅 22 | 👁 135.9K
 **Link**: https://x.com/thsottiaux/status/2133473420990136781
 **Original link**: https://x.com/bcherny/status/2133385146942529738
 
@@ -48,6 +48,7 @@ Will we see some new computer input methods soon?
 
 Previous items remain available in the logs.
 
+Full record for Dec 19: [logs/2026-12-19.md](logs/2026-12-19.md).
 Full record for Dec 18: [logs/2026-12-18.md](logs/2026-12-18.md).
 Full record for Dec 17: [logs/2026-12-17.md](logs/2026-12-17.md).
 Full record for Dec 16: [logs/2026-12-16.md](logs/2026-12-16.md).
