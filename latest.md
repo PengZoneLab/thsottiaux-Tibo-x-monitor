@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-18 12:02 Beijing time (UTC+8) / 20:02 PST (Dec 17)
+**Scan time**: 2026-12-18 13:02 Beijing time (UTC+8) / 21:02 PST (Dec 17)
 
 **New activity**: No
 
@@ -8,12 +8,12 @@
 
 **Time**: 09:27 Beijing (UTC+8) / 17:27 PST (Dec 17)
 **Content**: So many tokens, such little time
-**Engagement**: ❤ 5137 | 🔁 150 | 💬 2597 | 📅 158 | 👁 495.0K
+**Engagement**: ❤ 6022 | 🔁 176 | 💬 2982 | 📅 186 | 👁 643.9K
 **Link**: https://x.com/thsottiaux/status/2133735828254077216
 
 **Time**: 03:14 Beijing (UTC+8) / 11:14 PST (Dec 17)
 **Content**: Send this to your admin (quoting @DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID. No extra setup, no additional sign-ins, same permissions.)
-**Engagement**: ❤ 1907 | 🔁 75 | 💬 654 | 📅 576 | 👁 388.4K
+**Engagement**: ❤ 1965 | 🔁 78 | 💬 661 | 📅 599 | 👁 414.7K
 **Link**: https://x.com/thsottiaux/status/2133642033437065443
 **Quoted link**: https://x.com/DaniyalMohaa/status/2133637258947235851
 
@@ -28,7 +28,7 @@ Will we see some new computer input methods soon?
 **Time**: 16:04 Beijing (UTC+8) / 00:04 PST
 **His words**: Maybe we should all take 2 months off
 **Original post**: @bcherny — discussing “Tech Credit”: engineers on the team deferring work to the future when newer models will handle it more easily, as a side effect of accelerating progress.
-**Engagement**: ❤ 1007 | 🔁 12 | 💬 241 | 📅 22 | 👁 119.2K
+**Engagement**: ❤ 1029 | 🔁 12 | 💬 240 | 📅 22 | 👁 122.5K
 **Link**: https://x.com/thsottiaux/status/2133473420990136781
 **Original link**: https://x.com/bcherny/status/2133385146942529738
 
