@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-19 14:04 Beijing time (UTC+8) / 22:04 PST (Dec 18)
+**Scan time**: 2026-12-19 15:06 Beijing time (UTC+8) / 23:06 PST (Dec 18)
 
 **New activity**: Yes
 
@@ -8,56 +8,51 @@
 
 **Time**: 13:41 Beijing (UTC+8) / 21:41 PST (Dec 18)
 **Content**: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. (quoting @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.)
-**Engagement**: ❤ 3113 | 🔁 265 | 💬 682 | 📅 199 | 👁 116K
+**Engagement**: ❤ 8925 | 🔁 660 | 💬 1452 | 📅 687 | 👁 498K
 **Link**: https://x.com/thsottiaux/status/2134162240869916889
 **Quoted link**: https://x.com/kimmonismus/status/2133941874406859131
 
 **Time**: 13:40 Beijing (UTC+8) / 21:40 PST (Dec 18)
 **Content**: Microsoft Windows (quoting @ChatGPT: Skydive into the ChatGPT desktop app for Windows. And a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.)
-**Engagement**: ❤ 628 | 🔁 25 | 💬 214 | 📅 27 | 👁 59K
+**Engagement**: ❤ 1137 | 🔁 37 | 💬 287 | 📅 50 | 👁 125K
 **Link**: https://x.com/thsottiaux/status/2134161957360218387
 **Quoted link**: https://x.com/ChatGPT/status/2134029835479499198
 
 **Time**: 03:33 Beijing (UTC+8) / 11:33 PST (Dec 18)
 **Content**: Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. (quoting @OpenAI: A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: Live video to talk about what you’re seeing; Better reasoning and instruction following; Screen sharing to show what’s happening on your phone; 15 new voices in ChatGPT and more natural accents across languages.)
-**Engagement**: ❤ 3623 | 🔁 146 | 💬 728 | 📅 433 | 👁 338K
+**Engagement**: ❤ 4099 | 🔁 161 | 💬 831 | 📅 503 | 👁 439K
 **Link**: https://x.com/thsottiaux/status/2134009075126161575
 **Quoted link**: https://x.com/OpenAI/status/2133960979360985268
 
-**Time**: 03:31 Beijing (UTC+8) / 11:31 PST (Dec 18)
-**Content**: What would make your team or company insta switch to GPT-6.3 Astra?
-**Engagement**: ❤ 5086 | 🔁 82 | 💬 4818 | 📅 285 | 👁 796K
-**Link**: https://x.com/thsottiaux/status/2134008577266188647
-
 ### Most recent replies
 
-**Time**: 03:34 Beijing (UTC+8) / 11:34 PST (Dec 18)
-**His words**: Ask skydive to do this for you
-**Original post**: @ChatGPT — Get to your dot faster on your Mac. Add it to your menu bar by going to your dot’s profile > Customize > Menu bar.
-**Engagement**: ❤ 42 | 🔁 3 | 💬 13 | 📅 8 | 👁 13K
-**Link**: https://x.com/thsottiaux/status/2134009320413020164
-**Original link**: https://x.com/ChatGPT/status/2133750215706571160
+**Time**: 14:44 Beijing (UTC+8) / 22:44 PST (Dec 18)
+**His words**: Fav update
+**Original post**: @_samirism — ⌘ + . quick access to your dot from anywhere on your mac
+**Engagement**: ❤ 87 | 🔁 2 | 💬 20 | 📅 3 | 👁 11K
+**Link**: https://x.com/thsottiaux/status/2134177924639232227
+**Original link**: https://x.com/_samirism/status/2133818711358538227
+
+**Time**: 14:43 Beijing (UTC+8) / 22:43 PST (Dec 18)
+**His words**: Careful. You're spitting facts.
+**Original post**: @AdamHoltererer — People said your ChatGPT limit got cut in half, but that is not happening to me at all
+**Engagement**: ❤ 116 | 🔁 2 | 💬 39 | 📅 0 | 👁 9K
+**Link**: https://x.com/thsottiaux/status/2134177788513161531
+**Original link**: https://x.com/AdamHoltererer/status/2134045938683707632
+
+**Time**: 14:41 Beijing (UTC+8) / 22:41 PST (Dec 18)
+**His words**: You forgot persistent mode. And then don't forget to megacook.
+**Original post**: @heyraj__ — okay boss (quoting Tibo’s reset announcement)
+**Engagement**: ❤ 233 | 🔁 5 | 💬 36 | 📅 16 | 👁 12K
+**Link**: https://x.com/thsottiaux/status/2134177160902721911
+**Original link**: https://x.com/heyraj__/status/2134176597838327882
 
 **Time**: 03:58 Beijing (UTC+8) / 11:58 PST (Dec 18)
 **His words**: Persistent is persistent. Mild shock.
 **Original post**: @AdamHoltererer — Persistent mode really burns your limits. It doesn't use more per call than High or xhigh. It just doesn't stop, so one prompt turns into thousands of calls.
-**Engagement**: ❤ 1029 | 🔁 8 | 💬 105 | 📅 14 | 👁 48K
+**Engagement**: ❤ 1142 | 🔁 9 | 💬 119 | 📅 17 | 👁 63K
 **Link**: https://x.com/thsottiaux/status/2134015428137558171
 **Original link**: https://x.com/AdamHoltererer/status/2133996118807835046
-
-**Time**: 03:54 Beijing (UTC+8) / 11:54 PST (Dec 18)
-**His words**: pls fix
-**Original post**: @ajambrosino — these days i drop a screenshot into codex with a "pls fix" and it just seems to work
-**Engagement**: ❤ 699 | 🔁 5 | 💬 95 | 📅 7 | 👁 69K
-**Link**: https://x.com/thsottiaux/status/2134014569794417020
-**Original link**: https://x.com/ajambrosino/status/2133955744223691071
-
-**Time**: 03:40 Beijing (UTC+8) / 11:40 PST (Dec 18)
-**His words**: Welcome
-**Original post**: @Xentrilo — Already switched. The extra usage helped a ton. And the quality of 63 Astra orchestration is next level. Kudos! (in reply to Tibo’s thread on what would make teams switch to GPT-6.3 Astra)
-**Engagement**: ❤ 243 | 🔁 0 | 💬 46 | 📅 1 | 👁 107K
-**Link**: https://x.com/thsottiaux/status/2134010976093561292
-**Original link**: https://x.com/Xentrilo/status/2134008844510748698
 
 Previous items remain available in the logs.
 
