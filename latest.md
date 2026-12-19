@@ -1,10 +1,22 @@
 # Latest Scan
 
-**Scan time**: 2026-12-19 13:02 Beijing time (UTC+8) / 21:02 PST (Dec 18)
+**Scan time**: 2026-12-19 14:04 Beijing time (UTC+8) / 22:04 PST (Dec 18)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 13:41 Beijing (UTC+8) / 21:41 PST (Dec 18)
+**Content**: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. (quoting @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.)
+**Engagement**: ❤ 3113 | 🔁 265 | 💬 682 | 📅 199 | 👁 116K
+**Link**: https://x.com/thsottiaux/status/2134162240869916889
+**Quoted link**: https://x.com/kimmonismus/status/2133941874406859131
+
+**Time**: 13:40 Beijing (UTC+8) / 21:40 PST (Dec 18)
+**Content**: Microsoft Windows (quoting @ChatGPT: Skydive into the ChatGPT desktop app for Windows. And a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.)
+**Engagement**: ❤ 628 | 🔁 25 | 💬 214 | 📅 27 | 👁 59K
+**Link**: https://x.com/thsottiaux/status/2134161957360218387
+**Quoted link**: https://x.com/ChatGPT/status/2134029835479499198
 
 **Time**: 03:33 Beijing (UTC+8) / 11:33 PST (Dec 18)
 **Content**: Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. (quoting @OpenAI: A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: Live video to talk about what you’re seeing; Better reasoning and instruction following; Screen sharing to show what’s happening on your phone; 15 new voices in ChatGPT and more natural accents across languages.)
@@ -16,17 +28,6 @@
 **Content**: What would make your team or company insta switch to GPT-6.3 Astra?
 **Engagement**: ❤ 5086 | 🔁 82 | 💬 4818 | 📅 285 | 👁 796K
 **Link**: https://x.com/thsottiaux/status/2134008577266188647
-
-**Time**: 09:27 Beijing (UTC+8) / 17:27 PST (Dec 17)
-**Content**: So many tokens, such little time
-**Engagement**: ❤ 12222 | 🔁 311 | 💬 5585 | 📅 422 | 👁 2.2M
-**Link**: https://x.com/thsottiaux/status/2133735828254077216
-
-**Time**: 03:14 Beijing (UTC+8) / 11:14 PST (Dec 17)
-**Content**: Send this to your admin (quoting @DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID. No extra setup, no additional sign-ins, same permissions.)
-**Engagement**: ❤ 2606 | 🔁 105 | 💬 744 | 📅 784 | 👁 771K
-**Link**: https://x.com/thsottiaux/status/2133642033437065443
-**Quoted link**: https://x.com/DaniyalMohaa/status/2133637258947235851
 
 ### Most recent replies
 
