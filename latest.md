@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-19 17:04 Beijing time (UTC+8) / 01:04 PST (Dec 19)
+**Scan time**: 2026-12-19 18:03 Beijing time (UTC+8) / 02:03 PST (Dec 19)
 
 **New activity**: No
 
@@ -31,21 +31,21 @@ No new posts since the previous scan.
 **Time**: 14:44 Beijing (UTC+8) / 22:44 PST (Dec 18)
 **His words**: Fav update
 **Original post**: @_samirism — ⌘ + . quick access to your dot from anywhere on your mac
-**Engagement**: ❤ 118 | 🔁 3 | 💬 23 | 📅 3 | 👁 18K
+**Engagement**: ❤ 144 | 🔁 4 | 💬 23 | 📅 4 | 👁 23K
 **Link**: https://x.com/thsottiaux/status/2134177924639232227
 **Original link**: https://x.com/_samirism/status/2133818711358538227
 
 **Time**: 14:43 Beijing (UTC+8) / 22:43 PST (Dec 18)
 **His words**: Careful. You're spitting facts.
 **Original post**: @AdamHoltererer — People said your ChatGPT limit got cut in half, but that is not happening to me at all
-**Engagement**: ❤ 239 | 🔁 2 | 💬 74 | 📅 2 | 👁 24K
+**Engagement**: ❤ 400 | 🔁 3 | 💬 113 | 📅 6 | 👁 46K
 **Link**: https://x.com/thsottiaux/status/2134177788513161531
 **Original link**: https://x.com/AdamHoltererer/status/2134045938683707632
 
 **Time**: 14:41 Beijing (UTC+8) / 22:41 PST (Dec 18)
 **His words**: You forgot persistent mode. And then don't forget to megacook.
 **Original post**: @heyraj__ — okay boss (quoting Tibo’s reset announcement)
-**Engagement**: ❤ 511 | 🔁 8 | 💬 57 | 📅 19 | 👁 26K
+**Engagement**: ❤ 833 | 🔁 13 | 💬 69 | 📅 27 | 👁 48K
 **Link**: https://x.com/thsottiaux/status/2134177160902721911
 **Original link**: https://x.com/heyraj__/status/2134176597838327882
 
