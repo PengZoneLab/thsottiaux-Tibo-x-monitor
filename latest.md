@@ -1,10 +1,10 @@
 # Latest Scan
 
-**Scan time**: 2026-12-20 02:11 Beijing time (UTC+8) / 10:11 PST (Dec 19)
+**Scan time**: 2026-12-20 03:52 Beijing time (UTC+8) / 11:52 PST (Dec 19)
 
-**New activity**: No
+**New activity**: Yes
 
-No new posts since the previous scan.
+New reply added.
 
 ### Most recent original posts
 
@@ -28,6 +28,13 @@ No new posts since the previous scan.
 
 ### Most recent replies
 
+**Time**: 02:24 Beijing (UTC+8) / 10:24 PST (Dec 19)
+**His words**: Didn't expect it to be #1
+**Original post**: @AdamHoltererer — GPT-6.3 Astra has been dropping in popularity on PriorsBench since launch
+**Engagement**: ❤ 590 | 🔁 5 | 💬 99 | 📅 8 | 👁 29K
+**Link**: https://x.com/thsottiaux/status/2134354170841055365
+**Original link**: https://x.com/AdamHoltererer/status/2134343133051937217
+
 **Time**: 14:44 Beijing (UTC+8) / 22:44 PST (Dec 18)
 **His words**: Fav update
 **Original post**: @_samirism — ⌘ + . quick access to your dot from anywhere on your mac
@@ -48,13 +55,6 @@ No new posts since the previous scan.
 **Engagement**: ❤ 1721 | 🔁 18 | 💬 102 | 📅 55 | 👁 107K
 **Link**: https://x.com/thsottiaux/status/2134177160902721911
 **Original link**: https://x.com/heyraj__/status/2134176597838327882
-
-**Time**: 03:58 Beijing (UTC+8) / 11:58 PST (Dec 18)
-**His words**: Persistent is persistent. Mild shock.
-**Original post**: @AdamHoltererer — Persistent mode really burns your limits. It doesn't use more per call than High or xhigh. It just doesn't stop, so one prompt turns into thousands of calls.
-**Engagement**: ❤ 1387 | 🔁 10 | 💬 127 | 📅 19 | 👁 80K
-**Link**: https://x.com/thsottiaux/status/2134015428137558171
-**Original link**: https://x.com/AdamHoltererer/status/2133996118807835046
 
 Previous items remain available in the logs.
 
