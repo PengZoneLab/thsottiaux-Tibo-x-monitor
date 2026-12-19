@@ -1,10 +1,16 @@
 # Latest Scan
 
-**Scan time**: 2026-12-20 06:03 Beijing time (UTC+8) / 14:03 PST (Dec 19)
+**Scan time**: 2026-12-20 07:02 Beijing time (UTC+8) / 15:02 PST (Dec 19)
 
 **New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 19)
+**Content**: Back to 100%. What will you do this weekend? (quoting his earlier announcement: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.)
+**Engagement**: ❤ 3354 | 🔁 121 | 💬 1040 | 📅 99 | 👁 112.5K
+**Link**: https://x.com/thsottiaux/status/2134413765903069224
+**Quoted link**: https://x.com/thsottiaux/status/2134162240869916889
 
 **Time**: 13:41 Beijing (UTC+8) / 21:41 PST (Dec 18)
 **Content**: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. (quoting @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.)
@@ -18,25 +24,19 @@
 **Link**: https://x.com/thsottiaux/status/2134161957360218387
 **Quoted link**: https://x.com/ChatGPT/status/2134029835479499198
 
-**Time**: 03:33 Beijing (UTC+8) / 11:33 PST (Dec 18)
-**Content**: Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. (quoting @OpenAI: A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: Live video to talk about what you’re seeing; Better reasoning and instruction following; Screen sharing to show what’s happening on your phone; 15 new voices in ChatGPT and more natural accents across languages.)
-**Engagement**: ❤ 4788 | 🔁 181 | 💬 876 | 📅 594 | 👁 574K
-**Link**: https://x.com/thsottiaux/status/2134009075126161575
-**Quoted link**: https://x.com/OpenAI/status/2133960979360985268
-
 ### Most recent replies
 
 **Time**: 05:41 Beijing (UTC+8) / 13:41 PST (Dec 19)
 **His words**: ❤️
 **Original post**: @iambenslater — I have an apology for the development team at @OpenAI. When I first started using Skydive and it had no voice interface, I commented that this was the wrong move. Now that I've used Skydive almost exclusively as a work interface since launch, I was wrong. The text message interface is quite possibly the best user experience I've ever encountered. Thank you to [team members]. You guys rock.
-**Engagement**: ❤ 47 | 🔁 1 | 💬 20 | 📅 0 | 👁 3.7K
+**Engagement**: ❤ 105 | 🔁 2 | 💬 30 | 📅 2 | 👁 9.1K
 **Link**: https://x.com/thsottiaux/status/2134403812685468082
 **Original link**: https://x.com/iambenslater/status/2133764566895243657
 
 **Time**: 05:36 Beijing (UTC+8) / 13:36 PST (Dec 19)
 **His words**: Try harder
 **Original post**: @danyay — I cannot run out of GPT-6.3 Astra usage. I have spent every day this week pushing it for 8+ hours in multiple threads and still over 40% usage remaining. I see no need to use 6.2-Sol anymore. One thing though, it was a LOT faster when it came out than it is now, definitely the slowest vs Opus and Neon. (quoting Tibo’s reset announcement)
-**Engagement**: ❤ 166 | 🔁 3 | 💬 40 | 📅 3 | 👁 6.7K
+**Engagement**: ❤ 363 | 🔁 5 | 💬 77 | 📅 4 | 👁 15.5K
 **Link**: https://x.com/thsottiaux/status/2134402533372358992
 **Original link**: https://x.com/danyay/status/2134162911241126176
 
