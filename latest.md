@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-19 07:04 Beijing time (UTC+8) / 15:04 PST
+**Scan time**: 2026-12-19 08:03 Beijing time (UTC+8) / 16:03 PST
 
 **New activity**: No
 
@@ -8,23 +8,23 @@
 
 **Time**: 03:33 Beijing (UTC+8) / 11:33 PST (Dec 18)
 **Content**: Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. (quoting @OpenAI: A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: Live video to talk about what you’re seeing; Better reasoning and instruction following; Screen sharing to show what’s happening on your phone; 15 new voices in ChatGPT and more natural accents across languages.)
-**Engagement**: ❤ 1687 | 🔁 66 | 💬 397 | 📅 160 | 👁 113K
+**Engagement**: ❤ 2945 | 🔁 111 | 💬 582 | 📅 327 | 👁 224K
 **Link**: https://x.com/thsottiaux/status/2134009075126161575
 **Quoted link**: https://x.com/OpenAI/status/2133960979360985268
 
 **Time**: 03:31 Beijing (UTC+8) / 11:31 PST (Dec 18)
 **Content**: What would make your team or company insta switch to GPT-6.3 Astra?
-**Engagement**: ❤ 2666 | 🔁 38 | 💬 2907 | 📅 138 | 👁 259.4K
+**Engagement**: ❤ 4090 | 🔁 64 | 💬 3988 | 📅 224 | 👁 526K
 **Link**: https://x.com/thsottiaux/status/2134008577266188647
 
 **Time**: 09:27 Beijing (UTC+8) / 17:27 PST (Dec 17)
 **Content**: So many tokens, such little time
-**Engagement**: ❤ 11874 | 🔁 308 | 💬 5480 | 📅 412 | 👁 2.03M
+**Engagement**: ❤ 12065 | 🔁 310 | 💬 5529 | 📅 417 | 👁 2.1M
 **Link**: https://x.com/thsottiaux/status/2133735828254077216
 
 **Time**: 03:14 Beijing (UTC+8) / 11:14 PST (Dec 17)
 **Content**: Send this to your admin (quoting @DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID. No extra setup, no additional sign-ins, same permissions.)
-**Engagement**: ❤ 2576 | 🔁 105 | 💬 739 | 📅 778 | 👁 721.2K
+**Engagement**: ❤ 2591 | 🔁 105 | 💬 740 | 📅 780 | 👁 742K
 **Link**: https://x.com/thsottiaux/status/2133642033437065443
 **Quoted link**: https://x.com/DaniyalMohaa/status/2133637258947235851
 
@@ -33,28 +33,28 @@
 **Time**: 03:34 Beijing (UTC+8) / 11:34 PST (Dec 18)
 **His words**: Ask skydive to do this for you
 **Original post**: @ChatGPT — Get to your dot faster on your Mac. Add it to your menu bar by going to your dot’s profile > Customize > Menu bar.
-**Engagement**: ❤ 21 | 🔁 1 | 💬 13 | 📅 4 | 👁 5.8K
+**Engagement**: ❤ 32 | 🔁 1 | 💬 14 | 📅 6 | 👁 9.5K
 **Link**: https://x.com/thsottiaux/status/2134009320413020164
 **Original link**: https://x.com/ChatGPT/status/2133750215706571160
 
 **Time**: 03:58 Beijing (UTC+8) / 11:58 PST (Dec 18)
 **His words**: Persistent is persistent. Mild shock.
 **Original post**: @AdamHoltererer — Persistent mode really burns your limits. It doesn't use more per call than High or xhigh. It just doesn't stop, so one prompt turns into thousands of calls.
-**Engagement**: ❤ 684 | 🔁 5 | 💬 76 | 📅 11 | 👁 22.7K
+**Engagement**: ❤ 855 | 🔁 6 | 💬 87 | 📅 12 | 👁 31K
 **Link**: https://x.com/thsottiaux/status/2134015428137558171
 **Original link**: https://x.com/AdamHoltererer/status/2133996118807835046
 
 **Time**: 03:54 Beijing (UTC+8) / 11:54 PST (Dec 18)
 **His words**: pls fix
 **Original post**: @ajambrosino — these days i drop a screenshot into codex with a "pls fix" and it just seems to work
-**Engagement**: ❤ 412 | 🔁 4 | 💬 71 | 📅 4 | 👁 28.8K
+**Engagement**: ❤ 568 | 🔁 4 | 💬 82 | 📅 7 | 👁 43K
 **Link**: https://x.com/thsottiaux/status/2134014569794417020
 **Original link**: https://x.com/ajambrosino/status/2133955744223691071
 
 **Time**: 03:40 Beijing (UTC+8) / 11:40 PST (Dec 18)
 **His words**: Welcome
 **Original post**: @Xentrilo — Already switched. The extra usage helped a ton. And the quality of 63 Astra orchestration is next level. Kudos! (in reply to Tibo’s thread on what would make teams switch to GPT-6.3 Astra)
-**Engagement**: ❤ 167 | 🔁 0 | 💬 32 | 📅 1 | 👁 45.9K
+**Engagement**: ❤ 207 | 🔁 0 | 💬 37 | 📅 1 | 👁 66K
 **Link**: https://x.com/thsottiaux/status/2134010976093561292
 **Original link**: https://x.com/Xentrilo/status/2134008844510748698
 
