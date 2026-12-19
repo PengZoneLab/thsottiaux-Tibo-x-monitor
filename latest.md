@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-20 09:04 Beijing time (UTC+8) / 17:04 PST (Dec 19)
+**Scan time**: 2026-12-19 20:10 Beijing time (UTC+8) / 04:10 PST (Dec 19)
 
 **New activity**: No
 
@@ -10,7 +10,7 @@ No new posts since the previous scan.
 
 **Time**: 13:41 Beijing (UTC+8) / 21:41 PST (Dec 18)
 **Content**: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. (quoting @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.)
-**Engagement**: ❤ 12154 | 🔁 839 | 💬 1831 | 📅 965 | 👁 810K
+**Engagement**: ❤ 20075 | 🔁 1241 | 💬 2679 | 📅 1633 | 👁 1.73M
 **Link**: https://x.com/thsottiaux/status/2134162240869916889
 **Quoted link**: https://x.com/kimmonismus/status/2133941874406859131
 
@@ -31,21 +31,21 @@ No new posts since the previous scan.
 **Time**: 14:44 Beijing (UTC+8) / 22:44 PST (Dec 18)
 **His words**: Fav update
 **Original post**: @_samirism — ⌘ + . quick access to your dot from anywhere on your mac
-**Engagement**: ❤ 154 | 🔁 4 | 💬 23 | 📅 5 | 👁 26K
+**Engagement**: ❤ 162 | 🔁 4 | 💬 25 | 📅 6 | 👁 28.6K
 **Link**: https://x.com/thsottiaux/status/2134177924639232227
 **Original link**: https://x.com/_samirism/status/2133818711358538227
 
 **Time**: 14:43 Beijing (UTC+8) / 22:43 PST (Dec 18)
 **His words**: Careful. You're spitting facts.
 **Original post**: @AdamHoltererer — People said your ChatGPT limit got cut in half, but that is not happening to me at all
-**Engagement**: ❤ 469 | 🔁 4 | 💬 123 | 📅 8 | 👁 54K
+**Engagement**: ❤ 533 | 🔁 4 | 💬 139 | 📅 10 | 👁 61.9K
 **Link**: https://x.com/thsottiaux/status/2134177788513161531
 **Original link**: https://x.com/AdamHoltererer/status/2134045938683707632
 
 **Time**: 14:41 Beijing (UTC+8) / 22:41 PST (Dec 18)
 **His words**: You forgot persistent mode. And then don't forget to megacook.
 **Original post**: @heyraj__ — okay boss (quoting Tibo’s reset announcement)
-**Engagement**: ❤ 952 | 🔁 13 | 💬 73 | 📅 29 | 👁 55K
+**Engagement**: ❤ 1078 | 🔁 13 | 💬 79 | 📅 31 | 👁 63.3K
 **Link**: https://x.com/thsottiaux/status/2134177160902721911
 **Original link**: https://x.com/heyraj__/status/2134176597838327882
 
@@ -58,7 +58,6 @@ No new posts since the previous scan.
 
 Previous items remain available in the logs.
 
-Full record for Dec 20: [logs/2026-12-20.md](logs/2026-12-20.md).
 Full record for Dec 19: [logs/2026-12-19.md](logs/2026-12-19.md).
 Full record for Dec 18: [logs/2026-12-18.md](logs/2026-12-18.md).
 Full record for Dec 17: [logs/2026-12-17.md](logs/2026-12-17.md).
