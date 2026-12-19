@@ -1,22 +1,20 @@
 # Latest Scan
 
-**Scan time**: 2026-12-20 05:02 Beijing time (UTC+8) / 13:02 PST (Dec 19)
+**Scan time**: 2026-12-20 06:03 Beijing time (UTC+8) / 14:03 PST (Dec 19)
 
-**New activity**: No
-
-No new posts since the previous scan.
+**New activity**: Yes
 
 ### Most recent original posts
 
 **Time**: 13:41 Beijing (UTC+8) / 21:41 PST (Dec 18)
 **Content**: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. (quoting @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.)
-**Engagement**: ❤ 26598 | 🔁 1472 | 💬 3419 | 📅 2099 | 👁 2.66M
+**Engagement**: ❤ 28660 | 🔁 1532 | 💬 3679 | 📅 2237 | 👁 2.99M
 **Link**: https://x.com/thsottiaux/status/2134162240869916889
 **Quoted link**: https://x.com/kimmonismus/status/2133941874406859131
 
 **Time**: 13:40 Beijing (UTC+8) / 21:40 PST (Dec 18)
 **Content**: Microsoft Windows (quoting @ChatGPT: Skydive into the ChatGPT desktop app for Windows. And a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.)
-**Engagement**: ❤ 2883 | 🔁 80 | 💬 479 | 📅 116 | 👁 415K
+**Engagement**: ❤ 3215 | 🔁 87 | 💬 514 | 📅 133 | 👁 470K
 **Link**: https://x.com/thsottiaux/status/2134161957360218387
 **Quoted link**: https://x.com/ChatGPT/status/2134029835479499198
 
@@ -28,33 +26,26 @@ No new posts since the previous scan.
 
 ### Most recent replies
 
+**Time**: 05:41 Beijing (UTC+8) / 13:41 PST (Dec 19)
+**His words**: ❤️
+**Original post**: @iambenslater — I have an apology for the development team at @OpenAI. When I first started using Skydive and it had no voice interface, I commented that this was the wrong move. Now that I've used Skydive almost exclusively as a work interface since launch, I was wrong. The text message interface is quite possibly the best user experience I've ever encountered. Thank you to [team members]. You guys rock.
+**Engagement**: ❤ 47 | 🔁 1 | 💬 20 | 📅 0 | 👁 3.7K
+**Link**: https://x.com/thsottiaux/status/2134403812685468082
+**Original link**: https://x.com/iambenslater/status/2133764566895243657
+
+**Time**: 05:36 Beijing (UTC+8) / 13:36 PST (Dec 19)
+**His words**: Try harder
+**Original post**: @danyay — I cannot run out of GPT-6.3 Astra usage. I have spent every day this week pushing it for 8+ hours in multiple threads and still over 40% usage remaining. I see no need to use 6.2-Sol anymore. One thing though, it was a LOT faster when it came out than it is now, definitely the slowest vs Opus and Neon. (quoting Tibo’s reset announcement)
+**Engagement**: ❤ 166 | 🔁 3 | 💬 40 | 📅 3 | 👁 6.7K
+**Link**: https://x.com/thsottiaux/status/2134402533372358992
+**Original link**: https://x.com/danyay/status/2134162911241126176
+
 **Time**: 02:24 Beijing (UTC+8) / 10:24 PST (Dec 19)
 **His words**: Didn't expect it to be #1
 **Original post**: @AdamHoltererer — GPT-6.3 Astra has been dropping in popularity on PriorsBench since launch
-**Engagement**: ❤ 723 | 🔁 6 | 💬 109 | 📅 11 | 👁 37.5K
+**Engagement**: ❤ 780 | 🔁 6 | 💬 118 | 📅 11 | 👁 42.7K
 **Link**: https://x.com/thsottiaux/status/2134354170841055365
 **Original link**: https://x.com/AdamHoltererer/status/2134343133051937217
-
-**Time**: 14:44 Beijing (UTC+8) / 22:44 PST (Dec 18)
-**His words**: Fav update
-**Original post**: @_samirism — ⌘ + . quick access to your dot from anywhere on your mac
-**Engagement**: ❤ 233 | 🔁 4 | 💬 35 | 📅 7 | 👁 45K
-**Link**: https://x.com/thsottiaux/status/2134177924639232227
-**Original link**: https://x.com/_samirism/status/2133818711358538227
-
-**Time**: 14:43 Beijing (UTC+8) / 22:43 PST (Dec 18)
-**His words**: Careful. You're spitting facts.
-**Original post**: @AdamHoltererer — People said your ChatGPT limit got cut in half, but that is not happening to me at all
-**Engagement**: ❤ 854 | 🔁 7 | 💬 195 | 📅 12 | 👁 104K
-**Link**: https://x.com/thsottiaux/status/2134177788513161531
-**Original link**: https://x.com/AdamHoltererer/status/2134045938683707632
-
-**Time**: 14:41 Beijing (UTC+8) / 22:41 PST (Dec 18)
-**His words**: You forgot persistent mode. And then don't forget to megacook.
-**Original post**: @heyraj__ — okay boss (quoting Tibo’s reset announcement)
-**Engagement**: ❤ 1721 | 🔁 18 | 💬 102 | 📅 55 | 👁 107K
-**Link**: https://x.com/thsottiaux/status/2134177160902721911
-**Original link**: https://x.com/heyraj__/status/2134176597838327882
 
 Previous items remain available in the logs.
 
