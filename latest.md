@@ -1,10 +1,16 @@
 # Latest Scan
 
-**Scan time**: 2026-12-20 16:04 Beijing time (UTC+8) / 00:04 PST
+**Scan time**: 2026-12-20 17:03 Beijing time (UTC+8) / 01:03 PST
 
-**New activity**: No new posts
+**New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 16:33 Beijing (UTC+8) / 00:33 PST (Dec 20)
+**Content**: RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture
+**Engagement**: ❤ 0 | 🔁 1255 | 💬 0 | 📅 0 | 👁 14.2K
+**Link**: https://x.com/thsottiaux/status/2134567816129110357
+**Original link**: https://x.com/sama/status/[original if known, but not fetched]
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 19)
 **Content**: Back to 100%. What will you do this weekend? (quoting his earlier announcement: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.)
