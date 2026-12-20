@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-20 19:03 Beijing time (UTC+8) / 03:03 PST
+**Scan time**: 2026-12-21 10:04 Beijing time (UTC+8) / 18:04 PST (Dec 20)
 
 **New activity**: No
 
@@ -10,7 +10,7 @@ No new posts since the previous scan.
 
 **Time**: 16:33 Beijing (UTC+8) / 00:33 PST (Dec 20)
 **Content**: RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture
-**Engagement**: ❤ 0 | 🔁 1396 | 💬 0 | 📅 0 | 👁 20.2K
+**Engagement**: ❤ 0 | 🔁 1459 | 💬 0 | 📅 0 | 👁 21.9K
 **Link**: https://x.com/thsottiaux/status/2134567816129110357
 **Original link**: https://x.com/sama/status/[original if known, but not fetched]
 
@@ -35,16 +35,16 @@ No new posts since the previous scan.
 ### Most recent replies
 
 **Time**: 09:18 Beijing (UTC+8) / 17:18 PST (Dec 19)
-**His words**: 🤫
+**His words**: 🤐
 **Original post**: @chrisalbon — Don’t tell OpenAI this but I’d genuinely pay more for more skydive. It is just so wildly useful as a timesaver
-**Engagement**: ❤ 272 | 🔁 0 | 💬 50 | 📅 3 | 👁 35.1K
+**Engagement**: ❤ 280 | 🔁 0 | 💬 51 | 📅 3 | 👁 37.6K
 **Link**: https://x.com/thsottiaux/status/2134458442261926340
 **Original link**: https://x.com/chrisalbon/status/2134375583027241396
 
 **Time**: 08:52 Beijing (UTC+8) / 16:52 PST (Dec 19)
 **His words**: Interesting
 **Original post**: @_philschmid — Quick clarity on the current Gemini lineup: helium (fast everyday agentic & chat), neon (coding & complex work), carbon (deepest long-horizon debugging), titanium (frontier cyber). Dropped the “4” on helium; hydrogen and argon are last generation.
-**Engagement**: ❤ 398 | 🔁 1 | 💬 46 | 📅 8 | 👁 46.2K
+**Engagement**: ❤ 419 | 🔁 1 | 💬 48 | 📅 9 | 👁 49.0K
 **Link**: https://x.com/thsottiaux/status/2134451829195063562
 **Original link**: https://x.com/_philschmid/status/2134105894296444929
 
@@ -64,6 +64,7 @@ No new posts since the previous scan.
 
 Previous items remain available in the logs.
 
+Full record for Dec 21: [logs/2026-12-21.md](logs/2026-12-21.md).
 Full record for Dec 20: [logs/2026-12-20.md](logs/2026-12-20.md).
 Full record for Dec 19: [logs/2026-12-19.md](logs/2026-12-19.md).
 Full record for Dec 18: [logs/2026-12-18.md](logs/2026-12-18.md).
