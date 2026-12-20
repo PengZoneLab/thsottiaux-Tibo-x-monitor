@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-20 23:04 Beijing time (UTC+8) / 07:04 PST
+**Scan time**: 2026-12-21 00:05 Beijing time (UTC+8) / 08:05 PST
 
 **New activity**: No
 
@@ -10,9 +10,8 @@ No new posts since the previous scan.
 
 **Time**: 16:33 Beijing (UTC+8) / 00:33 PST (Dec 20)
 **Content**: RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture
-**Engagement**: ❤ 0 | 🔁 1603 | 💬 0 | 📅 0 | 👁 25.7K
+**Engagement**: ❤ 0 | 🔁 1646 | 💬 0 | 📅 0 | 👁 26.7K
 **Link**: https://x.com/thsottiaux/status/2134567816129110357
-**Original link**: https://x.com/sama/status/[original if known, but not fetched]
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 19)
 **Content**: Back to 100%. What will you do this weekend? (quoting his earlier announcement: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.)
@@ -35,16 +34,16 @@ No new posts since the previous scan.
 ### Most recent replies
 
 **Time**: 09:18 Beijing (UTC+8) / 17:18 PST (Dec 19)
-**His words**: 🤭
+**His words**: 🤐
 **Original post**: @chrisalbon — Don’t tell OpenAI this but I’d genuinely pay more for more skydive. It is just so wildly useful as a timesaver
-**Engagement**: ❤ 316 | 🔁 0 | 💬 54 | 📅 3 | 👁 45.1K
+**Engagement**: ❤ 329 | 🔁 0 | 💬 54 | 📅 3 | 👁 47.7K
 **Link**: https://x.com/thsottiaux/status/2134458442261926340
 **Original link**: https://x.com/chrisalbon/status/2134375583027241396
 
 **Time**: 08:52 Beijing (UTC+8) / 16:52 PST (Dec 19)
 **His words**: Interesting
 **Original post**: @_philschmid — Quick clarity on the current Gemini lineup: helium (fast everyday agentic & chat), neon (coding & complex work), carbon (deepest long-horizon debugging), titanium (frontier cyber). Dropped the “4” on helium; hydrogen and argon are last generation.
-**Engagement**: ❤ 466 | 🔁 1 | 💬 50 | 📅 11 | 👁 56.5K
+**Engagement**: ❤ 481 | 🔁 2 | 💬 52 | 📅 11 | 👁 59.7K
 **Link**: https://x.com/thsottiaux/status/2134451829195063562
 **Original link**: https://x.com/_philschmid/status/2134105894296444929
 
@@ -64,6 +63,7 @@ No new posts since the previous scan.
 
 Previous items remain available in the logs.
 
+Full record for Dec 21: [logs/2026-12-21.md](logs/2026-12-21.md).
 Full record for Dec 20: [logs/2026-12-20.md](logs/2026-12-20.md).
 Full record for Dec 19: [logs/2026-12-19.md](logs/2026-12-19.md).
 Full record for Dec 18: [logs/2026-12-18.md](logs/2026-12-18.md).
