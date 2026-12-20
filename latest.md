@@ -1,20 +1,20 @@
 # Latest Scan
 
-**Scan time**: 2026-12-20 07:02 Beijing time (UTC+8) / 15:02 PST (Dec 19)
+**Scan time**: 2026-12-20 08:04 Beijing time (UTC+8) / 16:04 PST (Dec 19)
 
-**New activity**: Yes
+**New activity**: No new posts
 
 ### Most recent original posts
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 19)
 **Content**: Back to 100%. What will you do this weekend? (quoting his earlier announcement: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.)
-**Engagement**: ❤ 3354 | 🔁 121 | 💬 1040 | 📅 99 | 👁 112.5K
+**Engagement**: ❤ 5346 | 🔁 181 | 💬 1487 | 📅 150 | 👁 216.8K
 **Link**: https://x.com/thsottiaux/status/2134413765903069224
 **Quoted link**: https://x.com/thsottiaux/status/2134162240869916889
 
 **Time**: 13:41 Beijing (UTC+8) / 21:41 PST (Dec 18)
 **Content**: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. (quoting @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.)
-**Engagement**: ❤ 28660 | 🔁 1532 | 💬 3679 | 📅 2237 | 👁 2.99M
+**Engagement**: ❤ 29491 | 🔁 1556 | 💬 3895 | 📅 2291 | 👁 3.31M
 **Link**: https://x.com/thsottiaux/status/2134162240869916889
 **Quoted link**: https://x.com/kimmonismus/status/2133941874406859131
 
@@ -29,14 +29,14 @@
 **Time**: 05:41 Beijing (UTC+8) / 13:41 PST (Dec 19)
 **His words**: ❤️
 **Original post**: @iambenslater — I have an apology for the development team at @OpenAI. When I first started using Skydive and it had no voice interface, I commented that this was the wrong move. Now that I've used Skydive almost exclusively as a work interface since launch, I was wrong. The text message interface is quite possibly the best user experience I've ever encountered. Thank you to [team members]. You guys rock.
-**Engagement**: ❤ 105 | 🔁 2 | 💬 30 | 📅 2 | 👁 9.1K
+**Engagement**: ❤ 123 | 🔁 3 | 💬 34 | 📅 2 | 👁 11.3K
 **Link**: https://x.com/thsottiaux/status/2134403812685468082
 **Original link**: https://x.com/iambenslater/status/2133764566895243657
 
 **Time**: 05:36 Beijing (UTC+8) / 13:36 PST (Dec 19)
 **His words**: Try harder
 **Original post**: @danyay — I cannot run out of GPT-6.3 Astra usage. I have spent every day this week pushing it for 8+ hours in multiple threads and still over 40% usage remaining. I see no need to use 6.2-Sol anymore. One thing though, it was a LOT faster when it came out than it is now, definitely the slowest vs Opus and Neon. (quoting Tibo’s reset announcement)
-**Engagement**: ❤ 363 | 🔁 5 | 💬 77 | 📅 4 | 👁 15.5K
+**Engagement**: ❤ 421 | 🔁 5 | 💬 82 | 📅 4 | 👁 19.5K
 **Link**: https://x.com/thsottiaux/status/2134402533372358992
 **Original link**: https://x.com/danyay/status/2134162911241126176
 
