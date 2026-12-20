@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-20 10:03 Beijing time (UTC+8) / 18:03 PST (Dec 19)
+**Scan time**: 2026-12-21 01:03 Beijing time (UTC+8) / 09:03 PST (Dec 20)
 
-**New activity**: 1 new reply
+**New activity**: No new posts
 
 ### Most recent original posts
 
@@ -56,6 +56,7 @@
 
 Previous items remain available in the logs.
 
+Full record for Dec 21: [logs/2026-12-21.md](logs/2026-12-21.md).
 Full record for Dec 20: [logs/2026-12-20.md](logs/2026-12-20.md).
 Full record for Dec 19: [logs/2026-12-19.md](logs/2026-12-19.md).
 Full record for Dec 18: [logs/2026-12-18.md](logs/2026-12-18.md).
