@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-21 01:03 Beijing time (UTC+8) / 09:03 PST (Dec 20)
+**Scan time**: 2026-12-21 02:02 Beijing time (UTC+8) / 10:02 PST (Dec 20)
 
 **New activity**: No
 
@@ -10,18 +10,18 @@ No new posts since the previous scan.
 
 **Time**: 16:33 Beijing (UTC+8) / 00:33 PST (Dec 20)
 **Content**: RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture
-**Engagement**: ❤ 0 | 🔁 1671 | 💬 0 | 📅 0 | 👁 27.5K
+**Engagement**: ❤ 0 | 🔁 1688 | 💬 0 | 📅 0 | 👁 28.0K
 **Link**: https://x.com/thsottiaux/status/2134567816129110357
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 19)
 **Content**: Back to 100%. What will you do this weekend? (quoting his earlier announcement: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.)
-**Engagement**: ❤ 9591 | 🔁 308 | 💬 2573 | 📅 265 | 👁 603K
+**Engagement**: ❤ 12175 | 🔁 354 | 💬 3597 | 📅 331 | 👁 1.03M
 **Link**: https://x.com/thsottiaux/status/2134413765903069224
 **Quoted link**: https://x.com/thsottiaux/status/2134162240869916889
 
 **Time**: 13:41 Beijing (UTC+8) / 21:41 PST (Dec 18)
 **Content**: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. (quoting @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.)
-**Engagement**: ❤ 30201 | 🔁 1579 | 💬 3972 | 📅 2323 | 👁 3.71M
+**Engagement**: ❤ 31190 | 🔁 1608 | 💬 4088 | 📅 2362 | 👁 4.46M
 **Link**: https://x.com/thsottiaux/status/2134162240869916889
 **Quoted link**: https://x.com/kimmonismus/status/2133941874406859131
 
@@ -36,28 +36,28 @@ No new posts since the previous scan.
 **Time**: 09:18 Beijing (UTC+8) / 17:18 PST (Dec 19)
 **His words**: 🤐
 **Original post**: @chrisalbon — Don’t tell OpenAI this but I’d genuinely pay more for more skydive. It is just so wildly useful as a timesaver
-**Engagement**: ❤ 338 | 🔁 0 | 💬 54 | 📅 3 | 👁 49.9K
+**Engagement**: ❤ 345 | 🔁 0 | 💬 56 | 📅 3 | 👁 51.9K
 **Link**: https://x.com/thsottiaux/status/2134458442261926340
 **Original link**: https://x.com/chrisalbon/status/2134375583027241396
 
 **Time**: 08:52 Beijing (UTC+8) / 16:52 PST (Dec 19)
 **His words**: Interesting
 **Original post**: @_philschmid — Quick clarity on the current Gemini lineup: helium (fast everyday agentic & chat), neon (coding & complex work), carbon (deepest long-horizon debugging), titanium (frontier cyber). Dropped the “4” on helium; hydrogen and argon are last generation.
-**Engagement**: ❤ 497 | 🔁 2 | 💬 52 | 📅 11 | 👁 62.9K
+**Engagement**: ❤ 520 | 🔁 2 | 💬 54 | 📅 11 | 👁 66.2K
 **Link**: https://x.com/thsottiaux/status/2134451829195063562
 **Original link**: https://x.com/_philschmid/status/2134105894296444929
 
 **Time**: 08:48 Beijing (UTC+8) / 16:48 PST (Dec 19)
 **His words**: Alex, we have other users
 **Original post**: @The_Alex — It's nice that codex resets matter again lol
-**Engagement**: ❤ 521 | 🔁 1 | 💬 57 | 📅 6 | 👁 51.2K
+**Engagement**: ❤ 742 | 🔁 1 | 💬 67 | 📅 9 | 👁 85.7K
 **Link**: https://x.com/thsottiaux/status/2134450744753549321
 **Original link**: https://x.com/The_Alex/status/2134418287081693432
 
 **Time**: 08:47 Beijing (UTC+8) / 16:47 PST (Dec 19)
 **His words**: What do you mean 6.3 Astra is cooked.
 **Original post**: @Dimillian — New scene in Afterlight finished baking, once again GPT-6.3 Astra is cooked. It's crazy how we're at point now where we can build an almost photorealistic version of any concepts, that was just possible with imagen before.
-**Engagement**: ❤ 609 | 🔁 5 | 💬 94 | 📅 22 | 👁 74.8K
+**Engagement**: ❤ 636 | 🔁 5 | 💬 94 | 📅 23 | 👁 84.5K
 **Link**: https://x.com/thsottiaux/status/2134450547923259663
 **Original link**: https://x.com/Dimillian/status/2133803767246275050
 
