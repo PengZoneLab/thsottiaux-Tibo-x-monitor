@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-20 08:04 Beijing time (UTC+8) / 16:04 PST (Dec 19)
+**Scan time**: 2026-12-20 09:02 Beijing time (UTC+8) / 17:02 PST (Dec 19)
 
-**New activity**: No new posts
+**New activity**: 3 new replies
 
 ### Most recent original posts
 
@@ -26,26 +26,26 @@
 
 ### Most recent replies
 
-**Time**: 05:41 Beijing (UTC+8) / 13:41 PST (Dec 19)
-**His words**: ❤️
-**Original post**: @iambenslater — I have an apology for the development team at @OpenAI. When I first started using Skydive and it had no voice interface, I commented that this was the wrong move. Now that I've used Skydive almost exclusively as a work interface since launch, I was wrong. The text message interface is quite possibly the best user experience I've ever encountered. Thank you to [team members]. You guys rock.
-**Engagement**: ❤ 123 | 🔁 3 | 💬 34 | 📅 2 | 👁 11.3K
-**Link**: https://x.com/thsottiaux/status/2134403812685468082
-**Original link**: https://x.com/iambenslater/status/2133764566895243657
+**Time**: 08:52 Beijing (UTC+8) / 16:52 PST (Dec 19)
+**His words**: Interesting
+**Original post**: @_philschmid — Quick clarity on the current Gemini lineup: helium (fast everyday agentic & chat), neon (coding & complex work), carbon (deepest long-horizon debugging), titanium (frontier cyber). Dropped the “4” on helium; hydrogen and argon are last generation.
+**Engagement**: ❤ 26 | 🔁 0 | 💬 12 | 📅 2 | 👁 2.7K
+**Link**: https://x.com/thsottiaux/status/2134451829195063562
+**Original link**: https://x.com/_philschmid/status/2134105894296444929
 
-**Time**: 05:36 Beijing (UTC+8) / 13:36 PST (Dec 19)
-**His words**: Try harder
-**Original post**: @danyay — I cannot run out of GPT-6.3 Astra usage. I have spent every day this week pushing it for 8+ hours in multiple threads and still over 40% usage remaining. I see no need to use 6.2-Sol anymore. One thing though, it was a LOT faster when it came out than it is now, definitely the slowest vs Opus and Neon. (quoting Tibo’s reset announcement)
-**Engagement**: ❤ 421 | 🔁 5 | 💬 82 | 📅 4 | 👁 19.5K
-**Link**: https://x.com/thsottiaux/status/2134402533372358992
-**Original link**: https://x.com/danyay/status/2134162911241126176
+**Time**: 08:48 Beijing (UTC+8) / 16:48 PST (Dec 19)
+**His words**: Alex, we have other users
+**Original post**: @The_Alex — It's nice that codex resets matter again lol
+**Engagement**: ❤ 55 | 🔁 0 | 💬 13 | 📅 1 | 👁 3.8K
+**Link**: https://x.com/thsottiaux/status/2134450744753549321
+**Original link**: https://x.com/The_Alex/status/2134418287081693432
 
-**Time**: 02:24 Beijing (UTC+8) / 10:24 PST (Dec 19)
-**His words**: Didn't expect it to be #1
-**Original post**: @AdamHoltererer — GPT-6.3 Astra has been dropping in popularity on PriorsBench since launch
-**Engagement**: ❤ 780 | 🔁 6 | 💬 118 | 📅 11 | 👁 42.7K
-**Link**: https://x.com/thsottiaux/status/2134354170841055365
-**Original link**: https://x.com/AdamHoltererer/status/2134343133051937217
+**Time**: 08:47 Beijing (UTC+8) / 16:47 PST (Dec 19)
+**His words**: What do you mean 6.3 Astra is cooked.
+**Original post**: @Dimillian — New scene in Afterlight finished baking, once again GPT-6.3 Astra is cooked. It's crazy how we're at point now where we can build an almost photorealistic version of any concepts, that was just possible with imagen before.
+**Engagement**: ❤ 152 | 🔁 1 | 💬 44 | 📅 5 | 👁 9.4K
+**Link**: https://x.com/thsottiaux/status/2134450547923259663
+**Original link**: https://x.com/Dimillian/status/2133803767246275050
 
 Previous items remain available in the logs.
 
