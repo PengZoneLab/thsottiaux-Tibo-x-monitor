@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-21 02:02 Beijing time (UTC+8) / 10:02 PST (Dec 20)
+**Scan time**: 2026-12-21 03:04 Beijing time (UTC+8) / 11:04 PST (Dec 20)
 
 **New activity**: No
 
@@ -10,7 +10,7 @@ No new posts since the previous scan.
 
 **Time**: 16:33 Beijing (UTC+8) / 00:33 PST (Dec 20)
 **Content**: RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture
-**Engagement**: ❤ 0 | 🔁 1688 | 💬 0 | 📅 0 | 👁 28.0K
+**Engagement**: ❤ 0 | 🔁 1713 | 💬 0 | 📅 0 | 👁 28.5K
 **Link**: https://x.com/thsottiaux/status/2134567816129110357
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 19)
@@ -36,14 +36,14 @@ No new posts since the previous scan.
 **Time**: 09:18 Beijing (UTC+8) / 17:18 PST (Dec 19)
 **His words**: 🤐
 **Original post**: @chrisalbon — Don’t tell OpenAI this but I’d genuinely pay more for more skydive. It is just so wildly useful as a timesaver
-**Engagement**: ❤ 345 | 🔁 0 | 💬 56 | 📅 3 | 👁 51.9K
+**Engagement**: ❤ 353 | 🔁 0 | 💬 56 | 📅 3 | 👁 53.6K
 **Link**: https://x.com/thsottiaux/status/2134458442261926340
 **Original link**: https://x.com/chrisalbon/status/2134375583027241396
 
 **Time**: 08:52 Beijing (UTC+8) / 16:52 PST (Dec 19)
 **His words**: Interesting
 **Original post**: @_philschmid — Quick clarity on the current Gemini lineup: helium (fast everyday agentic & chat), neon (coding & complex work), carbon (deepest long-horizon debugging), titanium (frontier cyber). Dropped the “4” on helium; hydrogen and argon are last generation.
-**Engagement**: ❤ 520 | 🔁 2 | 💬 54 | 📅 11 | 👁 66.2K
+**Engagement**: ❤ 540 | 🔁 2 | 💬 54 | 📅 11 | 👁 68.6K
 **Link**: https://x.com/thsottiaux/status/2134451829195063562
 **Original link**: https://x.com/_philschmid/status/2134105894296444929
 
