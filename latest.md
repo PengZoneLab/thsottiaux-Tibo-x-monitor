@@ -1,21 +1,21 @@
 # Latest Scan
 
-**Scan time**: 2026-12-22 02:02 Beijing time (UTC+8) / 10:02 PST (Dec 21)
+**Scan time**: 2026-12-22 03:02 Beijing time (UTC+8) / 11:02 PST (Dec 21)
 
-**New activity**: Yes
+**New activity**: No
 
 ### Most recent original posts
 
 **Time**: 01:28 Beijing (UTC+8) / 09:28 PST (Dec 21)
 **Content**: RT @OpenAI: We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. The first model in this program is GPT-Ada.
-**Engagement**: ❤ 0 | 🔁 3776 | 💬 0 | 📅 0 | 👁 15.5K
+**Engagement**: ❤ 0 | 🔁 4119 | 💬 0 | 📅 0 | 👁 18.9K
 **Link**: https://x.com/thsottiaux/status/2135064864033014271
 
 **Time**: 15:38 Beijing (UTC+8) / 23:38 PST (Dec 20)
 **Content**: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.
 
 I’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..
-**Engagement**: ❤ 20691 | 🔁 641 | 💬 3311 | 📅 1291 | 👁 2.0M
+**Engagement**: ❤ 21218 | 🔁 651 | 💬 3360 | 📅 1336 | 👁 2.1M
 **Link**: https://x.com/thsottiaux/status/2134916389551132815
 
 **Time**: 16:33 Beijing (UTC+8) / 00:33 PST (Dec 20)
@@ -28,7 +28,7 @@ I’ll share some graphs and stats later, but in a single week we added roughly 
 **Time**: 16:01 Beijing (UTC+8) / 00:01 PST (Dec 21)
 **His words**: No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.
 **Original post**: @Justrandomsfuff — You nerfed 6.3astra don't you？
-**Engagement**: ❤ 2048 | 🔁 38 | 💬 260 | 📅 83 | 👁 282K
+**Engagement**: ❤ 2100 | 🔁 38 | 💬 267 | 📅 84 | 👁 291K
 **Link**: https://x.com/thsottiaux/status/2134922280706945312
 **Original link**: https://x.com/Justrandomsfuff/status/2134916747358802319
 
