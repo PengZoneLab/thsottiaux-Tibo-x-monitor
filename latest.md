@@ -1,29 +1,42 @@
 # Latest Scan
 
-**Scan time**: 2026-12-22 03:02 Beijing time (UTC+8) / 11:02 PST (Dec 21)
+**Scan time**: 2026-12-22 04:10 Beijing time (UTC+8) / 12:10 PST (Dec 21)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original posts
 
+**Time**: 03:04 Beijing (UTC+8) / 11:04 PST (Dec 21)
+**Content**: ?!
+
+Quoted: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.
+
+I’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..
+
+(Shared a graph of ChatGPT + Codex tokens per minute showing rapid growth, with markers including Codex app on Feb 2, GPT-5.5 on Apr 23, GPT-5.6 + Work on Jul 9, GPT-6 Astra on Sep 3, GPT-6.2 Astra on Nov 17, and GPT-6.3 Astra on Dec 11.)
+**Engagement**: ❤ 5037 | 🔁 159 | 💬 797 | 📅 405 | 👁 189K
+**Link**: https://x.com/thsottiaux/status/2135089029066699053
+
 **Time**: 01:28 Beijing (UTC+8) / 09:28 PST (Dec 21)
 **Content**: RT @OpenAI: We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. The first model in this program is GPT-Ada.
-**Engagement**: ❤ 0 | 🔁 4119 | 💬 0 | 📅 0 | 👁 18.9K
+**Engagement**: ❤ 0 | 🔁 4335 | 💬 0 | 📅 0 | 👁 21.5K
 **Link**: https://x.com/thsottiaux/status/2135064864033014271
 
 **Time**: 15:38 Beijing (UTC+8) / 23:38 PST (Dec 20)
 **Content**: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.
 
 I’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..
-**Engagement**: ❤ 21218 | 🔁 651 | 💬 3360 | 📅 1336 | 👁 2.1M
+**Engagement**: ❤ 21705 | 🔁 664 | 💬 3403 | 📅 1370 | 👁 2.3M
 **Link**: https://x.com/thsottiaux/status/2134916389551132815
 
-**Time**: 16:33 Beijing (UTC+8) / 00:33 PST (Dec 20)
-**Content**: RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture
-**Engagement**: ❤ 0 | 🔁 1862 | 💬 0 | 📅 0 | 👁 32.3K
-**Link**: https://x.com/thsottiaux/status/2134567816129110357
-
 ### Most recent replies
+
+**Time**: 03:05 Beijing (UTC+8) / 11:05 PST (Dec 21)
+**His words**: Codex app was Feb 2 this year?! @ajambrosino
+**Original post**: @thsottiaux — ?! (quoting the GPT-6.3 Astra demand post and sharing the ChatGPT + Codex tokens-per-minute growth graph)
+**Engagement**: ❤ 330 | 🔁 6 | 💬 68 | 📅 3 | 👁 32.1K
+**Link**: https://x.com/thsottiaux/status/2135089206490013913
+**Original link**: https://x.com/thsottiaux/status/2135089029066699053
 
 **Time**: 16:01 Beijing (UTC+8) / 00:01 PST (Dec 21)
 **His words**: No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.
@@ -31,20 +44,6 @@ I’ll share some graphs and stats later, but in a single week we added roughly 
 **Engagement**: ❤ 2100 | 🔁 38 | 💬 267 | 📅 84 | 👁 291K
 **Link**: https://x.com/thsottiaux/status/2134922280706945312
 **Original link**: https://x.com/Justrandomsfuff/status/2134916747358802319
-
-**Time**: 09:18 Beijing (UTC+8) / 17:18 PST (Dec 19)
-**His words**: 🤫
-**Original post**: @chrisalbon — Don’t tell OpenAI this but I’d genuinely pay more for more skydive. It is just so wildly useful as a timesaver
-**Engagement**: ❤ 436 | 🔁 0 | 💬 65 | 📅 3 | 👁 95.9K
-**Link**: https://x.com/thsottiaux/status/2134458442261926340
-**Original link**: https://x.com/chrisalbon/status/2134375583027241396
-
-**Time**: 08:52 Beijing (UTC+8) / 16:52 PST (Dec 19)
-**His words**: Interesting
-**Original post**: @_philschmid — Quick clarity on the current Gemini lineup: helium (fast everyday agentic & chat), neon (coding & complex work), carbon (deepest long-horizon debugging), titanium (frontier cyber). Dropped the “4” on helium; hydrogen and argon are last generation.
-**Engagement**: ❤ 700 | 🔁 2 | 💬 56 | 📅 15 | 👁 91.4K
-**Link**: https://x.com/thsottiaux/status/2134451829195063562
-**Original link**: https://x.com/_philschmid/status/2134105894296444929
 
 Previous items remain available in the logs.
 
