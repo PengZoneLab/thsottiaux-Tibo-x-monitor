@@ -1,10 +1,21 @@
 # Latest Scan
 
-**Scan time**: 2026-12-22 04:10 Beijing time (UTC+8) / 12:10 PST (Dec 21)
+**Scan time**: 2026-12-22 05:02 Beijing time (UTC+8) / 13:02 PST (Dec 21)
 
 **New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 04:53 Beijing (UTC+8) / 12:53 PST (Dec 21)
+**Content**: Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.
+
+Quoted: Introducing GPT-6.2 Cyber—our best model for finding exploits, writing patches, and red teaming those fixes before release.
+
+Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.
+
+That’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.
+**Engagement**: ❤ 827 | 🔁 33 | 💬 146 | 📅 69 | 👁 42K
+**Link**: https://x.com/thsottiaux/status/2135116346262430156
 
 **Time**: 03:04 Beijing (UTC+8) / 11:04 PST (Dec 21)
 **Content**: ?!
@@ -14,7 +25,7 @@ Quoted: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The i
 I’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..
 
 (Shared a graph of ChatGPT + Codex tokens per minute showing rapid growth, with markers including Codex app on Feb 2, GPT-5.5 on Apr 23, GPT-5.6 + Work on Jul 9, GPT-6 Astra on Sep 3, GPT-6.2 Astra on Nov 17, and GPT-6.3 Astra on Dec 11.)
-**Engagement**: ❤ 5037 | 🔁 159 | 💬 797 | 📅 405 | 👁 189K
+**Engagement**: ❤ 6539 | 🔁 209 | 💬 955 | 📅 508 | 👁 277K
 **Link**: https://x.com/thsottiaux/status/2135089029066699053
 
 **Time**: 01:28 Beijing (UTC+8) / 09:28 PST (Dec 21)
@@ -22,19 +33,12 @@ I’ll share some graphs and stats later, but in a single week we added roughly 
 **Engagement**: ❤ 0 | 🔁 4335 | 💬 0 | 📅 0 | 👁 21.5K
 **Link**: https://x.com/thsottiaux/status/2135064864033014271
 
-**Time**: 15:38 Beijing (UTC+8) / 23:38 PST (Dec 20)
-**Content**: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.
-
-I’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..
-**Engagement**: ❤ 21705 | 🔁 664 | 💬 3403 | 📅 1370 | 👁 2.3M
-**Link**: https://x.com/thsottiaux/status/2134916389551132815
-
 ### Most recent replies
 
 **Time**: 03:05 Beijing (UTC+8) / 11:05 PST (Dec 21)
 **His words**: Codex app was Feb 2 this year?! @ajambrosino
 **Original post**: @thsottiaux — ?! (quoting the GPT-6.3 Astra demand post and sharing the ChatGPT + Codex tokens-per-minute growth graph)
-**Engagement**: ❤ 330 | 🔁 6 | 💬 68 | 📅 3 | 👁 32.1K
+**Engagement**: ❤ 446 | 🔁 12 | 💬 87 | 📅 6 | 👁 47K
 **Link**: https://x.com/thsottiaux/status/2135089206490013913
 **Original link**: https://x.com/thsottiaux/status/2135089029066699053
 
