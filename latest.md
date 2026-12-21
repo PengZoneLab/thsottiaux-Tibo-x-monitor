@@ -1,53 +1,51 @@
 # Latest Scan
 
-**Scan time**: 2026-12-21 15:04 Beijing time (UTC+8) / 23:04 PST (Dec 20)
+**Scan time**: 2026-12-21 16:03 Beijing time (UTC+8) / 00:03 PST (Dec 21)
 
-**New activity**: No
-
-No new posts since the previous scan.
+**New activity**: Yes
 
 ### Most recent original posts
 
+**Time**: 15:38 Beijing (UTC+8) / 23:38 PST (Dec 20)
+**Content**: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.
+
+I’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..
+**Engagement**: ❤ 3140 | 🔁 139 | 💬 880 | 📅 160 | 👁 133.3K
+**Link**: https://x.com/thsottiaux/status/2134916389551132815
+
 **Time**: 16:33 Beijing (UTC+8) / 00:33 PST (Dec 20)
 **Content**: RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture
-**Engagement**: ❤ 0 | 🔁 1840 | 💬 0 | 📅 0 | 👁 31.3K
+**Engagement**: ❤ 0 | 🔁 1843 | 💬 0 | 📅 0 | 👁 31.5K
 **Link**: https://x.com/thsottiaux/status/2134567816129110357
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 19)
 **Content**: Back to 100%. What will you do this weekend? (quoting his earlier announcement: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.)
-**Engagement**: ❤ 12837 | 🔁 361 | 💬 4007 | 📅 355 | 👁 1.2M
+**Engagement**: ❤ 13081 | 🔁 365 | 💬 4214 | 📅 365 | 👁 1.3M
 **Link**: https://x.com/thsottiaux/status/2134413765903069224
 **Quoted link**: https://x.com/thsottiaux/status/2134162240869916889
 
 ### Most recent replies
 
+**Time**: 16:01 Beijing (UTC+8) / 00:01 PST (Dec 21)
+**His words**: No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.
+**Original post**: @Justrandomsfuff — You nerfed 6.3astra don't you？
+**Engagement**: ❤ 23 | 🔁 0 | 💬 7 | 📅 1 | 👁 2.8K
+**Link**: https://x.com/thsottiaux/status/2134922280706945312
+**Original link**: https://x.com/Justrandomsfuff/status/2134916747358802319
+
 **Time**: 09:18 Beijing (UTC+8) / 17:18 PST (Dec 19)
 **His words**: 🤫
 **Original post**: @chrisalbon — Don’t tell OpenAI this but I’d genuinely pay more for more skydive. It is just so wildly useful as a timesaver
-**Engagement**: ❤ 402 | 🔁 0 | 💬 62 | 📅 3 | 👁 76.2K
+**Engagement**: ❤ 404 | 🔁 0 | 💬 63 | 📅 3 | 👁 79.4K
 **Link**: https://x.com/thsottiaux/status/2134458442261926340
 **Original link**: https://x.com/chrisalbon/status/2134375583027241396
 
 **Time**: 08:52 Beijing (UTC+8) / 16:52 PST (Dec 19)
 **His words**: Interesting
 **Original post**: @_philschmid — Quick clarity on the current Gemini lineup: helium (fast everyday agentic & chat), neon (coding & complex work), carbon (deepest long-horizon debugging), titanium (frontier cyber). Dropped the “4” on helium; hydrogen and argon are last generation.
-**Engagement**: ❤ 665 | 🔁 2 | 💬 56 | 📅 15 | 👁 84.3K
+**Engagement**: ❤ 668 | 🔁 2 | 💬 56 | 📅 15 | 👁 85.6K
 **Link**: https://x.com/thsottiaux/status/2134451829195063562
 **Original link**: https://x.com/_philschmid/status/2134105894296444929
-
-**Time**: 08:48 Beijing (UTC+8) / 16:48 PST (Dec 19)
-**His words**: Alex, we have other users
-**Original post**: @The_Alex — It's nice that codex resets matter again lol
-**Engagement**: ❤ 830 | 🔁 1 | 💬 72 | 📅 9 | 👁 107.1K
-**Link**: https://x.com/thsottiaux/status/2134450744753549321
-**Original link**: https://x.com/The_Alex/status/2134418287081693432
-
-**Time**: 08:47 Beijing (UTC+8) / 16:47 PST (Dec 19)
-**His words**: What do you mean 6.3 Astra is cooked.
-**Original post**: @Dimillian — New scene in Afterlight finished baking, once again GPT-6.3 Astra is cooked. It's crazy how we're at point now where we can build an almost photorealistic version of any concepts, that was just possible with imagen before.
-**Engagement**: ❤ 637 | 🔁 5 | 💬 93 | 📅 23 | 👁 87.8K
-**Link**: https://x.com/thsottiaux/status/2134450547923259663
-**Original link**: https://x.com/Dimillian/status/2133803767246275050
 
 Previous items remain available in the logs.
 
