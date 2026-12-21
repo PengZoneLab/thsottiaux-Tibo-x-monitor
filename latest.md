@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-21 19:03 Beijing time (UTC+8) / 03:03 PST
+**Scan time**: 2026-12-21 20:03 Beijing time (UTC+8) / 04:03 PST
 
 **New activity**: No
 
@@ -10,12 +10,12 @@
 **Content**: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.
 
 I’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..
-**Engagement**: ❤ 12103 | 🔁 412 | 💬 2291 | 📅 738 | 👁 938.2K
+**Engagement**: ❤ 13797 | 🔁 464 | 💬 2478 | 📅 861 | 👁 1.1M
 **Link**: https://x.com/thsottiaux/status/2134916389551132815
 
 **Time**: 16:33 Beijing (UTC+8) / 00:33 PST (Dec 20)
 **Content**: RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture
-**Engagement**: ❤ 0 | 🔁 1847 | 💬 0 | 📅 0 | 👁 31.8K
+**Engagement**: ❤ 0 | 🔁 1851 | 💬 0 | 📅 0 | 👁 31.9K
 **Link**: https://x.com/thsottiaux/status/2134567816129110357
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 19)
@@ -29,7 +29,7 @@ I’ll share some graphs and stats later, but in a single week we added roughly 
 **Time**: 16:01 Beijing (UTC+8) / 00:01 PST (Dec 21)
 **His words**: No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.
 **Original post**: @Justrandomsfuff — You nerfed 6.3astra don't you？
-**Engagement**: ❤ 1155 | 🔁 27 | 💬 173 | 📅 52 | 👁 138.9K
+**Engagement**: ❤ 1333 | 🔁 32 | 💬 195 | 📅 58 | 👁 165.6K
 **Link**: https://x.com/thsottiaux/status/2134922280706945312
 **Original link**: https://x.com/Justrandomsfuff/status/2134916747358802319
 
