@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-22 20:03 Beijing time (UTC+8) / 04:03 PST (Dec 22)
+**Scan time**: 2026-12-22 21:03 Beijing time (UTC+8) / 05:03 PST (Dec 22)
 
 **New activity**: No
 
@@ -16,7 +16,7 @@ Quoted: Introducing GPT-6.2 Cyber—our best model for finding exploits, writing
 Working with maintainers, we’ve also heard how important it is for everyone to use frontier models to fix bugs as fast as they’re found and reported.
 
 That’s why we’re also expanding the Daybreak Blue alpha for GPT-6 Astra and GPT-6.1 Sol, with plans to bring more cyber-critical models to defenders broadly in the new year.
-**Engagement**: ❤ 2043 | 🔁 70 | 💬 309 | 📅 161 | 👁 109.4K
+**Engagement**: ❤ 2502 | 🔁 88 | 💬 368 | 📅 212 | 👁 144.9K
 **Link**: https://x.com/thsottiaux/status/2135116346262430156
 
 **Time**: 03:04 Beijing (UTC+8) / 11:04 PST (Dec 21)
@@ -27,7 +27,7 @@ Quoted: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The i
 I’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..
 
 (Shared a graph of ChatGPT + Codex tokens per minute showing rapid growth, with markers including Codex app on Feb 2, GPT-5.5 on Apr 23, GPT-5.6 + Work on Jul 9, GPT-6 Astra on Sep 3, GPT-6.2 Astra on Nov 17, and GPT-6.3 Astra on Dec 11.)
-**Engagement**: ❤ 7400 | 🔁 239 | 💬 1004 | 📅 589 | 👁 341K
+**Engagement**: ❤ 8164 | 🔁 274 | 💬 1053 | 📅 645 | 👁 402.6K
 **Link**: https://x.com/thsottiaux/status/2135089029066699053
 
 **Time**: 01:28 Beijing (UTC+8) / 09:28 PST (Dec 21)
@@ -40,7 +40,7 @@ I’ll share some graphs and stats later, but in a single week we added roughly 
 **Time**: 03:05 Beijing (UTC+8) / 11:05 PST (Dec 21)
 **His words**: Codex app was Feb 2 this year?! @ajambrosino
 **Original post**: @thsottiaux — ?! (quoting the GPT-6.3 Astra demand post and sharing the ChatGPT + Codex tokens-per-minute growth graph)
-**Engagement**: ❤ 522 | 🔁 12 | 💬 92 | 📅 9 | 👁 56.4K
+**Engagement**: ❤ 583 | 🔁 13 | 💬 93 | 📅 12 | 👁 66.1K
 **Link**: https://x.com/thsottiaux/status/2135089206490013913
 **Original link**: https://x.com/thsottiaux/status/2135089029066699053
 
