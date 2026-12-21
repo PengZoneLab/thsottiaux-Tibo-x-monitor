@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-21 10:03 Beijing time (UTC+8) / 18:03 PST (Dec 20)
+**Scan time**: 2026-12-22 01:02 Beijing time (UTC+8) / 09:02 PST (Dec 21)
 
 **New activity**: No
 
@@ -10,59 +10,48 @@ No new posts since the previous scan.
 
 **Time**: 16:33 Beijing (UTC+8) / 00:33 PST (Dec 20)
 **Content**: RT @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture
-**Engagement**: ❤ 0 | 🔁 1764 | 💬 0 | 📅 0 | 👁 29.7K
+**Engagement**: ❤ 0 | 🔁 1809 | 💬 0 | 📅 0 | 👁 30.6K
 **Link**: https://x.com/thsottiaux/status/2134567816129110357
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 19)
 **Content**: Back to 100%. What will you do this weekend? (quoting his earlier announcement: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.)
-**Engagement**: ❤ 12175 | 🔁 354 | 💬 3597 | 📅 331 | 👁 1.03M
+**Engagement**: ❤ 12773 | 🔁 361 | 💬 3945 | 📅 351 | 👁 1.2M
 **Link**: https://x.com/thsottiaux/status/2134413765903069224
 **Quoted link**: https://x.com/thsottiaux/status/2134162240869916889
-
-**Time**: 13:41 Beijing (UTC+8) / 21:41 PST (Dec 18)
-**Content**: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. (quoting @kimmonismus: Now that 6.3 is my daily driver, is miss @thsottiaux daily resets more than ever.)
-**Engagement**: ❤ 31190 | 🔁 1608 | 💬 4088 | 📅 2362 | 👁 4.46M
-**Link**: https://x.com/thsottiaux/status/2134162240869916889
-**Quoted link**: https://x.com/kimmonismus/status/2133941874406859131
-
-**Time**: 13:40 Beijing (UTC+8) / 21:40 PST (Dec 18)
-**Content**: Microsoft Windows (quoting @ChatGPT: Skydive into the ChatGPT desktop app for Windows. And a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.)
-**Engagement**: ❤ 3215 | 🔁 87 | 💬 514 | 📅 133 | 👁 470K
-**Link**: https://x.com/thsottiaux/status/2134161957360218387
-**Quoted link**: https://x.com/ChatGPT/status/2134029835479499198
 
 ### Most recent replies
 
 **Time**: 09:18 Beijing (UTC+8) / 17:18 PST (Dec 19)
-**His words**: 🫢
+**His words**: 🤭
 **Original post**: @chrisalbon — Don’t tell OpenAI this but I’d genuinely pay more for more skydive. It is just so wildly useful as a timesaver
-**Engagement**: ❤ 370 | 🔁 0 | 💬 56 | 📅 3 | 👁 59.4K
+**Engagement**: ❤ 384 | 🔁 0 | 💬 58 | 📅 3 | 👁 67.0K
 **Link**: https://x.com/thsottiaux/status/2134458442261926340
 **Original link**: https://x.com/chrisalbon/status/2134375583027241396
 
 **Time**: 08:52 Beijing (UTC+8) / 16:52 PST (Dec 19)
 **His words**: Interesting
 **Original post**: @_philschmid — Quick clarity on the current Gemini lineup: helium (fast everyday agentic & chat), neon (coding & complex work), carbon (deepest long-horizon debugging), titanium (frontier cyber). Dropped the “4” on helium; hydrogen and argon are last generation.
-**Engagement**: ❤ 585 | 🔁 2 | 💬 55 | 📅 11 | 👁 73.9K
+**Engagement**: ❤ 635 | 🔁 2 | 💬 56 | 📅 14 | 👁 80.5K
 **Link**: https://x.com/thsottiaux/status/2134451829195063562
 **Original link**: https://x.com/_philschmid/status/2134105894296444929
 
 **Time**: 08:48 Beijing (UTC+8) / 16:48 PST (Dec 19)
 **His words**: Alex, we have other users
 **Original post**: @The_Alex — It's nice that codex resets matter again lol
-**Engagement**: ❤ 742 | 🔁 1 | 💬 67 | 📅 9 | 👁 85.7K
+**Engagement**: ❤ 820 | 🔁 1 | 💬 71 | 📅 9 | 👁 104.5K
 **Link**: https://x.com/thsottiaux/status/2134450744753549321
 **Original link**: https://x.com/The_Alex/status/2134418287081693432
 
 **Time**: 08:47 Beijing (UTC+8) / 16:47 PST (Dec 19)
 **His words**: What do you mean 6.3 Astra is cooked.
 **Original post**: @Dimillian — New scene in Afterlight finished baking, once again GPT-6.3 Astra is cooked. It's crazy how we're at point now where we can build an almost photorealistic version of any concepts, that was just possible with imagen before.
-**Engagement**: ❤ 636 | 🔁 5 | 💬 94 | 📅 23 | 👁 84.5K
+**Engagement**: ❤ 637 | 🔁 5 | 💬 93 | 📅 23 | 👁 87.4K
 **Link**: https://x.com/thsottiaux/status/2134450547923259663
 **Original link**: https://x.com/Dimillian/status/2133803767246275050
 
 Previous items remain available in the logs.
 
+Full record for Dec 22: [logs/2026-12-22.md](logs/2026-12-22.md).
 Full record for Dec 21: [logs/2026-12-21.md](logs/2026-12-21.md).
 Full record for Dec 20: [logs/2026-12-20.md](logs/2026-12-20.md).
 Full record for Dec 19: [logs/2026-12-19.md](logs/2026-12-19.md).
