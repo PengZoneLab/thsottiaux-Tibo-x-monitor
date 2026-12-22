@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-23 02:02 Beijing time (UTC+8) / 10:02 PST (Dec 22)
+**Scan time**: 2026-12-23 03:02 Beijing time (UTC+8) / 11:02 PST (Dec 22)
 
 **New activity**: No new posts
 
@@ -37,22 +37,22 @@ I’ll share some graphs and stats later, but in a single week we added roughly 
 
 **Time**: 09:37 Beijing (UTC+8) / 17:37 PST (Dec 21)
 **His words**: This guy is driving the second car (with photo)
-**Original post**: @DaxiaZ92304 — 今天绝对是 OpenAI 的至暗之日。刚发了个不公开的 Ada 模型，转头就被 Opus 5.6 狙击了。 (Upper: GPT Ada in Blender; Lower: Opus 5.6 in three.js. The lower one is a replica of the upper using three.js.)
-**Engagement**: ❤ 3581 | 🔁 47 | 💬 181 | 📅 55 | 👁 74.6K
+**Original post**: @DaxiaZ92304 — 今天绝对是 OpenAI 的至暗之日。刚发了个不公开的 Ada 模型，转头就被 Opus 5.6 狙击了。 (上：GPT Ada in Blender; 下：Opus 5.6 in three.js. The lower one is a replica of the upper using three.js.)
+**Engagement**: ❤ 4206 | 🔁 57 | 💬 194 | 📅 65 | 👁 96.7K
 **Link**: https://x.com/thsottiaux/status/2135188013458305415
 **Original link**: https://x.com/DaxiaZ92304/status/2135156057303650538
 
 **Time**: 09:31 Beijing (UTC+8) / 17:31 PST (Dec 21)
 **His words**: unexpected
 **Original post**: @jsnnsa — i’ve been testing opus 5.6 if it had launched before astra, it would’ve been the best model in the world for 3d and games by a mile right now, astra seems just as good while being faster and cheaper claude still has a clear edge if you’re running massive agent swarms
-**Engagement**: ❤ 674 | 🔁 6 | 💬 72 | 📅 14 | 👁 40.0K
+**Engagement**: ❤ 816 | 🔁 7 | 💬 78 | 📅 14 | 👁 47.2K
 **Link**: https://x.com/thsottiaux/status/2135186553198805012
 **Original link**: https://x.com/jsnnsa/status/2135103633641656421
 
 **Time**: 09:29 Beijing (UTC+8) / 17:29 PST (Dec 21)
 **His words**: Keep trolling, we'll keep shipping
 **Original post**: @kloss_xyz — I trolled Tibo of OpenAI relentlessly but respectfully for weeks cause Astra legit sucked ass. He never blocked me. Instead, he delivered GPT-6.3 Astra like a chad. Meanwhile Anthropic employees block you whenever you give them any type of criticism. Worth noting.
-**Engagement**: ❤ 2550 | 🔁 48 | 💬 214 | 📅 28 | 👁 81.2K
+**Engagement**: ❤ 3450 | 🔁 63 | 💬 252 | 📅 38 | 👁 114.2K
 **Link**: https://x.com/thsottiaux/status/2135185860178116978
 **Original link**: https://x.com/kloss_xyz/status/2135132827373171089
 
