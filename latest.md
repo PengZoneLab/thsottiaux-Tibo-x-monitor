@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-22 20:04 Beijing time (UTC+8) / 04:04 PST
+**Scan time**: 2026-12-22 21:07 Beijing time (UTC+8) / 05:07 PST
 
 **New activity**: No new posts
 
@@ -16,21 +16,21 @@
 **Time**: 15:01 Beijing (UTC+8) / 23:01 PST (Dec 21)
 **His words**: Just you, you're special
 **Original post**: @niodev_ — just me or Astra 6.3 feels much better than opus 5.6?
-**Engagement**: ❤ 1488 | 🔁 12 | 💬 119 | 📅 13 | 👁 78.4K
+**Engagement**: ❤ 1703 | 🔁 14 | 💬 123 | 📅 19 | 👁 100.6K
 **Link**: https://x.com/thsottiaux/status/2135269557887451298
 **Original link**: https://x.com/niodev_/status/2135226752117223819
 
 **Time**: 14:52 Beijing (UTC+8) / 22:52 PST (Dec 21)
 **His words**: Cmn, Astra 6.2 was not that bad
 **Original post**: @onuro — Experience with Opus 5.6: communication issues similar to Astra 6.2, slow Max mode, not as good all-round as Astra 6.3.
-**Engagement**: ❤ 1167 | 🔁 9 | 💬 272 | 📅 9 | 👁 99.7K
+**Engagement**: ❤ 1246 | 🔁 9 | 💬 289 | 📅 9 | 👁 109.9K
 **Link**: https://x.com/thsottiaux/status/2135267190563590246
 **Original link**: https://x.com/onuro/status/2135132456718082222
 
 **Time**: 14:49 Beijing (UTC+8) / 22:49 PST (Dec 21)
 **His words**: It's a good tornado
 **Original post**: @PENGYWAN — Anthropic launched new models same day as my tornado video; here's what Astra built in Blender.
-**Engagement**: ❤ 144 | 🔁 1 | 💬 24 | 📅 2 | 👁 15.5K
+**Engagement**: ❤ 154 | 🔁 1 | 💬 26 | 📅 2 | 👁 17.2K
 **Link**: https://x.com/thsottiaux/status/2135266551179694191
 **Original link**: https://x.com/PENGYWAN/status/2135100581387833645
 
