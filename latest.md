@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-22 14:02 Beijing time (UTC+8) / 22:02 PST (Dec 21)
+**Scan time**: 2026-12-22 15:04 Beijing time (UTC+8) / 23:04 PST (Dec 21)
 
-**New activity**: New original post and 3 replies
+**New activity**: 3 replies
 
 ### Most recent original posts
 
@@ -13,26 +13,26 @@
 
 ### Most recent replies
 
-**Time**: 13:22 Beijing (UTC+8) / 21:22 PST (Dec 21)
-**His words**: https://openai.com/index/introducing-gpt-6-2-cyber/
-**Original post**: @thsottiaux — Daybreak users, what could we improve? Big or small.
-**Engagement**: ❤ 258 | 🔁 8 | 💬 49 | 📅 33 | 👁 52.3K
-**Link**: https://x.com/thsottiaux/status/2135244540336316427
-**Original link**: https://x.com/thsottiaux/status/2135243751832363451
+**Time**: 15:01 Beijing (UTC+8) / 23:01 PST (Dec 21)
+**His words**: Just you, you're special
+**Original post**: @niodev_ — just me or Astra 6.3 feels much better than opus 5.6?
+**Engagement**: ❤ 36 | 🔁 2 | 💬 18 | 📅 1 | 👁 1.5K
+**Link**: https://x.com/thsottiaux/status/2135269557887451298
+**Original link**: https://x.com/niodev_/status/2135226752117223819
 
-**Time**: 13:20 Beijing (UTC+8) / 21:20 PST (Dec 21)
-**His words**: I checked and we did not pay this man
-**Original post**: @_jayyy18_13k — GPT-6.3 Astra > Claude Opus 5.6
-**Engagement**: ❤ 1149 | 🔁 15 | 💬 124 | 📅 5 | 👁 29.3K
-**Link**: https://x.com/thsottiaux/status/2135244121535287785
-**Original link**: https://x.com/_jayyy18_13k/status/2135152793254346812
+**Time**: 14:52 Beijing (UTC+8) / 22:52 PST (Dec 21)
+**His words**: Cmn, Astra 6.2 was not that bad
+**Original post**: @onuro — Experience with Opus 5.6: communication issues similar to Astra 6.2, slow Max mode, not as good all-round as Astra 6.3.
+**Engagement**: ❤ 146 | 🔁 0 | 💬 72 | 📅 0 | 👁 9.4K
+**Link**: https://x.com/thsottiaux/status/2135267190563590246
+**Original link**: https://x.com/onuro/status/2135132456718082222
 
-**Time**: 13:20 Beijing (UTC+8) / 21:20 PST (Dec 21)
-**His words**: What happened
-**Original post**: @wan73184085 — Claude Opus 5.6 is worse than GPT6.3 Astra
-**Engagement**: ❤ 171 | 🔁 0 | 💬 32 | 📅 1 | 👁 19.3K
-**Link**: https://x.com/thsottiaux/status/2135243967897931967
-**Original link**: https://x.com/wan73184085/status/2135132873518690753
+**Time**: 14:49 Beijing (UTC+8) / 22:49 PST (Dec 21)
+**His words**: It's a good tornado
+**Original post**: @PENGYWAN — Anthropic launched new models same day as my tornado video; here's what Astra built in Blender.
+**Engagement**: ❤ 37 | 🔁 1 | 💬 15 | 📅 0 | 👁 3.4K
+**Link**: https://x.com/thsottiaux/status/2135266551179694191
+**Original link**: https://x.com/PENGYWAN/status/2135100581387833645
 
 Previous items remain available in the logs.
 
