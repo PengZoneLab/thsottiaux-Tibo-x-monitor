@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-24 02:02 Beijing time (UTC+8) / 10:02 PST (Dec 23)
+**Scan time**: 2026-12-24 17:02 Beijing time (UTC+8) / 01:02 PST (Dec 24)
 
 **New activity**: No new posts
 
@@ -8,7 +8,7 @@
 
 **Time**: 12:45 Beijing (UTC+8) / 20:45 PST (Dec 22)
 **Content**: Imagine not having tried 6.3 Astra yet
-**Engagement**: ❤ 10527 | 🔁 259 | 💬 5276 | 📅 264 | 👁 1.36M
+**Engagement**: ❤ 10753 | 🔁 268 | 💬 5356 | 📅 270 | 👁 1.40M
 **Link**: https://x.com/thsottiaux/status/2135597714704670741
 
 ### Most recent replies
@@ -16,14 +16,14 @@
 **Time**: 13:54 Beijing (UTC+8) / 21:54 PST (Dec 22)
 **His words**: (image only, no text)
 **Original post**: @lucas_builds — Why the hell are people still using 6.3 Astra or Gemini 4 Neon when Opus 5.6 exists? 😂
-**Engagement**: ❤ 989 | 🔁 11 | 💬 95 | 📅 15 | 👁 74.6K
+**Engagement**: ❤ 1016 | 🔁 11 | 💬 95 | 📅 17 | 👁 76.9K
 **Link**: https://x.com/thsottiaux/status/2135615064686363040
 **Original link**: https://x.com/lucas_builds/status/2135337053894365203
 
 **Time**: 13:48 Beijing (UTC+8) / 21:48 PST (Dec 22)
 **His words**: I'll forgive you because you're a ChatGPT Loyalist
 **Original post**: @mylesBaiM — Complaining that Tibo only replies to posts boasting about GPT and attempting to bait a reply.
-**Engagement**: ❤ 6019 | 🔁 43 | 💬 320 | 📅 63 | 👁 376.6K
+**Engagement**: ❤ 6118 | 🔁 43 | 💬 323 | 📅 63 | 👁 386K
 **Link**: https://x.com/thsottiaux/status/2135613618087690659
 **Original link**: https://x.com/mylesBaiM/status/2135558962108109010
 
