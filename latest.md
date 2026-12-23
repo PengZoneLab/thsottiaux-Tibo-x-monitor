@@ -1,35 +1,34 @@
 # Latest Scan
 
-**Scan time**: 2026-12-24 03:03 Beijing time (UTC+8) / 11:03 PST (Dec 23)
+**Scan time**: 2026-12-23 14:03 Beijing time (UTC+8) / 22:03 PST (Dec 22)
 
-**New activity**: Original post and 1 reply
+**New activity**: 2 replies
 
 ### Most recent original posts
 
 **Time**: 12:45 Beijing (UTC+8) / 20:45 PST (Dec 22)
 **Content**: Imagine not having tried 6.3 Astra yet
-**Engagement**: ❤ 1186 | 🔁 41 | 💬 847 | 📅 21 | 👁 60.7K
+**Engagement**: ❤ 3381 | 🔁 98 | 💬 1998 | 📅 60 | 👁 230K
 **Link**: https://x.com/thsottiaux/status/2135597714704670741
 
 ### Most recent replies
 
-**Time**: 12:46 Beijing (UTC+8) / 20:46 PST (Dec 22)
-**His words**: blink
-**Original post**: @niodev_ — blink twice if you’re contractually obligated to say that also, it’s an honor seeing you here!
-**Engagement**: ❤ 14 | 🔁 0 | 💬 6 | 📅 0 | 👁 2.1K
-**Link**: https://x.com/thsottiaux/status/2135597804961857644
-**Original link**: https://x.com/niodev_/status/2135270250992341191
+**Time**: 13:54 Beijing (UTC+8) / 21:54 PST (Dec 22)
+**His words**: (image only, no text)
+**Original post**: @lucas_builds — Why the hell are people still using 6.3 Astra or Gemini 4 Neon when Opus 5.6 exists? 😂
+**Engagement**: ❤ 60 | 🔁 0 | 💬 26 | 📅 1 | 👁 4.1K
+**Link**: https://x.com/thsottiaux/status/2135615064686363040
+**Original link**: https://x.com/lucas_builds/status/2135337053894365203
 
-**Time**: 03:37 Beijing (UTC+8) / 11:37 PST (Dec 22)
-**His words**: You're special too
-**Original post**: @TimJayas — no way even Tibo feels Opus 5.6 is better than GPT-6.3 Astra 😭 (quoting Tibo’s earlier “Just you, you're special”)
-**Engagement**: ❤ 2295 | 🔁 9 | 💬 141 | 📅 13 | 👁 81.4K
-**Link**: https://x.com/thsottiaux/status/2135459661264621631
-**Original link**: https://x.com/TimJayas/status/2135270449328349257
+**Time**: 13:48 Beijing (UTC+8) / 21:48 PST (Dec 22)
+**His words**: I'll forgive you because you're a ChatGPT Loyalist
+**Original post**: @mylesBaiM — Complaining that Tibo only replies to posts boasting about GPT and attempting to bait a reply.
+**Engagement**: ❤ 439 | 🔁 7 | 💬 76 | 📅 6 | 👁 16.1K
+**Link**: https://x.com/thsottiaux/status/2135613618087690659
+**Original link**: https://x.com/mylesBaiM/status/2135558962108109010
 
 Previous items remain available in the logs.
 
-Full record for Dec 24: [logs/2026-12-24.md](logs/2026-12-24.md).
 Full record for Dec 23: [logs/2026-12-23.md](logs/2026-12-23.md).
 Full record for Dec 22: [logs/2026-12-22.md](logs/2026-12-22.md).
 Full record for Dec 21: [logs/2026-12-21.md](logs/2026-12-21.md).
