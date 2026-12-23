@@ -1,31 +1,29 @@
 # Latest Scan
 
-**Scan time**: 2026-12-24 04:02 Beijing time (UTC+8) / 12:02 PST (Dec 23)
+**Scan time**: 2026-12-24 05:02 Beijing time (UTC+8) / 13:02 PST (Dec 23)
 
-**New activity**: No new posts
+**New activity**: Yes – 2 original posts and 1 reply
 
 ### Most recent original posts
 
-**Time**: 12:45 Beijing (UTC+8) / 20:45 PST (Dec 22)
-**Content**: Imagine not having tried 6.3 Astra yet
-**Engagement**: ❤ 10927 | 🔁 269 | 💬 5441 | 📅 278 | 👁 1.44M
-**Link**: https://x.com/thsottiaux/status/2135597714704670741
+**Time**: 04:37 Beijing (UTC+8) / 12:37 PST (Dec 23)
+**Content**: Code can do it all in the hands of a skilled operator
+**Engagement**: ❤ 1018 | 🔁 36 | 💬 286 | 📅 80 | 👁 61.0K
+**Link**: https://x.com/thsottiaux/status/2135837162646167813
+
+**Time**: 04:34 Beijing (UTC+8) / 12:34 PST (Dec 23)
+**Content**: Wild what it takes to enjoy a slice of toast these days
+**Engagement**: ❤ 942 | 🔁 26 | 💬 215 | 📅 85 | 👁 60.0K
+**Link**: https://x.com/thsottiaux/status/2135836404206977379
 
 ### Most recent replies
 
-**Time**: 13:54 Beijing (UTC+8) / 21:54 PST (Dec 22)
+**Time**: 04:12 Beijing (UTC+8) / 12:12 PST (Dec 23)
 **His words**: (image only, no text)
-**Original post**: @lucas_builds — Why the hell are people still using 6.3 Astra or Gemini 4 Neon when Opus 5.6 exists? 😂
-**Engagement**: ❤ 1045 | 🔁 11 | 💬 96 | 📅 18 | 👁 79.1K
-**Link**: https://x.com/thsottiaux/status/2135615064686363040
-**Original link**: https://x.com/lucas_builds/status/2135337053894365203
-
-**Time**: 13:48 Beijing (UTC+8) / 21:48 PST (Dec 22)
-**His words**: I'll forgive you because you're a ChatGPT Loyalist
-**Original post**: @mylesBaiM — Complaining that Tibo only replies to posts boasting about GPT and attempting to bait a reply.
-**Engagement**: ❤ 6191 | 🔁 44 | 💬 328 | 📅 67 | 👁 393K
-**Link**: https://x.com/thsottiaux/status/2135613618087690659
-**Original link**: https://x.com/mylesBaiM/status/2135558962108109010
+**Original post**: @AdamHoltererer — Never buy a yearly AI plan
+**Engagement**: ❤ 381 | 🔁 3 | 💬 70 | 📅 4 | 👁 16.0K
+**Link**: https://x.com/thsottiaux/status/2135830820015546575
+**Original link**: https://x.com/AdamHoltererer/status/2135724604765200812
 
 Previous items remain available in the logs.
 
