@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-23 08:04 Beijing time (UTC+8) / 16:04 PST (Dec 22)
+**Scan time**: 2026-12-23 09:03 Beijing time (UTC+8) / 17:03 PST (Dec 22)
 
 **New activity**: No new posts
 
@@ -8,7 +8,7 @@
 
 **Time**: 13:19 Beijing (UTC+8) / 21:19 PST (Dec 21)
 **Content**: Daybreak users, what could we improve? Big or small.
-**Engagement**: ❤ 4076 | 🔁 91 | 💬 3276 | 📅 163 | 👁 905.8K
+**Engagement**: ❤ 4411 | 🔁 92 | 💬 3508 | 📅 184 | 👁 1.02M
 **Link**: https://x.com/thsottiaux/status/2135243751832363451
 
 ### Most recent replies
@@ -16,21 +16,21 @@
 **Time**: 03:37 Beijing (UTC+8) / 11:37 PST (Dec 22)
 **His words**: You're special too
 **Original post**: @TimJayas — no way even Tibo feels Opus 5.6 is better than GPT-6.3 Astra 😭 (quoting Tibo’s earlier “Just you, you're special”)
-**Engagement**: ❤ 1620 | 🔁 8 | 💬 113 | 📅 10 | 👁 42.9K
+**Engagement**: ❤ 1844 | 🔁 8 | 💬 120 | 📅 10 | 👁 53.8K
 **Link**: https://x.com/thsottiaux/status/2135459661264621631
 **Original link**: https://x.com/TimJayas/status/2135270449328349257
 
 **Time**: 15:01 Beijing (UTC+8) / 23:01 PST (Dec 21)
 **His words**: Just you, you're special
 **Original post**: @niodev_ — just me or Astra 6.3 feels much better than opus 5.6?
-**Engagement**: ❤ 3104 | 🔁 21 | 💬 163 | 📅 42 | 👁 300.8K
+**Engagement**: ❤ 3144 | 🔁 22 | 💬 163 | 📅 43 | 👁 322.2K
 **Link**: https://x.com/thsottiaux/status/2135269557887451298
 **Original link**: https://x.com/niodev_/status/2135226752117223819
 
 **Time**: 14:52 Beijing (UTC+8) / 22:52 PST (Dec 21)
 **His words**: Cmn, Astra 6.2 was not that bad
 **Original post**: @onuro — Experience with Opus 5.6: communication issues similar to Astra 6.2, slow Max mode, not as good all-round as Astra 6.3.
-**Engagement**: ❤ 1748 | 🔁 12 | 💬 357 | 📅 17 | 👁 173.2K
+**Engagement**: ❤ 1772 | 🔁 13 | 💬 363 | 📅 17 | 👁 177.5K
 **Link**: https://x.com/thsottiaux/status/2135267190563590246
 **Original link**: https://x.com/onuro/status/2135132456718082222
 
