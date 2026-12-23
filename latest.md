@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-23 10:02 Beijing time (UTC+8) / 18:02 PST (Dec 22)
+**Scan time**: 2026-12-23 11:02 Beijing time (UTC+8) / 19:02 PST (Dec 22)
 
 **New activity**: No new posts
 
@@ -16,21 +16,21 @@
 **Time**: 03:37 Beijing (UTC+8) / 11:37 PST (Dec 22)
 **His words**: You're special too
 **Original post**: @TimJayas — no way even Tibo feels Opus 5.6 is better than GPT-6.3 Astra 😭 (quoting Tibo’s earlier “Just you, you're special”)
-**Engagement**: ❤ 1992 | 🔁 9 | 💬 128 | 📅 11 | 👁 62.6K
+**Engagement**: ❤ 2104 | 🔁 9 | 💬 130 | 📅 12 | 👁 69.8K
 **Link**: https://x.com/thsottiaux/status/2135459661264621631
 **Original link**: https://x.com/TimJayas/status/2135270449328349257
 
 **Time**: 15:01 Beijing (UTC+8) / 23:01 PST (Dec 21)
 **His words**: Just you, you're special
 **Original post**: @niodev_ — just me or Astra 6.3 feels much better than opus 5.6?
-**Engagement**: ❤ 3190 | 🔁 22 | 💬 164 | 📅 44 | 👁 341K
+**Engagement**: ❤ 3218 | 🔁 22 | 💬 165 | 📅 46 | 👁 356K
 **Link**: https://x.com/thsottiaux/status/2135269557887451298
 **Original link**: https://x.com/niodev_/status/2135226752117223819
 
 **Time**: 14:52 Beijing (UTC+8) / 22:52 PST (Dec 21)
 **His words**: Cmn, Astra 6.2 was not that bad
 **Original post**: @onuro — Experience with Opus 5.6: communication issues similar to Astra 6.2, slow Max mode, not as good all-round as Astra 6.3.
-**Engagement**: ❤ 1794 | 🔁 13 | 💬 365 | 📅 17 | 👁 181.8K
+**Engagement**: ❤ 1815 | 🔁 13 | 💬 370 | 📅 17 | 👁 186.1K
 **Link**: https://x.com/thsottiaux/status/2135267190563590246
 **Original link**: https://x.com/onuro/status/2135132456718082222
 
