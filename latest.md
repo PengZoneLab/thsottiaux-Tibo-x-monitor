@@ -1,36 +1,36 @@
 # Latest Scan
 
-**Scan time**: 2026-12-24 08:04 Beijing time (UTC+8) / 16:04 PST (Dec 23)
+**Scan time**: 2026-12-24 09:03 Beijing time (UTC+8) / 17:03 PST (Dec 23)
 
 **New activity**: Yes
 
-New reply since previous scan.
+New original post since previous scan.
 
 ### Most recent original posts
 
+**Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
+**Content**: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.
+**Engagement**: ❤ 2828 | 🔁 123 | 💬 584 | 📅 571 | 👁 143.6K
+**Link**: https://x.com/thsottiaux/status/2135894450614550969
+
 **Time**: 07:02 Beijing (UTC+8) / 15:02 PST (Dec 23)
 **Content**: My dot knows my kind of humor
-**Engagement**: ❤ 790 | 🔁 17 | 💬 256 | 📅 26 | 👁 80.3K
+**Engagement**: ❤ 982 | 🔁 23 | 💬 301 | 📅 34 | 👁 126K
 **Link**: https://x.com/thsottiaux/status/2135873593020199358
-
-**Time**: 04:37 Beijing (UTC+8) / 12:37 PST (Dec 23)
-**Content**: Code can do it all in the hands of a skilled operator
-**Engagement**: ❤ 2089 | 🔁 65 | 💬 502 | 📅 199 | 👁 152K
-**Link**: https://x.com/thsottiaux/status/2135837162646167813
 
 ### Most recent replies
 
 **Time**: 07:50 Beijing (UTC+8) / 15:50 PST (Dec 23)
 **His words**: look mom, no game engine
 **Original post**: @adonis_singh — please stop saying "all code, no game engine"
-**Engagement**: ❤ 152 | 🔁 1 | 💬 27 | 📅 2 | 👁 6.6K
+**Engagement**: ❤ 382 | 🔁 5 | 💬 48 | 📅 3 | 👁 21.7K
 **Link**: https://x.com/thsottiaux/status/2135885764068323510
 **Original link**: https://x.com/adonis_singh/status/2135869305418121279
 
 **Time**: 06:49 Beijing (UTC+8) / 14:49 PST (Dec 23)
 **His words**: Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.
 **Original post**: @hydralabsai — GPT-Ada is live on HydraLabs (claiming to offer the model via prepaid API after OpenAI limited it to Voyager invites)
-**Engagement**: ❤ 2400 | 🔁 44 | 💬 131 | 📅 82 | 👁 68.1K
+**Engagement**: ❤ 2541 | 🔁 47 | 💬 150 | 📅 99 | 👁 126.3K
 **Link**: https://x.com/thsottiaux/status/2135870320909381660
 **Original link**: https://x.com/hydralabsai/status/2135839457144095192
 
