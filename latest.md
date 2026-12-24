@@ -1,21 +1,21 @@
 # Latest Scan
 
-**Scan time**: 2026-12-24 09:03 Beijing time (UTC+8) / 17:03 PST (Dec 23)
+**Scan time**: 2026-12-25 00:02 Beijing time (UTC+8) / 08:02 PST (Dec 24)
 
-**New activity**: Yes
+**New activity**: No
 
-New original post since previous scan.
+No new posts since previous scan.
 
 ### Most recent original posts
 
 **Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
 **Content**: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.
-**Engagement**: ❤ 2828 | 🔁 123 | 💬 584 | 📅 571 | 👁 143.6K
+**Engagement**: ❤ 5281 | 🔁 218 | 💬 914 | 📅 1222 | 👁 327.5K
 **Link**: https://x.com/thsottiaux/status/2135894450614550969
 
 **Time**: 07:02 Beijing (UTC+8) / 15:02 PST (Dec 23)
 **Content**: My dot knows my kind of humor
-**Engagement**: ❤ 982 | 🔁 23 | 💬 301 | 📅 34 | 👁 126K
+**Engagement**: ❤ 1099 | 🔁 23 | 💬 316 | 📅 36 | 👁 162.9K
 **Link**: https://x.com/thsottiaux/status/2135873593020199358
 
 ### Most recent replies
@@ -23,22 +23,22 @@ New original post since previous scan.
 **Time**: 07:50 Beijing (UTC+8) / 15:50 PST (Dec 23)
 **His words**: look mom, no game engine
 **Original post**: @adonis_singh — please stop saying "all code, no game engine"
-**Engagement**: ❤ 382 | 🔁 5 | 💬 48 | 📅 3 | 👁 21.7K
+**Engagement**: ❤ 462 | 🔁 5 | 💬 53 | 📅 4 | 👁 31.7K
 **Link**: https://x.com/thsottiaux/status/2135885764068323510
 **Original link**: https://x.com/adonis_singh/status/2135869305418121279
 
 **Time**: 06:49 Beijing (UTC+8) / 14:49 PST (Dec 23)
 **His words**: Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.
 **Original post**: @hydralabsai — GPT-Ada is live on HydraLabs (claiming to offer the model via prepaid API after OpenAI limited it to Voyager invites)
-**Engagement**: ❤ 2541 | 🔁 47 | 💬 150 | 📅 99 | 👁 126.3K
+**Engagement**: ❤ 2646 | 🔁 48 | 💬 161 | 📅 116 | 👁 196.2K
 **Link**: https://x.com/thsottiaux/status/2135870320909381660
 **Original link**: https://x.com/hydralabsai/status/2135839457144095192
 
 Previous items remain available in the logs.
 
+Full record for Dec 25: [logs/2026-12-25.md](logs/2026-12-25.md).
 Full record for Dec 24: [logs/2026-12-24.md](logs/2026-12-24.md).
 Full record for Dec 23: [logs/2026-12-23.md](logs/2026-12-23.md).
 Full record for Dec 22: [logs/2026-12-22.md](logs/2026-12-22.md).
 Full record for Dec 21: [logs/2026-12-21.md](logs/2026-12-21.md).
 Full record for Dec 20: [logs/2026-12-20.md](logs/2026-12-20.md).
-Full record for Dec 19: [logs/2026-12-19.md](logs/2026-12-19.md).
