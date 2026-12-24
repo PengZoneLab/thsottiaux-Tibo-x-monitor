@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-25 03:02 Beijing time (UTC+8) / 11:02 PST (Dec 24)
+**Scan time**: 2026-12-25 04:03 Beijing time (UTC+8) / 12:03 PST (Dec 24)
 
 **New activity**: No
 
@@ -10,12 +10,12 @@ No new posts since previous scan.
 
 **Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
 **Content**: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.
-**Engagement**: ❤ 8286 | 🔁 398 | 💬 1478 | 📅 2025 | 👁 769.1K
+**Engagement**: ❤ 8895 | 🔁 421 | 💬 1591 | 📅 2172 | 👁 889.6K
 **Link**: https://x.com/thsottiaux/status/2135894450614550969
 
 **Time**: 07:02 Beijing (UTC+8) / 15:02 PST (Dec 23)
 **Content**: My dot knows my kind of humor
-**Engagement**: ❤ 1390 | 🔁 31 | 💬 349 | 📅 46 | 👁 248.3K
+**Engagement**: ❤ 1490 | 🔁 32 | 💬 359 | 📅 47 | 👁 272.9K
 **Link**: https://x.com/thsottiaux/status/2135873593020199358
 
 ### Most recent replies
@@ -23,14 +23,14 @@ No new posts since previous scan.
 **Time**: 07:50 Beijing (UTC+8) / 15:50 PST (Dec 23)
 **His words**: look mom, no game engine
 **Original post**: @adonis_singh — please stop saying "all code, no game engine"
-**Engagement**: ❤ 615 | 🔁 8 | 💬 68 | 📅 7 | 👁 59.0K
+**Engagement**: ❤ 658 | 🔁 8 | 💬 70 | 📅 7 | 👁 65.7K
 **Link**: https://x.com/thsottiaux/status/2135885764068323510
 **Original link**: https://x.com/adonis_singh/status/2135869305418121279
 
 **Time**: 06:49 Beijing (UTC+8) / 14:49 PST (Dec 23)
 **His words**: Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.
 **Original post**: @hydralabsai — GPT-Ada is live on HydraLabs (claiming to offer the model via prepaid API after OpenAI limited it to Voyager invites)
-**Engagement**: ❤ 2734 | 🔁 51 | 💬 164 | 📅 126 | 👁 262.1K
+**Engagement**: ❤ 2921 | 🔁 55 | 💬 182 | 📅 152 | 👁 393.3K
 **Link**: https://x.com/thsottiaux/status/2135870320909381660
 **Original link**: https://x.com/hydralabsai/status/2135839457144095192
 
