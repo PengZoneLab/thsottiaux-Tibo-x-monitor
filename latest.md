@@ -1,16 +1,16 @@
 # Latest Scan
 
-**Scan time**: 2026-12-25 05:03 Beijing time (UTC+8) / 13:03 PST (Dec 24)
+**Scan time**: 2026-12-25 06:04 Beijing time (UTC+8) / 14:04 PST (Dec 24)
 
-**New activity**: No
+**New activity**: Yes
 
-No new posts since previous scan.
+New reply added.
 
 ### Most recent original posts
 
 **Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
 **Content**: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.
-**Engagement**: ❤ 12811 | 🔁 606 | 💬 2773 | 📅 2974 | 👁 2.002M
+**Engagement**: ❤ 12902 | 🔁 609 | 💬 2818 | 📅 2993 | 👁 2.029M
 **Link**: https://x.com/thsottiaux/status/2135894450614550969
 
 **Time**: 07:02 Beijing (UTC+8) / 15:02 PST (Dec 23)
@@ -20,19 +20,19 @@ No new posts since previous scan.
 
 ### Most recent replies
 
+**Time**: 05:49 Beijing (UTC+8) / 13:49 PST (Dec 24)
+**His words**: Yes
+**Original post**: @Lumixlvow — Tibo, is your job surfing on X?
+**Engagement**: ❤ 30 | 🔁 1 | 💬 28 | 📅 0 | 👁 2.3K
+**Link**: https://x.com/thsottiaux/status/2136217819234935272
+**Original link**: https://x.com/Lumixlvow/status/2135640435662221686
+
 **Time**: 07:50 Beijing (UTC+8) / 15:50 PST (Dec 23)
 **His words**: look mom, no game engine
 **Original post**: @adonis_singh — please stop saying "all code, no game engine"
-**Engagement**: ❤ 989 | 🔁 11 | 💬 99 | 📅 12 | 👁 156.0K
+**Engagement**: ❤ 993 | 🔁 11 | 💬 101 | 📅 13 | 👁 159.5K
 **Link**: https://x.com/thsottiaux/status/2135885764068323510
 **Original link**: https://x.com/adonis_singh/status/2135869305418121279
-
-**Time**: 06:49 Beijing (UTC+8) / 14:49 PST (Dec 23)
-**His words**: Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.
-**Original post**: @hydralabsai — GPT-Ada is live on HydraLabs (claiming to offer the model via prepaid API after OpenAI limited it to Voyager invites)
-**Engagement**: ❤ 3610 | 🔁 60 | 💬 222 | 📅 236 | 👁 841.2K
-**Link**: https://x.com/thsottiaux/status/2135870320909381660
-**Original link**: https://x.com/hydralabsai/status/2135839457144095192
 
 Previous items remain available in the logs.
 
