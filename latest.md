@@ -1,16 +1,16 @@
 # Latest Scan
 
-**Scan time**: 2026-12-24 07:03 Beijing time (UTC+8) / 15:03 PST (Dec 23)
+**Scan time**: 2026-12-24 08:04 Beijing time (UTC+8) / 16:04 PST (Dec 23)
 
 **New activity**: Yes
 
-New original post and reply since previous scan.
+New reply since previous scan.
 
 ### Most recent original posts
 
 **Time**: 07:02 Beijing (UTC+8) / 15:02 PST (Dec 23)
 **Content**: My dot knows my kind of humor
-**Engagement**: ❤ 106 | 🔁 6 | 💬 41 | 📅 2 | 👁 11.9K
+**Engagement**: ❤ 790 | 🔁 17 | 💬 256 | 📅 26 | 👁 80.3K
 **Link**: https://x.com/thsottiaux/status/2135873593020199358
 
 **Time**: 04:37 Beijing (UTC+8) / 12:37 PST (Dec 23)
@@ -20,10 +20,17 @@ New original post and reply since previous scan.
 
 ### Most recent replies
 
+**Time**: 07:50 Beijing (UTC+8) / 15:50 PST (Dec 23)
+**His words**: look mom, no game engine
+**Original post**: @adonis_singh — please stop saying "all code, no game engine"
+**Engagement**: ❤ 152 | 🔁 1 | 💬 27 | 📅 2 | 👁 6.6K
+**Link**: https://x.com/thsottiaux/status/2135885764068323510
+**Original link**: https://x.com/adonis_singh/status/2135869305418121279
+
 **Time**: 06:49 Beijing (UTC+8) / 14:49 PST (Dec 23)
 **His words**: Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.
 **Original post**: @hydralabsai — GPT-Ada is live on HydraLabs (claiming to offer the model via prepaid API after OpenAI limited it to Voyager invites)
-**Engagement**: ❤ 523 | 🔁 11 | 💬 50 | 📅 20 | 👁 10.9K
+**Engagement**: ❤ 2400 | 🔁 44 | 💬 131 | 📅 82 | 👁 68.1K
 **Link**: https://x.com/thsottiaux/status/2135870320909381660
 **Original link**: https://x.com/hydralabsai/status/2135839457144095192
 
