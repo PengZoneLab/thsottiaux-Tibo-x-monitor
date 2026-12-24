@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-24 18:03 Beijing time (UTC+8) / 02:03 PST (Dec 24)
+**Scan time**: 2026-12-24 19:03 Beijing time (UTC+8) / 03:03 PST (Dec 24)
 
 **New activity**: No
 
@@ -10,12 +10,12 @@ No new posts since previous scan.
 
 **Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
 **Content**: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.
-**Engagement**: ❤ 10719 | 🔁 518 | 💬 2002 | 📅 2575 | 👁 1.297M
+**Engagement**: ❤ 11040 | 🔁 527 | 💬 2081 | 📅 2644 | 👁 1.376M
 **Link**: https://x.com/thsottiaux/status/2135894450614550969
 
 **Time**: 07:02 Beijing (UTC+8) / 15:02 PST (Dec 23)
 **Content**: My dot knows my kind of humor
-**Engagement**: ❤ 1714 | 🔁 38 | 💬 382 | 📅 57 | 👁 365.7K
+**Engagement**: ❤ 1762 | 🔁 38 | 💬 387 | 📅 59 | 👁 385.7K
 **Link**: https://x.com/thsottiaux/status/2135873593020199358
 
 ### Most recent replies
@@ -23,7 +23,7 @@ No new posts since previous scan.
 **Time**: 07:50 Beijing (UTC+8) / 15:50 PST (Dec 23)
 **His words**: look mom, no game engine
 **Original post**: @adonis_singh — please stop saying "all code, no game engine"
-**Engagement**: ❤ 783 | 🔁 10 | 💬 81 | 📅 8 | 👁 93.0K
+**Engagement**: ❤ 807 | 🔁 10 | 💬 82 | 📅 8 | 👁 99.0K
 **Link**: https://x.com/thsottiaux/status/2135885764068323510
 **Original link**: https://x.com/adonis_singh/status/2135869305418121279
 
