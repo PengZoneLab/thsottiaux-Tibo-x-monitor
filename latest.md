@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-26 18:02 Beijing time (UTC+8) / 02:02 PST (Dec 26)
+**Scan time**: 2026-12-26 19:03 Beijing time (UTC+8) / 03:03 PST (Dec 26)
 
 **New activity**: Yes
 
@@ -8,7 +8,7 @@
 
 **Time**: 03:34 Beijing (UTC+8) / 11:34 PST (Dec 25)
 **Content**: Merry Christmas
-**Engagement**: ❤ 5540 | 🔁 123 | 💬 1181 | 📅 94 | 👁 191.4K
+**Engagement**: ❤ 9914 | 🔁 202 | 💬 1472 | 📅 168 | 👁 466.8K
 **Link**: https://x.com/thsottiaux/status/2136546208084885541
 
 **Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
@@ -18,26 +18,26 @@
 
 ### Most recent replies
 
+**Time**: 04:08 Beijing (UTC+8) / 12:08 PST (Dec 25)
+**His words**: or so you say
+**Original post**: @ajambrosino — this is a photo
+**Engagement**: ❤ 153 | 🔁 3 | 💬 27 | 📅 2 | 👁 18.4K
+**Link**: https://x.com/thsottiaux/status/2136554661037646150
+**Original link**: https://x.com/ajambrosino/status/2136472857182093480
+
 **Time**: 03:39 Beijing (UTC+8) / 11:39 PST (Dec 25)
 **His words**: Reset lands before 1pm PST today. Hope you have a fabulous day.
 **Original post**: @thsottiaux — Merry Christmas
-**Engagement**: ❤ 2246 | 🔁 168 | 💬 459 | 📅 68 | 👁 80.9K
+**Engagement**: ❤ 6659 | 🔁 382 | 💬 1171 | 📅 223 | 👁 373.1K
 **Link**: https://x.com/thsottiaux/status/2136547424890200433
 **Original link**: https://x.com/thsottiaux/status/2136546208084885541
 
 **Time**: 03:37 Beijing (UTC+8) / 11:37 PST (Dec 25)
 **His words**: What would you like under your Christmas tree this year?
 **Original post**: @thsottiaux — Merry Christmas
-**Engagement**: ❤ 1618 | 🔁 37 | 💬 1425 | 📅 26 | 👁 83.9K
+**Engagement**: ❤ 2390 | 🔁 50 | 💬 1989 | 📅 36 | 👁 189.5K
 **Link**: https://x.com/thsottiaux/status/2136546872844271733
 **Original link**: https://x.com/thsottiaux/status/2136546208084885541
-
-**Time**: 05:49 Beijing (UTC+8) / 13:49 PST (Dec 24)
-**His words**: Yes
-**Original post**: @Lumixlvow — Tibo, is your job surfing on X?
-**Engagement**: ❤ 407 | 🔁 5 | 💬 245 | 📅 4 | 👁 194.1K
-**Link**: https://x.com/thsottiaux/status/2136217819234935272
-**Original link**: https://x.com/Lumixlvow/status/2135640435662221686
 
 Previous items remain available in the logs.
 
