@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-25 19:03 Beijing time (UTC+8) / 03:03 PST (Dec 25)
+**Scan time**: 2026-12-26 10:04 Beijing time (UTC+8) / 18:04 PST (Dec 25)
 
 **New activity**: No
 
@@ -10,7 +10,7 @@ No new posts since previous scan.
 
 **Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
 **Content**: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.
-**Engagement**: ❤ 13687 | 🔁 656 | 💬 5370 | 📅 3147 | 👁 2.970M
+**Engagement**: ❤ 13730 | 🔁 657 | 💬 5523 | 📅 3156 | 👁 3.037M
 **Link**: https://x.com/thsottiaux/status/2135894450614550969
 
 **Time**: 07:02 Beijing (UTC+8) / 15:02 PST (Dec 23)
@@ -23,21 +23,21 @@ No new posts since previous scan.
 **Time**: 05:49 Beijing (UTC+8) / 13:49 PST (Dec 24)
 **His words**: Yes
 **Original post**: @Lumixlvow — Tibo, is your job surfing on X?
-**Engagement**: ❤ 344 | 🔁 5 | 💬 208 | 📅 3 | 👁 135.9K
+**Engagement**: ❤ 350 | 🔁 5 | 💬 211 | 📅 3 | 👁 143.4K
 **Link**: https://x.com/thsottiaux/status/2136217819234935272
 **Original link**: https://x.com/Lumixlvow/status/2135640435662221686
 
 **Time**: 07:50 Beijing (UTC+8) / 15:50 PST (Dec 23)
 **His words**: look mom, no game engine
 **Original post**: @adonis_singh — please stop saying "all code, no game engine"
-**Engagement**: ❤ 1111 | 🔁 12 | 💬 112 | 📅 15 | 👁 304.7K
+**Engagement**: ❤ 1113 | 🔁 12 | 💬 112 | 📅 15 | 👁 313.6K
 **Link**: https://x.com/thsottiaux/status/2135885764068323510
 **Original link**: https://x.com/adonis_singh/status/2135869305418121279
 
 Previous items remain available in the logs.
 
+Full record for Dec 26: [logs/2026-12-26.md](logs/2026-12-26.md).
 Full record for Dec 25: [logs/2026-12-25.md](logs/2026-12-25.md).
 Full record for Dec 24: [logs/2026-12-24.md](logs/2026-12-24.md).
 Full record for Dec 23: [logs/2026-12-23.md](logs/2026-12-23.md).
 Full record for Dec 22: [logs/2026-12-22.md](logs/2026-12-22.md).
-Full record for Dec 21: [logs/2026-12-21.md](logs/2026-12-21.md).
