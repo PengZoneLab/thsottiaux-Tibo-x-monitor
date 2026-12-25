@@ -1,24 +1,36 @@
 # Latest Scan
 
-**Scan time**: 2026-12-26 17:02 Beijing time (UTC+8) / 01:02 PST (Dec 26)
+**Scan time**: 2026-12-26 18:02 Beijing time (UTC+8) / 02:02 PST (Dec 26)
 
-**New activity**: No
-
-No new posts since previous scan.
+**New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 03:34 Beijing (UTC+8) / 11:34 PST (Dec 25)
+**Content**: Merry Christmas
+**Engagement**: ❤ 5540 | 🔁 123 | 💬 1181 | 📅 94 | 👁 191.4K
+**Link**: https://x.com/thsottiaux/status/2136546208084885541
 
 **Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
 **Content**: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.
 **Engagement**: ❤ 14029 | 🔁 666 | 💬 6461 | 📅 3205 | 👁 3.465M
 **Link**: https://x.com/thsottiaux/status/2135894450614550969
 
-**Time**: 07:02 Beijing (UTC+8) / 15:02 PST (Dec 23)
-**Content**: My dot knows my kind of humor
-**Engagement**: ❤ 2333 | 🔁 40 | 💬 505 | 📅 77 | 👁 1.096M
-**Link**: https://x.com/thsottiaux/status/2135873593020199358
-
 ### Most recent replies
+
+**Time**: 03:39 Beijing (UTC+8) / 11:39 PST (Dec 25)
+**His words**: Reset lands before 1pm PST today. Hope you have a fabulous day.
+**Original post**: @thsottiaux — Merry Christmas
+**Engagement**: ❤ 2246 | 🔁 168 | 💬 459 | 📅 68 | 👁 80.9K
+**Link**: https://x.com/thsottiaux/status/2136547424890200433
+**Original link**: https://x.com/thsottiaux/status/2136546208084885541
+
+**Time**: 03:37 Beijing (UTC+8) / 11:37 PST (Dec 25)
+**His words**: What would you like under your Christmas tree this year?
+**Original post**: @thsottiaux — Merry Christmas
+**Engagement**: ❤ 1618 | 🔁 37 | 💬 1425 | 📅 26 | 👁 83.9K
+**Link**: https://x.com/thsottiaux/status/2136546872844271733
+**Original link**: https://x.com/thsottiaux/status/2136546208084885541
 
 **Time**: 05:49 Beijing (UTC+8) / 13:49 PST (Dec 24)
 **His words**: Yes
@@ -26,13 +38,6 @@ No new posts since previous scan.
 **Engagement**: ❤ 407 | 🔁 5 | 💬 245 | 📅 4 | 👁 194.1K
 **Link**: https://x.com/thsottiaux/status/2136217819234935272
 **Original link**: https://x.com/Lumixlvow/status/2135640435662221686
-
-**Time**: 07:50 Beijing (UTC+8) / 15:50 PST (Dec 23)
-**His words**: look mom, no game engine
-**Original post**: @adonis_singh — please stop saying "all code, no game engine"
-**Engagement**: ❤ 1173 | 🔁 12 | 💬 116 | 📅 16 | 👁 374.6K
-**Link**: https://x.com/thsottiaux/status/2135885764068323510
-**Original link**: https://x.com/adonis_singh/status/2135869305418121279
 
 Previous items remain available in the logs.
 
