@@ -1,16 +1,22 @@
 # Latest Scan
 
-**Scan time**: 2026-12-26 06:04 Beijing time (UTC+8) / 14:04 PST (Dec 25)
+**Scan time**: 2026-12-26 21:03 Beijing time (UTC+8) / 05:03 PST (Dec 26)
 
-**New activity**: No
+**New activity**: Yes
 
-No new posts since the previous scan.
+New original post.
 
 ### Most recent original posts
 
+**Time**: 06:49 Beijing (UTC+8) / 14:49 PST (Dec 25)
+**Content**: Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.
+(quoting: Reset lands before 1pm PST today. Hope you have a fabulous day.)
+**Engagement**: ❤ 2533 | 🔁 159 | 💬 610 | 📅 151 | 👁 95.0K
+**Link**: https://x.com/thsottiaux/status/2136595292728484104
+
 **Time**: 03:34 Beijing (UTC+8) / 11:34 PST (Dec 25)
 **Content**: Merry Christmas
-**Engagement**: ❤ 11795 | 🔁 230 | 💬 1658 | 📅 196 | 👁 717K
+**Engagement**: ❤ 13113 | 🔁 269 | 💬 1785 | 📅 215 | 👁 900K
 **Link**: https://x.com/thsottiaux/status/2136546208084885541
 
 **Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
@@ -23,14 +29,14 @@ No new posts since the previous scan.
 **Time**: 04:08 Beijing (UTC+8) / 12:08 PST (Dec 25)
 **His words**: or so you say
 **Original post**: @ajambrosino — this is a photo
-**Engagement**: ❤ 194 | 🔁 4 | 💬 36 | 📅 4 | 👁 37.7K
+**Engagement**: ❤ 216 | 🔁 4 | 💬 37 | 📅 5 | 👁 49.8K
 **Link**: https://x.com/thsottiaux/status/2136554661037646150
 **Original link**: https://x.com/ajambrosino/status/2136472857182093480
 
 **Time**: 03:39 Beijing (UTC+8) / 11:39 PST (Dec 25)
 **His words**: Reset lands before 1pm PST today. Hope you have a fabulous day.
 **Original post**: @thsottiaux — Merry Christmas
-**Engagement**: ❤ 8479 | 🔁 480 | 💬 2274 | 📅 331 | 👁 765K
+**Engagement**: ❤ 9845 | 🔁 554 | 💬 2871 | 📅 390 | 👁 1.143M
 **Link**: https://x.com/thsottiaux/status/2136547424890200433
 **Original link**: https://x.com/thsottiaux/status/2136546208084885541
 
