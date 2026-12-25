@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-25 07:03 Beijing time (UTC+8) / 15:03 PST (Dec 24)
+**Scan time**: 2026-12-25 08:04 Beijing time (UTC+8) / 16:04 PST (Dec 24)
 
 **New activity**: No
 
@@ -10,12 +10,12 @@ No new posts since previous scan.
 
 **Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
 **Content**: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.
-**Engagement**: ❤ 12990 | 🔁 613 | 💬 2845 | 📅 3017 | 👁 2.063M
+**Engagement**: ❤ 13059 | 🔁 616 | 💬 2903 | 📅 3038 | 👁 2.116M
 **Link**: https://x.com/thsottiaux/status/2135894450614550969
 
 **Time**: 07:02 Beijing (UTC+8) / 15:02 PST (Dec 23)
 **Content**: My dot knows my kind of humor
-**Engagement**: ❤ 2111 | 🔁 38 | 💬 433 | 📅 70 | 👁 587.4K
+**Engagement**: ❤ 2131 | 🔁 38 | 💬 436 | 📅 70 | 👁 605.4K
 **Link**: https://x.com/thsottiaux/status/2135873593020199358
 
 ### Most recent replies
@@ -23,14 +23,14 @@ No new posts since previous scan.
 **Time**: 05:49 Beijing (UTC+8) / 13:49 PST (Dec 24)
 **His words**: Yes
 **Original post**: @Lumixlvow — Tibo, is your job surfing on X?
-**Engagement**: ❤ 59 | 🔁 1 | 💬 59 | 📅 0 | 👁 7.9K
+**Engagement**: ❤ 106 | 🔁 3 | 💬 83 | 📅 2 | 👁 15.7K
 **Link**: https://x.com/thsottiaux/status/2136217819234935272
 **Original link**: https://x.com/Lumixlvow/status/2135640435662221686
 
 **Time**: 07:50 Beijing (UTC+8) / 15:50 PST (Dec 23)
 **His words**: look mom, no game engine
 **Original post**: @adonis_singh — please stop saying "all code, no game engine"
-**Engagement**: ❤ 1004 | 🔁 11 | 💬 101 | 📅 13 | 👁 163.8K
+**Engagement**: ❤ 1015 | 🔁 11 | 💬 101 | 📅 13 | 👁 172.6K
 **Link**: https://x.com/thsottiaux/status/2135885764068323510
 **Original link**: https://x.com/adonis_singh/status/2135869305418121279
 
