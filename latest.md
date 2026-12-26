@@ -1,28 +1,35 @@
 # Latest Scan
 
-**Scan time**: 2026-12-27 20:03 Beijing time (UTC+8) / 04:03 PST
+**Scan time**: 2026-12-27 07:03 Beijing time (UTC+8) / 15:03 PST
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
+**Content**: It is time
+**Engagement**: ❤ 5767 | 🔁 197 | 💬 1455 | 📅 115 | 👁 280K
+**Link**: https://x.com/thsottiaux/status/2136950463580999714
+
+**Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
+**Content**: Give it 15 mins, should be all set
+(follow-up in the same thread)
+**Engagement**: ❤ 1961 | 🔁 40 | 💬 328 | 📅 23 | 👁 135K
+**Link**: https://x.com/thsottiaux/status/2136950577896870018
 
 **Time**: 13:47 Beijing (UTC+8) / 21:47 PST (Dec 25)
 **Content**: Megacooked a christmas dinner
 **Engagement**: ❤ 11056 | 🔁 155 | 💬 1158 | 📅 198 | 👁 1.085M
 **Link**: https://x.com/thsottiaux/status/2136700390423064813
 
-**Time**: 06:49 Beijing (UTC+8) / 14:49 PST (Dec 25)
-**Content**: Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.
-(quoting: Reset lands before 1pm PST today. Hope you have a fabulous day.)
-**Engagement**: ❤ 18780 | 🔁 993 | 💬 3128 | 📅 1416 | 👁 3.445M
-**Link**: https://x.com/thsottiaux/status/2136595292728484104
-
-**Time**: 03:34 Beijing (UTC+8) / 11:34 PST (Dec 25)
-**Content**: Merry Christmas
-**Engagement**: ❤ 23185 | 🔁 426 | 💬 2182 | 📅 300 | 👁 1.903M
-**Link**: https://x.com/thsottiaux/status/2136546208084885541
-
 ### Most recent replies
+
+**Time**: 06:24 Beijing (UTC+8) / 14:24 PST (Dec 26)
+**His words**: You have 10 mins
+**Original post**: @javpixel_art — Wait bro , I still have 27%.
+**Engagement**: ❤ 675 | 🔁 8 | 💬 101 | 📅 5 | 👁 52.4K
+**Link**: https://x.com/thsottiaux/status/2136951193494839677
+**Original link**: https://x.com/javpixel_art/status/2136950726089949499
 
 **Time**: 02:48 Beijing (UTC+8) / 10:48 PST (Dec 26)
 **His words**: My job is to find the needles in the haystack
@@ -37,13 +44,6 @@
 **Engagement**: ❤ 809 | 🔁 20 | 💬 145 | 📅 11 | 👁 97.2K
 **Link**: https://x.com/thsottiaux/status/2136714611739308541
 **Original link**: https://x.com/zhoushuijie/status/2136714119495745769
-
-**Time**: 14:40 Beijing (UTC+8) / 22:40 PST (Dec 25)
-**His words**: How about I reset every single day for a few days. Also, merry Christmas Chubby.
-**Original post**: @kimmonismus — Don’t want to sound ungrateful but instead of a second reset within 24 hours one banked reset would have made more sense to me. Still take it tho
-**Engagement**: ❤ 19988 | 🔁 732 | 💬 2125 | 📅 984 | 👁 1.748M
-**Link**: https://x.com/thsottiaux/status/2136713824992731588
-**Original link**: https://x.com/kimmonismus/status/2136608236107419854
 
 Previous items remain available in the logs.
 
