@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-26 10:02 Beijing time (UTC+8) / 18:02 PST (Dec 25)
+**Scan time**: 2026-12-26 11:02 Beijing time (UTC+8) / 19:02 PST (Dec 25)
 
 **New activity**: No
 
@@ -11,12 +11,12 @@ No new posts.
 **Time**: 06:49 Beijing (UTC+8) / 14:49 PST (Dec 25)
 **Content**: Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.
 (quoting: Reset lands before 1pm PST today. Hope you have a fabulous day.)
-**Engagement**: ❤ 11071 | 🔁 638 | 💬 1963 | 📅 866 | 👁 1.006M
+**Engagement**: ❤ 12506 | 🔁 736 | 💬 2217 | 📅 981 | 👁 1.240M
 **Link**: https://x.com/thsottiaux/status/2136595292728484104
 
 **Time**: 03:34 Beijing (UTC+8) / 11:34 PST (Dec 25)
 **Content**: Merry Christmas
-**Engagement**: ❤ 16138 | 🔁 311 | 💬 1927 | 📅 252 | 👁 1.194M
+**Engagement**: ❤ 17124 | 🔁 324 | 💬 1970 | 📅 257 | 👁 1.274M
 **Link**: https://x.com/thsottiaux/status/2136546208084885541
 
 **Time**: 08:24 Beijing (UTC+8) / 16:24 PST (Dec 23)
@@ -29,21 +29,21 @@ No new posts.
 **Time**: 07:36 Beijing (UTC+8) / 15:36 PST (Dec 25)
 **His words**: I think someone must be paying him
 **Original post**: @KinderDev — I love Theo. But genuinely, how does he pay for all of his AI usage & what is his actual job?? T3 is fully free & an amazing tool but it doesn’t make any money
-**Engagement**: ❤ 603 | 🔁 4 | 💬 43 | 📅 15 | 👁 46.6K
+**Engagement**: ❤ 720 | 🔁 4 | 💬 51 | 📅 18 | 👁 58.7K
 **Link**: https://x.com/thsottiaux/status/2136607024532292070
 **Original link**: https://x.com/KinderDev/status/2136355290153201817
 
 **Time**: 04:08 Beijing (UTC+8) / 12:08 PST (Dec 25)
 **His words**: or so you say
 **Original post**: @ajambrosino — this is a photo
-**Engagement**: ❤ 255 | 🔁 5 | 💬 38 | 📅 5 | 👁 59.5K
+**Engagement**: ❤ 268 | 🔁 5 | 💬 38 | 📅 5 | 👁 61.7K
 **Link**: https://x.com/thsottiaux/status/2136554661037646150
 **Original link**: https://x.com/ajambrosino/status/2136472857182093480
 
 **Time**: 03:39 Beijing (UTC+8) / 11:39 PST (Dec 25)
 **His words**: Reset lands before 1pm PST today. Hope you have a fabulous day.
 **Original post**: @thsottiaux — Merry Christmas
-**Engagement**: ❤ 11628 | 🔁 647 | 💬 3040 | 📅 450 | 👁 1.990M
+**Engagement**: ❤ 11906 | 🔁 660 | 💬 3063 | 📅 457 | 👁 2.189M
 **Link**: https://x.com/thsottiaux/status/2136547424890200433
 **Original link**: https://x.com/thsottiaux/status/2136546208084885541
 
