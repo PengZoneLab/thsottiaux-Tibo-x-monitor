@@ -1,17 +1,17 @@
 # Latest Scan
 
-**Scan time**: 2026-12-26 08:04 Beijing time (UTC+8) / 16:04 PST (Dec 25)
+**Scan time**: 2026-12-26 09:06 Beijing time (UTC+8) / 17:06 PST (Dec 25)
 
-**New activity**: Yes
+**New activity**: No
 
-New reply.
+No new posts.
 
 ### Most recent original posts
 
 **Time**: 06:49 Beijing (UTC+8) / 14:49 PST (Dec 25)
 **Content**: Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.
 (quoting: Reset lands before 1pm PST today. Hope you have a fabulous day.)
-**Engagement**: ❤ 7076 | 🔁 409 | 💬 1270 | 📅 544 | 👁 431K
+**Engagement**: ❤ 9475 | 🔁 551 | 💬 1696 | 📅 740 | 👁 752K
 **Link**: https://x.com/thsottiaux/status/2136595292728484104
 
 **Time**: 03:34 Beijing (UTC+8) / 11:34 PST (Dec 25)
@@ -29,14 +29,14 @@ New reply.
 **Time**: 07:36 Beijing (UTC+8) / 15:36 PST (Dec 25)
 **His words**: I think someone must be paying him
 **Original post**: @KinderDev — I love Theo. But genuinely, how does he pay for all of his AI usage & what is his actual job?? T3 is fully free & an amazing tool but it doesn’t make any money
-**Engagement**: ❤ 215 | 🔁 1 | 💬 23 | 📅 9 | 👁 14.6K
+**Engagement**: ❤ 444 | 🔁 3 | 💬 33 | 📅 13 | 👁 32.4K
 **Link**: https://x.com/thsottiaux/status/2136607024532292070
 **Original link**: https://x.com/KinderDev/status/2136355290153201817
 
 **Time**: 04:08 Beijing (UTC+8) / 12:08 PST (Dec 25)
 **His words**: or so you say
 **Original post**: @ajambrosino — this is a photo
-**Engagement**: ❤ 230 | 🔁 4 | 💬 37 | 📅 5 | 👁 53.8K
+**Engagement**: ❤ 242 | 🔁 5 | 💬 37 | 📅 5 | 👁 57.1K
 **Link**: https://x.com/thsottiaux/status/2136554661037646150
 **Original link**: https://x.com/ajambrosino/status/2136472857182093480
 
