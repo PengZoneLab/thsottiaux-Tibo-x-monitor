@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-26 21:05 Beijing time (UTC+8) / 05:05 PST
+**Scan time**: 2026-12-26 22:09 Beijing time (UTC+8) / 06:09 PST
 
 **New activity**: No
 
@@ -27,21 +27,21 @@
 **Time**: 14:43 Beijing (UTC+8) / 22:43 PST (Dec 25)
 **His words**: Watch me
 **Original post**: @zhoushuijie — This proposal is very good, although I know you are joking.
-**Engagement**: ❤ 430 | 🔁 15 | 💬 91 | 📅 4 | 👁 49.6K
+**Engagement**: ❤ 476 | 🔁 15 | 💬 98 | 📅 4 | 👁 55.3K
 **Link**: https://x.com/thsottiaux/status/2136714611739308541
 **Original link**: https://x.com/zhoushuijie/status/2136714119495745769
 
 **Time**: 14:40 Beijing (UTC+8) / 22:40 PST (Dec 25)
 **His words**: How about I reset every single day for a few days. Also, merry Christmas Chubby.
 **Original post**: @kimmonismus — Don’t want to sound ungrateful but instead of a second reset within 24 hours one banked reset would have made more sense to me. Still take it tho
-**Engagement**: ❤ 13696 | 🔁 535 | 💬 1643 | 📅 638 | 👁 927.5K
+**Engagement**: ❤ 14793 | 🔁 586 | 💬 1724 | 📅 705 | 👁 1.050M
 **Link**: https://x.com/thsottiaux/status/2136713824992731588
 **Original link**: https://x.com/kimmonismus/status/2136608236107419854
 
 **Time**: 13:48 Beijing (UTC+8) / 21:48 PST (Dec 25)
 **His words**: Got swarmed
 **Original post**: @thsottiaux — Megacooked a christmas dinner
-**Engagement**: ❤ 2173 | 🔁 19 | 💬 175 | 📅 16 | 👁 344.7K
+**Engagement**: ❤ 2322 | 🔁 19 | 💬 188 | 📅 16 | 👁 379.0K
 **Link**: https://x.com/thsottiaux/status/2136700672422650068
 **Original link**: https://x.com/thsottiaux/status/2136700390423064813
 
