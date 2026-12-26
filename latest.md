@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-27 05:02 Beijing time (UTC+8) / 13:02 PST
+**Scan time**: 2026-12-27 20:03 Beijing time (UTC+8) / 04:03 PST
 
 **New activity**: No
 
@@ -27,21 +27,21 @@
 **Time**: 02:48 Beijing (UTC+8) / 10:48 PST (Dec 26)
 **His words**: My job is to find the needles in the haystack
 **Original post**: @Aly12138 — Asking what Tibo’s exact position is at OpenAI, noting that he seems to spend all day on X scrolling, replying to comments and chatting with users, and joking if Altman is still hiring.
-**Engagement**: ❤ 2321 | 🔁 31 | 💬 256 | 📅 44 | 👁 79.5K
+**Engagement**: ❤ 2703 | 🔁 32 | 💬 286 | 📅 51 | 👁 102.2K
 **Link**: https://x.com/thsottiaux/status/2136896907243102428
 **Original link**: https://x.com/Aly12138/status/2136794169427554730
 
 **Time**: 14:43 Beijing (UTC+8) / 22:43 PST (Dec 25)
 **His words**: Watch me
 **Original post**: @zhoushuijie — This proposal is very good, although I know you are joking.
-**Engagement**: ❤ 768 | 🔁 19 | 💬 142 | 📅 10 | 👁 92.5K
+**Engagement**: ❤ 809 | 🔁 20 | 💬 145 | 📅 11 | 👁 97.2K
 **Link**: https://x.com/thsottiaux/status/2136714611739308541
 **Original link**: https://x.com/zhoushuijie/status/2136714119495745769
 
 **Time**: 14:40 Beijing (UTC+8) / 22:40 PST (Dec 25)
 **His words**: How about I reset every single day for a few days. Also, merry Christmas Chubby.
 **Original post**: @kimmonismus — Don’t want to sound ungrateful but instead of a second reset within 24 hours one banked reset would have made more sense to me. Still take it tho
-**Engagement**: ❤ 19633 | 🔁 728 | 💬 2102 | 📅 962 | 👁 1.690M
+**Engagement**: ❤ 19988 | 🔁 732 | 💬 2125 | 📅 984 | 👁 1.748M
 **Link**: https://x.com/thsottiaux/status/2136713824992731588
 **Original link**: https://x.com/kimmonismus/status/2136608236107419854
 
