@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-26 14:03 Beijing time (UTC+8) / 22:03 PST (Dec 25)
+**Scan time**: 2026-12-26 15:03 Beijing time (UTC+8) / 23:03 PST (Dec 25)
 
 **New activity**: Yes
 
@@ -8,13 +8,13 @@
 
 **Time**: 13:47 Beijing (UTC+8) / 21:47 PST (Dec 25)
 **Content**: Megacooked a christmas dinner
-**Engagement**: ❤ 1485 | 🔁 44 | 💬 359 | 📅 24 | 👁 65.7K
+**Engagement**: ❤ 3699 | 🔁 73 | 💬 631 | 📅 56 | 👁 220.4K
 **Link**: https://x.com/thsottiaux/status/2136700390423064813
 
 **Time**: 06:49 Beijing (UTC+8) / 14:49 PST (Dec 25)
 **Content**: Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.
 (quoting: Reset lands before 1pm PST today. Hope you have a fabulous day.)
-**Engagement**: ❤ 14400 | 🔁 826 | 💬 2512 | 📅 1103 | 👁 1.583M
+**Engagement**: ❤ 15710 | 🔁 882 | 💬 2680 | 📅 1205 | 👁 1.878M
 **Link**: https://x.com/thsottiaux/status/2136595292728484104
 
 **Time**: 03:34 Beijing (UTC+8) / 11:34 PST (Dec 25)
@@ -24,26 +24,26 @@
 
 ### Most recent replies
 
+**Time**: 14:43 Beijing (UTC+8) / 22:43 PST (Dec 25)
+**His words**: Watch me
+**Original post**: @zhoushuijie — This proposal is very good, although I know you are joking.
+**Engagement**: ❤ 47 | 🔁 0 | 💬 23 | 📅 0 | 👁 3.8K
+**Link**: https://x.com/thsottiaux/status/2136714611739308541
+**Original link**: https://x.com/zhoushuijie/status/2136714119495745769
+
+**Time**: 14:40 Beijing (UTC+8) / 22:40 PST (Dec 25)
+**His words**: How about I reset every single day for a few days. Also, merry Christmas Chubby.
+**Original post**: @kimmonismus — Don’t want to sound ungrateful but instead of a second reset within 24 hours one banked reset would have made more sense to me. Still take it tho
+**Engagement**: ❤ 1119 | 🔁 55 | 💬 281 | 📅 35 | 👁 33.6K
+**Link**: https://x.com/thsottiaux/status/2136713824992731588
+**Original link**: https://x.com/kimmonismus/status/2136608236107419854
+
 **Time**: 13:48 Beijing (UTC+8) / 21:48 PST (Dec 25)
 **His words**: Got swarmed
 **Original post**: @thsottiaux — Megacooked a christmas dinner
-**Engagement**: ❤ 400 | 🔁 9 | 💬 54 | 📅 1 | 👁 24.4K
+**Engagement**: ❤ 942 | 🔁 12 | 💬 104 | 📅 6 | 👁 91.7K
 **Link**: https://x.com/thsottiaux/status/2136700672422650068
 **Original link**: https://x.com/thsottiaux/status/2136700390423064813
-
-**Time**: 07:36 Beijing (UTC+8) / 15:36 PST (Dec 25)
-**His words**: I think someone must be paying him
-**Original post**: @KinderDev — I love Theo. But genuinely, how does he pay for all of his AI usage & what is his actual job?? T3 is fully free & an amazing tool but it doesn’t make any money
-**Engagement**: ❤ 1005 | 🔁 4 | 💬 57 | 📅 27 | 👁 86.5K
-**Link**: https://x.com/thsottiaux/status/2136607024532292070
-**Original link**: https://x.com/KinderDev/status/2136355290153201817
-
-**Time**: 04:08 Beijing (UTC+8) / 12:08 PST (Dec 25)
-**His words**: or so you say
-**Original post**: @ajambrosino — this is a photo
-**Engagement**: ❤ 284 | 🔁 5 | 💬 38 | 📅 6 | 👁 65.2K
-**Link**: https://x.com/thsottiaux/status/2136554661037646150
-**Original link**: https://x.com/ajambrosino/status/2136472857182093480
 
 Previous items remain available in the logs.
 
