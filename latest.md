@@ -1,14 +1,16 @@
 # Latest Scan
 
-**Scan time**: 2026-12-27 12:02 Beijing time (UTC+8) / 20:02 PST
+**Scan time**: 2026-12-28 03:02 Beijing time (UTC+8) / 11:02 PST (Dec 27)
 
-**New activity**: Yes
+**New activity**: No
+
+No new posts since the previous scan.
 
 ### Most recent original posts
 
 **Time**: 11:46 Beijing (UTC+8) / 19:46 PST (Dec 26)
 **Content**: The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do
-**Engagement**: ❤ 2110 | 🔁 72 | 💬 623 | 📅 49 | 👁 83.7K
+**Engagement**: ❤ 5404 | 🔁 154 | 💬 1161 | 📅 147 | 👁 271.6K
 **Link**: https://x.com/thsottiaux/status/2137032230476333092
 
 **Time**: 09:21 Beijing (UTC+8) / 17:21 PST (Dec 26)
@@ -27,14 +29,14 @@
 **Time**: 11:44 Beijing (UTC+8) / 19:44 PST (Dec 26)
 **His words**: We might have gotten carried away
 **Original post**: @beffjezos — chat, is this real? (quoting a post about xQc slop prompting easter eggs in Codex, with video)
-**Engagement**: ❤ 203 | 🔁 3 | 💬 38 | 📅 6 | 👁 10.1K
+**Engagement**: ❤ 474 | 🔁 6 | 💬 55 | 📅 11 | 👁 28.5K
 **Link**: https://x.com/thsottiaux/status/2137031908076986797
 **Original link**: https://x.com/beffjezos/status/2136724484598182010
 
 **Time**: 09:23 Beijing (UTC+8) / 17:23 PST (Dec 26)
 **His words**: Better be on top of your token game with a name like that
 **Original post**: @AIDispatchLab — WTF is this guy doing? Isn't this a massive waste of a reset? I haven't even used up my quota and it already "reset." Why won't they just allow a 'manual reset'?
-**Engagement**: ❤ 1628 | 🔁 10 | 💬 135 | 📅 21 | 👁 74.6K
+**Engagement**: ❤ 1842 | 🔁 10 | 💬 143 | 📅 23 | 👁 86.4K
 **Link**: https://x.com/thsottiaux/status/2136996318010884315
 **Original link**: https://x.com/AIDispatchLab/status/2136750938253930989
 
@@ -47,8 +49,8 @@
 
 Previous items remain available in the logs.
 
+Full record for Dec 28: [logs/2026-12-28.md](logs/2026-12-28.md).
 Full record for Dec 27: [logs/2026-12-27.md](logs/2026-12-27.md).
 Full record for Dec 26: [logs/2026-12-26.md](logs/2026-12-26.md).
 Full record for Dec 25: [logs/2026-12-25.md](logs/2026-12-25.md).
 Full record for Dec 24: [logs/2026-12-24.md](logs/2026-12-24.md).
-Full record for Dec 23: [logs/2026-12-23.md](logs/2026-12-23.md).
