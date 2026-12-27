@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-28 17:03 Beijing time (UTC+8) / 01:03 PST (Dec 28)
+**Scan time**: 2026-12-28 04:02 Beijing time (UTC+8) / 12:02 PST (Dec 27)
 
 **New activity**: No
 
@@ -10,7 +10,7 @@ No new posts since the previous scan.
 
 **Time**: 11:46 Beijing (UTC+8) / 19:46 PST (Dec 26)
 **Content**: The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do
-**Engagement**: ❤ 16737 | 🔁 341 | 💬 2568 | 📅 466 | 👁 1.811M
+**Engagement**: ❤ 17021 | 🔁 343 | 💬 2620 | 📅 476 | 👁 1.860M
 **Link**: https://x.com/thsottiaux/status/2137032230476333092
 
 **Time**: 09:21 Beijing (UTC+8) / 17:21 PST (Dec 26)
@@ -29,14 +29,14 @@ No new posts since the previous scan.
 **Time**: 11:44 Beijing (UTC+8) / 19:44 PST (Dec 26)
 **His words**: We might have gotten carried away
 **Original post**: @beffjezos — chat, is this real? (quoting a post about xQc slop prompting easter eggs in Codex, with video)
-**Engagement**: ❤ 1680 | 🔁 7 | 💬 89 | 📅 30 | 👁 166K
+**Engagement**: ❤ 1751 | 🔁 8 | 💬 89 | 📅 30 | 👁 175K
 **Link**: https://x.com/thsottiaux/status/2137031908076986797
 **Original link**: https://x.com/beffjezos/status/2136724484598182010
 
 **Time**: 09:23 Beijing (UTC+8) / 17:23 PST (Dec 26)
 **His words**: Better be on top of your token game with a name like that
 **Original post**: @AIDispatchLab — WTF is this guy doing? Isn't this a massive waste of a reset? I haven't even used up my quota and it already "reset." Why won't they just allow a 'manual reset'?
-**Engagement**: ❤ 3553 | 🔁 19 | 💬 201 | 📅 39 | 👁 197K
+**Engagement**: ❤ 3617 | 🔁 19 | 💬 202 | 📅 39 | 👁 201K
 **Link**: https://x.com/thsottiaux/status/2136996318010884315
 **Original link**: https://x.com/AIDispatchLab/status/2136750938253930989
 
