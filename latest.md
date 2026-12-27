@@ -1,20 +1,20 @@
 # Latest Scan
 
-**Scan time**: 2026-12-27 10:03 Beijing time (UTC+8) / 18:03 PST
+**Scan time**: 2026-12-27 11:02 Beijing time (UTC+8) / 19:02 PST
 
-**New activity**: Yes
+**New activity**: No
 
 ### Most recent original posts
 
 **Time**: 09:21 Beijing (UTC+8) / 17:21 PST (Dec 26)
 **Content**: Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.
 (quoting earlier "It is time")
-**Engagement**: ❤ 5746 | 🔁 384 | 💬 1386 | 📅 329 | 👁 272K
+**Engagement**: ❤ 8926 | 🔁 555 | 💬 1953 | 📅 532 | 👁 562K
 **Link**: https://x.com/thsottiaux/status/2136995950824673692
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
 **Content**: It is time
-**Engagement**: ❤ 11176 | 🔁 329 | 💬 2850 | 📅 321 | 👁 1.495M
+**Engagement**: ❤ 11718 | 🔁 337 | 💬 2877 | 📅 339 | 👁 1.804M
 **Link**: https://x.com/thsottiaux/status/2136950463580999714
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
@@ -28,14 +28,14 @@
 **Time**: 09:23 Beijing (UTC+8) / 17:23 PST (Dec 26)
 **His words**: Better be on top of your token game with a name like that
 **Original post**: @AIDispatchLab — WTF is this guy doing? Isn't this a massive waste of a reset? I haven't even used up my quota and it already "reset." Why won't they just allow a 'manual reset'?
-**Engagement**: ❤ 655 | 🔁 4 | 💬 86 | 📅 5 | 👁 28K
+**Engagement**: ❤ 1277 | 🔁 7 | 💬 119 | 📅 17 | 👁 55.5K
 **Link**: https://x.com/thsottiaux/status/2136996318010884315
 **Original link**: https://x.com/AIDispatchLab/status/2136750938253930989
 
 **Time**: 09:20 Beijing (UTC+8) / 17:20 PST (Dec 26)
 **His words**: Was stuck, got through
 **Original post**: @ItzChickenYall — Where’s my Reset tibo 😡 😡
-**Engagement**: ❤ 34 | 🔁 1 | 💬 15 | 📅 0 | 👁 7K
+**Engagement**: ❤ 50 | 🔁 2 | 💬 17 | 📅 0 | 👁 11.3K
 **Link**: https://x.com/thsottiaux/status/2136995636528726368
 **Original link**: https://x.com/ItzChickenYall/status/2136956708610036101
 
