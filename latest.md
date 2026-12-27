@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-27 08:04 Beijing time (UTC+8) / 16:04 PST
+**Scan time**: 2026-12-27 09:04 Beijing time (UTC+8) / 17:04 PST
 
 **New activity**: No
 
@@ -8,13 +8,13 @@
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
 **Content**: It is time
-**Engagement**: ❤ 8984 | 🔁 278 | 💬 1992 | 📅 211 | 👁 653K
+**Engagement**: ❤ 10488 | 🔁 310 | 💬 2598 | 📅 282 | 👁 1.055M
 **Link**: https://x.com/thsottiaux/status/2136950463580999714
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
 **Content**: Give it 15 mins, should be all set
 (follow-up in the same thread)
-**Engagement**: ❤ 2753 | 🔁 49 | 💬 501 | 📅 37 | 👁 284K
+**Engagement**: ❤ 3162 | 🔁 57 | 💬 725 | 📅 48 | 👁 457K
 **Link**: https://x.com/thsottiaux/status/2136950577896870018
 
 **Time**: 13:47 Beijing (UTC+8) / 21:47 PST (Dec 25)
@@ -27,7 +27,7 @@
 **Time**: 06:24 Beijing (UTC+8) / 14:24 PST (Dec 26)
 **His words**: You have 10 mins
 **Original post**: @javpixel_art — Wait bro , I still have 27%.
-**Engagement**: ❤ 974 | 🔁 9 | 💬 128 | 📅 8 | 👁 112K
+**Engagement**: ❤ 1121 | 🔁 10 | 💬 157 | 📅 8 | 👁 170K
 **Link**: https://x.com/thsottiaux/status/2136951193494839677
 **Original link**: https://x.com/javpixel_art/status/2136950726089949499
 
