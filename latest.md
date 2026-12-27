@@ -1,14 +1,20 @@
 # Latest Scan
 
-**Scan time**: 2026-12-27 09:04 Beijing time (UTC+8) / 17:04 PST
+**Scan time**: 2026-12-27 10:03 Beijing time (UTC+8) / 18:03 PST
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original posts
 
+**Time**: 09:21 Beijing (UTC+8) / 17:21 PST (Dec 26)
+**Content**: Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.
+(quoting earlier "It is time")
+**Engagement**: ❤ 5746 | 🔁 384 | 💬 1386 | 📅 329 | 👁 272K
+**Link**: https://x.com/thsottiaux/status/2136995950824673692
+
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
 **Content**: It is time
-**Engagement**: ❤ 10488 | 🔁 310 | 💬 2598 | 📅 282 | 👁 1.055M
+**Engagement**: ❤ 11176 | 🔁 329 | 💬 2850 | 📅 321 | 👁 1.495M
 **Link**: https://x.com/thsottiaux/status/2136950463580999714
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
@@ -17,12 +23,21 @@
 **Engagement**: ❤ 3162 | 🔁 57 | 💬 725 | 📅 48 | 👁 457K
 **Link**: https://x.com/thsottiaux/status/2136950577896870018
 
-**Time**: 13:47 Beijing (UTC+8) / 21:47 PST (Dec 25)
-**Content**: Megacooked a christmas dinner
-**Engagement**: ❤ 12097 | 🔁 170 | 💬 1191 | 📅 214 | 👁 1.280M
-**Link**: https://x.com/thsottiaux/status/2136700390423064813
-
 ### Most recent replies
+
+**Time**: 09:23 Beijing (UTC+8) / 17:23 PST (Dec 26)
+**His words**: Better be on top of your token game with a name like that
+**Original post**: @AIDispatchLab — WTF is this guy doing? Isn't this a massive waste of a reset? I haven't even used up my quota and it already "reset." Why won't they just allow a 'manual reset'?
+**Engagement**: ❤ 655 | 🔁 4 | 💬 86 | 📅 5 | 👁 28K
+**Link**: https://x.com/thsottiaux/status/2136996318010884315
+**Original link**: https://x.com/AIDispatchLab/status/2136750938253930989
+
+**Time**: 09:20 Beijing (UTC+8) / 17:20 PST (Dec 26)
+**His words**: Was stuck, got through
+**Original post**: @ItzChickenYall — Where’s my Reset tibo 😡 😡
+**Engagement**: ❤ 34 | 🔁 1 | 💬 15 | 📅 0 | 👁 7K
+**Link**: https://x.com/thsottiaux/status/2136995636528726368
+**Original link**: https://x.com/ItzChickenYall/status/2136956708610036101
 
 **Time**: 06:24 Beijing (UTC+8) / 14:24 PST (Dec 26)
 **His words**: You have 10 mins
@@ -30,20 +45,6 @@
 **Engagement**: ❤ 1121 | 🔁 10 | 💬 157 | 📅 8 | 👁 170K
 **Link**: https://x.com/thsottiaux/status/2136951193494839677
 **Original link**: https://x.com/javpixel_art/status/2136950726089949499
-
-**Time**: 02:48 Beijing (UTC+8) / 10:48 PST (Dec 26)
-**His words**: My job is to find the needles in the haystack
-**Original post**: @Aly12138 — Asking what Tibo’s exact position is at OpenAI, noting that he seems to spend all day on X scrolling, replying to comments and chatting with users, and joking if Altman is still hiring.
-**Engagement**: ❤ 3311 | 🔁 38 | 💬 313 | 📅 65 | 👁 156K
-**Link**: https://x.com/thsottiaux/status/2136896907243102428
-**Original link**: https://x.com/Aly12138/status/2136794169427554730
-
-**Time**: 14:43 Beijing (UTC+8) / 22:43 PST (Dec 25)
-**His words**: Watch me
-**Original post**: @zhoushuijie — This proposal is very good, although I know you are joking.
-**Engagement**: ❤ 916 | 🔁 23 | 💬 158 | 📅 11 | 👁 111K
-**Link**: https://x.com/thsottiaux/status/2136714611739308541
-**Original link**: https://x.com/zhoushuijie/status/2136714119495745769
 
 Previous items remain available in the logs.
 
