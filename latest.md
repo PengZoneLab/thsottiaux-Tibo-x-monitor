@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-27 23:04 Beijing time (UTC+8) / 07:04 PST
+**Scan time**: 2026-12-28 14:03 Beijing time (UTC+8) / 22:03 PST (Dec 27)
 
 **New activity**: No
 
@@ -10,18 +10,18 @@ No new posts since the previous scan.
 
 **Time**: 11:46 Beijing (UTC+8) / 19:46 PST (Dec 26)
 **Content**: The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do
-**Engagement**: ❤ 15104 | 🔁 311 | 💬 2313 | 📅 424 | 👁 1.461M
+**Engagement**: ❤ 15627 | 🔁 321 | 💬 2391 | 📅 437 | 👁 1.568M
 **Link**: https://x.com/thsottiaux/status/2137032230476333092
 
 **Time**: 09:21 Beijing (UTC+8) / 17:21 PST (Dec 26)
 **Content**: Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.
 (quoting earlier "It is time")
-**Engagement**: ❤ 16570 | 🔁 870 | 💬 2860 | 📅 971 | 👁 1.733M
+**Engagement**: ❤ 17640 | 🔁 905 | 💬 2975 | 📅 1021 | 👁 2.061M
 **Link**: https://x.com/thsottiaux/status/2136995950824673692
 
 **Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
 **Content**: It is time
-**Engagement**: ❤ 14789 | 🔁 389 | 💬 3018 | 📅 433 | 👁 3.154M
+**Engagement**: ❤ 15453 | 🔁 392 | 💬 3047 | 📅 452 | 👁 3.544M
 **Link**: https://x.com/thsottiaux/status/2136950463580999714
 
 ### Most recent replies
@@ -29,26 +29,27 @@ No new posts since the previous scan.
 **Time**: 11:44 Beijing (UTC+8) / 19:44 PST (Dec 26)
 **His words**: We might have gotten carried away
 **Original post**: @beffjezos — chat, is this real? (quoting a post about xQc slop prompting easter eggs in Codex, with video)
-**Engagement**: ❤ 1408 | 🔁 7 | 💬 81 | 📅 24 | 👁 128K
+**Engagement**: ❤ 1480 | 🔁 7 | 💬 85 | 📅 26 | 👁 138K
 **Link**: https://x.com/thsottiaux/status/2137031908076986797
 **Original link**: https://x.com/beffjezos/status/2136724484598182010
 
 **Time**: 09:23 Beijing (UTC+8) / 17:23 PST (Dec 26)
 **His words**: Better be on top of your token game with a name like that
 **Original post**: @AIDispatchLab — WTF is this guy doing? Isn't this a massive waste of a reset? I haven't even used up my quota and it already "reset." Why won't they just allow a 'manual reset'?
-**Engagement**: ❤ 3277 | 🔁 17 | 💬 192 | 📅 38 | 👁 173K
+**Engagement**: ❤ 3349 | 🔁 17 | 💬 195 | 📅 39 | 👁 179K
 **Link**: https://x.com/thsottiaux/status/2136996318010884315
 **Original link**: https://x.com/AIDispatchLab/status/2136750938253930989
 
 **Time**: 09:20 Beijing (UTC+8) / 17:20 PST (Dec 26)
 **His words**: Was stuck, got through
 **Original post**: @ItzChickenYall — Where’s my Reset tibo 😡 😡
-**Engagement**: ❤ 107 | 🔁 2 | 💬 19 | 📅 0 | 👁 31.3K
+**Engagement**: ❤ 123 | 🔁 2 | 💬 19 | 📅 0 | 👁 37K
 **Link**: https://x.com/thsottiaux/status/2136995636528726368
 **Original link**: https://x.com/ItzChickenYall/status/2136956708610036101
 
 Previous items remain available in the logs.
 
+Full record for Dec 28: [logs/2026-12-28.md](logs/2026-12-28.md).
 Full record for Dec 27: [logs/2026-12-27.md](logs/2026-12-27.md).
 Full record for Dec 26: [logs/2026-12-26.md](logs/2026-12-26.md).
 Full record for Dec 25: [logs/2026-12-25.md](logs/2026-12-25.md).
