@@ -1,10 +1,15 @@
 # Latest Scan
 
-**Scan time**: 2026-12-27 11:02 Beijing time (UTC+8) / 19:02 PST
+**Scan time**: 2026-12-27 12:02 Beijing time (UTC+8) / 20:02 PST
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 11:46 Beijing (UTC+8) / 19:46 PST (Dec 26)
+**Content**: The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do
+**Engagement**: ❤ 2110 | 🔁 72 | 💬 623 | 📅 49 | 👁 83.7K
+**Link**: https://x.com/thsottiaux/status/2137032230476333092
 
 **Time**: 09:21 Beijing (UTC+8) / 17:21 PST (Dec 26)
 **Content**: Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.
@@ -17,18 +22,19 @@
 **Engagement**: ❤ 11718 | 🔁 337 | 💬 2877 | 📅 339 | 👁 1.804M
 **Link**: https://x.com/thsottiaux/status/2136950463580999714
 
-**Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
-**Content**: Give it 15 mins, should be all set
-(follow-up in the same thread)
-**Engagement**: ❤ 3162 | 🔁 57 | 💬 725 | 📅 48 | 👁 457K
-**Link**: https://x.com/thsottiaux/status/2136950577896870018
-
 ### Most recent replies
+
+**Time**: 11:44 Beijing (UTC+8) / 19:44 PST (Dec 26)
+**His words**: We might have gotten carried away
+**Original post**: @beffjezos — chat, is this real? (quoting a post about xQc slop prompting easter eggs in Codex, with video)
+**Engagement**: ❤ 203 | 🔁 3 | 💬 38 | 📅 6 | 👁 10.1K
+**Link**: https://x.com/thsottiaux/status/2137031908076986797
+**Original link**: https://x.com/beffjezos/status/2136724484598182010
 
 **Time**: 09:23 Beijing (UTC+8) / 17:23 PST (Dec 26)
 **His words**: Better be on top of your token game with a name like that
 **Original post**: @AIDispatchLab — WTF is this guy doing? Isn't this a massive waste of a reset? I haven't even used up my quota and it already "reset." Why won't they just allow a 'manual reset'?
-**Engagement**: ❤ 1277 | 🔁 7 | 💬 119 | 📅 17 | 👁 55.5K
+**Engagement**: ❤ 1628 | 🔁 10 | 💬 135 | 📅 21 | 👁 74.6K
 **Link**: https://x.com/thsottiaux/status/2136996318010884315
 **Original link**: https://x.com/AIDispatchLab/status/2136750938253930989
 
@@ -38,13 +44,6 @@
 **Engagement**: ❤ 50 | 🔁 2 | 💬 17 | 📅 0 | 👁 11.3K
 **Link**: https://x.com/thsottiaux/status/2136995636528726368
 **Original link**: https://x.com/ItzChickenYall/status/2136956708610036101
-
-**Time**: 06:24 Beijing (UTC+8) / 14:24 PST (Dec 26)
-**His words**: You have 10 mins
-**Original post**: @javpixel_art — Wait bro , I still have 27%.
-**Engagement**: ❤ 1121 | 🔁 10 | 💬 157 | 📅 8 | 👁 170K
-**Link**: https://x.com/thsottiaux/status/2136951193494839677
-**Original link**: https://x.com/javpixel_art/status/2136950726089949499
 
 Previous items remain available in the logs.
 
