@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-28 23:05 Beijing time (UTC+8) / 07:05 PST (Dec 28)
+**Scan time**: 2026-12-28 10:03 Beijing time (UTC+8) / 18:03 PST (Dec 27)
 
 **New activity**: No
 
@@ -10,12 +10,12 @@ No new posts since the previous scan.
 
 **Time**: 08:04 Beijing (UTC+8) / 16:04 PST (Dec 27)
 **Content**: At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.
-**Engagement**: ❤ 12033 | 🔁 503 | 💬 2909 | 📅 314 | 👁 617.9K
+**Engagement**: ❤ 15592 | 🔁 596 | 💬 3525 | 📅 457 | 👁 1.171M
 **Link**: https://x.com/thsottiaux/status/2137338978378641753
 
 **Time**: 11:46 Beijing (UTC+8) / 19:46 PST (Dec 26)
 **Content**: The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do
-**Engagement**: ❤ 18587 | 🔁 368 | 💬 2982 | 📅 523 | 👁 2.335M
+**Engagement**: ❤ 18790 | 🔁 371 | 💬 2991 | 📅 528 | 👁 2.446M
 **Link**: https://x.com/thsottiaux/status/2137032230476333092
 
 **Time**: 09:21 Beijing (UTC+8) / 17:21 PST (Dec 26)
@@ -29,7 +29,7 @@ No new posts since the previous scan.
 **Time**: 11:44 Beijing (UTC+8) / 19:44 PST (Dec 26)
 **His words**: We might have gotten carried away
 **Original post**: @beffjezos — chat, is this real? (quoting a post about xQc slop prompting easter eggs in Codex, with video)
-**Engagement**: ❤ 2136 | 🔁 9 | 💬 102 | 📅 45 | 👁 251.9K
+**Engagement**: ❤ 2189 | 🔁 9 | 💬 103 | 📅 46 | 👁 266.8K
 **Link**: https://x.com/thsottiaux/status/2137031908076986797
 **Original link**: https://x.com/beffjezos/status/2136724484598182010
 
