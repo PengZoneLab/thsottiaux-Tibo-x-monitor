@@ -1,16 +1,19 @@
 # Latest Scan
 
-**Scan time**: 2026-12-28 07:04 Beijing time (UTC+8) / 15:04 PST (Dec 27)
+**Scan time**: 2026-12-28 08:05 Beijing time (UTC+8) / 16:05 PST (Dec 27)
 
-**New activity**: No
-
-No new posts since the previous scan.
+**New activity**: Yes
 
 ### Most recent original posts
 
+**Time**: 08:04 Beijing (UTC+8) / 16:04 PST (Dec 27)
+**Content**: At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.
+**Engagement**: ❤ 650 | 🔁 27 | 💬 132 | 📅 13 | 👁 16.5K
+**Link**: https://x.com/thsottiaux/status/2137338978378641753
+
 **Time**: 11:46 Beijing (UTC+8) / 19:46 PST (Dec 26)
 **Content**: The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do
-**Engagement**: ❤ 17839 | 🔁 355 | 💬 2785 | 📅 503 | 👁 2.034M
+**Engagement**: ❤ 18170 | 🔁 362 | 💬 2959 | 📅 516 | 👁 2.170M
 **Link**: https://x.com/thsottiaux/status/2137032230476333092
 
 **Time**: 09:21 Beijing (UTC+8) / 17:21 PST (Dec 26)
@@ -19,17 +22,12 @@ No new posts since the previous scan.
 **Engagement**: ❤ 18627 | 🔁 925 | 💬 3163 | 📅 1052 | 👁 2.476M
 **Link**: https://x.com/thsottiaux/status/2136995950824673692
 
-**Time**: 06:21 Beijing (UTC+8) / 14:21 PST (Dec 26)
-**Content**: It is time
-**Engagement**: ❤ 16309 | 🔁 400 | 💬 3085 | 📅 481 | 👁 4.054M
-**Link**: https://x.com/thsottiaux/status/2136950463580999714
-
 ### Most recent replies
 
 **Time**: 11:44 Beijing (UTC+8) / 19:44 PST (Dec 26)
 **His words**: We might have gotten carried away
 **Original post**: @beffjezos — chat, is this real? (quoting a post about xQc slop prompting easter eggs in Codex, with video)
-**Engagement**: ❤ 1974 | 🔁 8 | 💬 97 | 📅 41 | 👁 207.5K
+**Engagement**: ❤ 2071 | 🔁 9 | 💬 103 | 📅 42 | 👁 229.3K
 **Link**: https://x.com/thsottiaux/status/2137031908076986797
 **Original link**: https://x.com/beffjezos/status/2136724484598182010
 
