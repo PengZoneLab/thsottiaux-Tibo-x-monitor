@@ -1,12 +1,15 @@
 # Latest Scan
 
-**Scan time**: 2026-12-30 02:03 Beijing time (UTC+8) / 10:03 PST (Dec 29)
+**Scan time**: 2026-12-30 03:02 Beijing time (UTC+8) / 11:02 PST (Dec 29)
 
-**New activity**: No
-
-No new posts since the previous scan.
+**New activity**: Yes
 
 ### Most recent original posts
+
+**Time**: 02:32 Beijing (UTC+8) / 10:32 PST (Dec 29)
+**Content**: Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?
+**Engagement**: ❤ 3.0K | 🔁 59 | 💬 3.1K | 📅 96 | 👁 141K
+**Link**: https://x.com/thsottiaux/status/2137980066672112019
 
 **Time**: 07:03 Beijing (UTC+8) / 15:03 PST (Dec 28)
 **Content**: We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.
@@ -21,11 +24,6 @@ On desktop or mobile, describe the iOS app you want to build in Codex Cloud, int
 No Xcode setup required.
 **Engagement**: ❤ 0 | 🔁 2.3K | 💬 0 | 📅 0 | 👁 35.7K
 **Link**: https://x.com/thsottiaux/status/2137655649362379013
-
-**Time**: 08:04 Beijing (UTC+8) / 16:04 PST (Dec 27)
-**Content**: At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.
-**Engagement**: ❤ 30.6K | 🔁 917 | 💬 6.4K | 📅 1.2K | 👁 6.4M
-**Link**: https://x.com/thsottiaux/status/2137338978378641753
 
 ### Most recent replies
 
