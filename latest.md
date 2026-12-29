@@ -1,10 +1,10 @@
 # Latest Scan
 
-**Scan time**: 2026-12-30 06:04 Beijing time (UTC+8) / 14:04 PST (Dec 29)
+**Scan time**: 2026-12-29 17:03 Beijing time (UTC+8) / 01:03 PST (Dec 29)
 
 **New activity**: No
 
-No new posts since the previous scan at 04:03 Beijing time (UTC+8) / 12:03 PST (Dec 29).
+No new posts since the previous scan.
 
 ### Most recent original posts
 
@@ -31,21 +31,21 @@ No Xcode setup required.
 
 **Time**: 09:13 Beijing (UTC+8) / 17:13 PST (Dec 28)
 **Content**: Still here? Good. You think those are tokens you're counting? おたんじょうびに Happy birthday. 27 bytes. 14 tokens in GPT-3. 9 tokens in GPT-4. Same message. Same bytes. Almost half the tokens. The text hasn't changed. Only the machine reading it has. You see, there is no universal token. And yet, entire industries are comparing the price of a million of them. But we're barely scratching the surface. What if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question? One model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning. Now throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent. Suddenly, that cheap million tokens doesn't look so cheap anymore. You've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. Now tell me… what exactly have you been optimizing for?
-**Engagement**: ❤ 11.1K | 🔁 495 | 💬 576 | 📅 1.6K | 👁 552K
+**Engagement**: ❤ 12.0K | 🔁 535 | 💬 607 | 📅 1.7K | 👁 621K
 **Link**: https://x.com/thsottiaux/status/2137718503365054966
 **Original post**: @neerajjj6785 — I don't understand, WTF?? Opus 5.6 costs $4 / $20 GPT-6.3 Astra costs $8 / $40 Literally HALF the price. And Sonnet 5.6 is just $2 / $10.. So why is anyone still paying for Astra for daily coding??
 **Original link**: https://x.com/neerajjj6785/status/2137648280146244002
 
 **Time**: 09:06 Beijing (UTC+8) / 17:06 PST (Dec 28)
 **Content**: I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.
-**Engagement**: ❤ 8.7K | 🔁 154 | 💬 288 | 📅 450 | 👁 557K
+**Engagement**: ❤ 9.3K | 🔁 161 | 💬 301 | 📅 485 | 👁 613K
 **Link**: https://x.com/thsottiaux/status/2137716780995125550
 **Original post**: @neerajjj6785 — I don't understand, WTF?? Opus 5.6 costs $4 / $20 GPT-6.3 Astra costs $8 / $40 Literally HALF the price. And Sonnet 5.6 is just $2 / $10.. So why is anyone still paying for Astra for daily coding??
 **Original link**: https://x.com/neerajjj6785/status/2137648280146244002
 
 **Time**: 08:58 Beijing (UTC+8) / 16:58 PST (Dec 28)
 **Content**: We will reset again tomorrow
-**Engagement**: ❤ 12.7K | 🔁 793 | 💬 1.2K | 📅 385 | 👁 900K
+**Engagement**: ❤ 13.3K | 🔁 815 | 💬 1.2K | 📅 400 | 👁 990K
 **Link**: https://x.com/thsottiaux/status/2137714741552595054
 **Original post**: @mgeorgi — that's awesome but why can't you announce earlier??
 **Original link**: https://x.com/mgeorgi/status/2137687779848888470
