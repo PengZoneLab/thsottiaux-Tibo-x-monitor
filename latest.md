@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-30 12:07 Beijing time (UTC+8) / 20:07 PST (Dec 29)
+**Scan time**: 2026-12-29 23:06 Beijing time (UTC+8) / 07:06 PST (Dec 29)
 
 **New activity**: No
 
@@ -52,7 +52,6 @@ No Xcode setup required.
 
 Previous items remain available in the logs.
 
-Full record for Dec 30: [logs/2026-12-30.md](logs/2026-12-30.md).
 Full record for Dec 29: [logs/2026-12-29.md](logs/2026-12-29.md).
 Full record for Dec 28: [logs/2026-12-28.md](logs/2026-12-28.md).
 Full record for Dec 27: [logs/2026-12-27.md](logs/2026-12-27.md).
