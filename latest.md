@@ -1,14 +1,14 @@
 # Latest Scan
 
-**Scan time**: 2026-12-30 05:03 Beijing time (UTC+8) / 13:03 PST (Dec 29)
+**Scan time**: 2026-12-30 06:03 Beijing time (UTC+8) / 14:03 PST (Dec 29)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original posts
 
 **Time**: 02:32 Beijing (UTC+8) / 10:32 PST (Dec 29)
 **Content**: Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?
-**Engagement**: ❤ 7.3K | 🔁 127 | 💬 6.5K | 📅 291 | 👁 470K
+**Engagement**: ❤ 8.2K | 🔁 137 | 💬 7.3K | 📅 343 | 👁 586K
 **Link**: https://x.com/thsottiaux/status/2137980066672112019
 
 **Time**: 07:03 Beijing (UTC+8) / 15:03 PST (Dec 28)
@@ -27,9 +27,16 @@ No Xcode setup required.
 
 ### Most recent replies
 
+**Time**: 05:30 Beijing (UTC+8) / 13:30 PST (Dec 29)
+**Content**: Need this for groceries
+**Engagement**: ❤ 504 | 🔁 4 | 💬 50 | 📅 36 | 👁 21K
+**Link**: https://x.com/thsottiaux/status/2138024890246799435
+**Original post**: @AdamHoltererer — I walked around my house taking a video of our bookshelves, and Astra made a 3D index of every book in our house so I can find exactly where it is on which shelf
+**Original link**: https://x.com/AdamHoltererer/status/2137997160126063061
+
 **Time**: 09:13 Beijing (UTC+8) / 17:13 PST (Dec 28)
 **Content**: Still here? Good. You think those are tokens you're counting? おたんじょうびに Happy birthday. 27 bytes. 14 tokens in GPT-3. 9 tokens in GPT-4. Same message. Same bytes. Almost half the tokens. The text hasn't changed. Only the machine reading it has. You see, there is no universal token. And yet, entire industries are comparing the price of a million of them. But we're barely scratching the surface. What if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question? One model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning. Now throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent. Suddenly, that cheap million tokens doesn't look so cheap anymore. You've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. Now tell me… what exactly have you been optimizing for?
-**Engagement**: ❤ 16.3K | 🔁 722 | 💬 760 | 📅 2.5K | 👁 1.0M
+**Engagement**: ❤ 16.4K | 🔁 731 | 💬 761 | 📅 2.5K | 👁 1.0M
 **Link**: https://x.com/thsottiaux/status/2137718503365054966
 **Original post**: @neerajjj6785 — I don't understand, WTF?? Opus 5.6 costs $4 / $20 GPT-6.3 Astra costs $8 / $40 Literally HALF the price. And Sonnet 5.6 is just $2 / $10.. So why is anyone still paying for Astra for daily coding??
 **Original link**: https://x.com/neerajjj6785/status/2137648280146244002
@@ -40,13 +47,6 @@ No Xcode setup required.
 **Link**: https://x.com/thsottiaux/status/2137716780995125550
 **Original post**: @neerajjj6785 — I don't understand, WTF?? Opus 5.6 costs $4 / $20 GPT-6.3 Astra costs $8 / $40 Literally HALF the price. And Sonnet 5.6 is just $2 / $10.. So why is anyone still paying for Astra for daily coding??
 **Original link**: https://x.com/neerajjj6785/status/2137648280146244002
-
-**Time**: 08:58 Beijing (UTC+8) / 16:58 PST (Dec 28)
-**Content**: We will reset again tomorrow
-**Engagement**: ❤ 16.1K | 🔁 912 | 💬 1.4K | 📅 471 | 👁 1.5M
-**Link**: https://x.com/thsottiaux/status/2137714741552595054
-**Original post**: @mgeorgi — that's awesome but why can't you announce earlier??
-**Original link**: https://x.com/mgeorgi/status/2137687779848888470
 
 Previous items remain available in the logs.
 
