@@ -1,14 +1,19 @@
 # Latest Scan
 
-**Scan time**: 2026-12-30 09:03 Beijing time (UTC+8) / 17:03 PST (Dec 29)
+**Scan time**: 2026-12-30 10:04 Beijing time (UTC+8) / 18:04 PST (Dec 29)
 
 **New activity**: Yes
 
 ### Most recent original posts
 
+**Time**: 09:37 Beijing (UTC+8) / 17:37 PST (Dec 29)
+**Content**: OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. (quoting own previous post “When is a good time?”)
+**Engagement**: ❤ 6.9K | 🔁 368 | 💬 2.1K | 📅 224 | 👁 342K
+**Link**: https://x.com/thsottiaux/status/2138086935554113935
+
 **Time**: 08:08 Beijing (UTC+8) / 16:08 PST (Dec 29)
 **Content**: When is a good time?
-**Engagement**: ❤ 8.7K | 🔁 257 | 💬 7.0K | 📅 120 | 👁 571K
+**Engagement**: ❤ 11.3K | 🔁 311 | 💬 9.1K | 📅 180 | 👁 1.3M
 **Link**: https://x.com/thsottiaux/status/2138064766333804799
 
 **Time**: 02:32 Beijing (UTC+8) / 10:32 PST (Dec 29)
@@ -16,12 +21,14 @@
 **Engagement**: ❤ 11.7K | 🔁 217 | 💬 9.8K | 📅 466 | 👁 1.3M
 **Link**: https://x.com/thsottiaux/status/2137980066672112019
 
-**Time**: 07:03 Beijing (UTC+8) / 15:03 PST (Dec 28)
-**Content**: We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.
-**Engagement**: ❤ 75.3K | 🔁 3.9K | 💬 6.5K | 📅 3.3K | 👁 5.8M
-**Link**: https://x.com/thsottiaux/status/2137685978311720999
-
 ### Most recent replies
+
+**Time**: 09:40 Beijing (UTC+8) / 17:40 PST (Dec 29)
+**Content**: ok
+**Engagement**: ❤ 264 | 🔁 3 | 💬 62 | 📅 0 | 👁 22K
+**Link**: https://x.com/thsottiaux/status/2138087855608275015
+**Original post**: @Orion_DesignsX — Press the button pls (in the thread of “When is a good time?”)
+**Original link**: https://x.com/Orion_DesignsX/status/2138086322904432917
 
 **Time**: 05:30 Beijing (UTC+8) / 13:30 PST (Dec 29)
 **Content**: Need this for groceries
@@ -34,13 +41,6 @@
 **Content**: Still here? Good. You think those are tokens you're counting? おたんじょうびに Happy birthday. 27 bytes. 14 tokens in GPT-3. 9 tokens in GPT-4. Same message. Same bytes. Almost half the tokens. The text hasn't changed. Only the machine reading it has. You see, there is no universal token. And yet, entire industries are comparing the price of a million of them. But we're barely scratching the surface. What if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question? One model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning. Now throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent. Suddenly, that cheap million tokens doesn't look so cheap anymore. You've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. Now tell me… what exactly have you been optimizing for?
 **Engagement**: ❤ 16.6K | 🔁 740 | 💬 769 | 📅 2.6K | 👁 1.1M
 **Link**: https://x.com/thsottiaux/status/2137718503365054966
-**Original post**: @neerajjj6785 — I don't understand, WTF?? Opus 5.6 costs $4 / $20 GPT-6.3 Astra costs $8 / $40 Literally HALF the price. And Sonnet 5.6 is just $2 / $10.. So why is anyone still paying for Astra for daily coding??
-**Original link**: https://x.com/neerajjj6785/status/2137648280146244002
-
-**Time**: 09:06 Beijing (UTC+8) / 17:06 PST (Dec 28)
-**Content**: I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.
-**Engagement**: ❤ 12.8K | 🔁 223 | 💬 370 | 📅 731 | 👁 1.0M
-**Link**: https://x.com/thsottiaux/status/2137716780995125550
 **Original post**: @neerajjj6785 — I don't understand, WTF?? Opus 5.6 costs $4 / $20 GPT-6.3 Astra costs $8 / $40 Literally HALF the price. And Sonnet 5.6 is just $2 / $10.. So why is anyone still paying for Astra for daily coding??
 **Original link**: https://x.com/neerajjj6785/status/2137648280146244002
 
