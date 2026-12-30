@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-30 18:03 Beijing time (UTC+8) / 02:03 PST
+**Scan time**: 2026-12-30 19:03 Beijing time (UTC+8) / 03:03 PST
 
 **New activity**: No
 
@@ -25,21 +25,21 @@
 
 **Time**: 16:16 Beijing (UTC+8) / 00:16 PST (Dec 30)
 **Content**: Time of the day should not matter. If you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic. If you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.
-**Engagement**: ❤ 639 | 🔁 9 | 💬 96 | 📅 99 | 👁 93.2K
+**Engagement**: ❤ 810 | 🔁 13 | 💬 106 | 📅 157 | 👁 151K
 **Link**: https://x.com/thsottiaux/status/2138187410047631381
 **Original post**: @TimSweeneyEpic — I turned history off (apparently this adds cruft to the context and makes the model dumber), and now it's late night and presumably lower usage, and Astra 6.3 is super smart again. (quoting own post on models disclosing degraded status)
 **Original link**: https://x.com/TimSweeneyEpic/status/2138110514895196273
 
 **Time**: 16:05 Beijing (UTC+8) / 00:05 PST (Dec 30)
 **Content**: Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.
-**Engagement**: ❤ 980 | 🔁 10 | 💬 75 | 📅 34 | 👁 85.3K
+**Engagement**: ❤ 1.2K | 🔁 10 | 💬 82 | 📅 38 | 👁 104K
 **Link**: https://x.com/thsottiaux/status/2138184585750180332
 **Original post**: @norbertbodziony — I HAVE THE DATA current astra is worse than luna (with chart image; quoting own earlier post feeling the model is nerfed)
 **Original link**: https://x.com/norbertbodziony/status/2137874216309690806
 
 **Time**: 16:00 Beijing (UTC+8) / 00:00 PST (Dec 30)
 **Content**: Hey Taelin. Let’s get you set up. See DM
-**Engagement**: ❤ 2.8K | 🔁 30 | 💬 144 | 📅 66 | 👁 102K
+**Engagement**: ❤ 4.2K | 🔁 52 | 💬 176 | 📅 105 | 👁 186K
 **Link**: https://x.com/thsottiaux/status/2138183421675569180
 **Original post**: @VictorTaelin — So, Anthropic just refused to refund the $100k I paid to use Claude for my AI research. They decided to ban AI prompts *after* I subscribed. All my research prompts are refused now. So I paid $100k for a service they simply stopped providing, and they keep the money. WTF?
 **Original link**: https://x.com/VictorTaelin/status/2138069426578805175
