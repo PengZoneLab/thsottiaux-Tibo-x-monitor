@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-30 21:04 Beijing time (UTC+8) / 05:04 PST
+**Scan time**: 2026-12-31 12:07 Beijing time (UTC+8) / 20:07 PST (Dec 30)
 
 **New activity**: No
 
@@ -46,7 +46,7 @@
 
 Previous items remain available in the logs.
 
+Full record for Dec 31: [logs/2026-12-31.md](logs/2026-12-31.md).
 Full record for Dec 30: [logs/2026-12-30.md](logs/2026-12-30.md).
 Full record for Dec 29: [logs/2026-12-29.md](logs/2026-12-29.md).
 Full record for Dec 28: [logs/2026-12-28.md](logs/2026-12-28.md).
-Full record for Dec 27: [logs/2026-12-27.md](logs/2026-12-27.md).
