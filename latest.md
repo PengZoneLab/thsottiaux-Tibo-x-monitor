@@ -1,14 +1,19 @@
 # Latest Scan
 
-**Scan time**: 2026-12-30 08:04 Beijing time (UTC+8) / 16:04 PST (Dec 29)
+**Scan time**: 2026-12-30 09:03 Beijing time (UTC+8) / 17:03 PST (Dec 29)
 
-**New activity**: No
+**New activity**: Yes
 
 ### Most recent original posts
 
+**Time**: 08:08 Beijing (UTC+8) / 16:08 PST (Dec 29)
+**Content**: When is a good time?
+**Engagement**: ❤ 8.7K | 🔁 257 | 💬 7.0K | 📅 120 | 👁 571K
+**Link**: https://x.com/thsottiaux/status/2138064766333804799
+
 **Time**: 02:32 Beijing (UTC+8) / 10:32 PST (Dec 29)
 **Content**: Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?
-**Engagement**: ❤ 10.5K | 🔁 192 | 💬 8.9K | 📅 428 | 👁 952K
+**Engagement**: ❤ 11.7K | 🔁 217 | 💬 9.8K | 📅 466 | 👁 1.3M
 **Link**: https://x.com/thsottiaux/status/2137980066672112019
 
 **Time**: 07:03 Beijing (UTC+8) / 15:03 PST (Dec 28)
@@ -16,20 +21,11 @@
 **Engagement**: ❤ 75.3K | 🔁 3.9K | 💬 6.5K | 📅 3.3K | 👁 5.8M
 **Link**: https://x.com/thsottiaux/status/2137685978311720999
 
-**Time**: 05:03 Beijing (UTC+8) / 13:03 PST (Dec 28)
-**Content**: RT @OpenAIDevs: You can now build and preview iPhone apps from your iPhone 📱
-
-On desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.
-
-No Xcode setup required.
-**Engagement**: ❤ 0 | 🔁 2.6K | 💬 0 | 📅 0 | 👁 37K
-**Link**: https://x.com/thsottiaux/status/2137655649362379013
-
 ### Most recent replies
 
 **Time**: 05:30 Beijing (UTC+8) / 13:30 PST (Dec 29)
 **Content**: Need this for groceries
-**Engagement**: ❤ 956 | 🔁 7 | 💬 82 | 📅 62 | 👁 63K
+**Engagement**: ❤ 1.1K | 🔁 7 | 💬 92 | 📅 70 | 👁 103K
 **Link**: https://x.com/thsottiaux/status/2138024890246799435
 **Original post**: @AdamHoltererer — I walked around my house taking a video of our bookshelves, and Astra made a 3D index of every book in our house so I can find exactly where it is on which shelf
 **Original link**: https://x.com/AdamHoltererer/status/2137997160126063061
