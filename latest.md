@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-30 11:03 Beijing time (UTC+8) / 19:03 PST (Dec 29)
+**Scan time**: 2026-12-30 12:02 Beijing time (UTC+8) / 20:02 PST (Dec 29)
 
 **New activity**: No
 
@@ -8,12 +8,12 @@
 
 **Time**: 09:37 Beijing (UTC+8) / 17:37 PST (Dec 29)
 **Content**: OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. (quoting own previous post “When is a good time?”)
-**Engagement**: ❤ 11.5K | 🔁 577 | 💬 2.9K | 📅 392 | 👁 784K
+**Engagement**: ❤ 13.5K | 🔁 650 | 💬 3.2K | 📅 481 | 👁 1.06M
 **Link**: https://x.com/thsottiaux/status/2138086935554113935
 
 **Time**: 08:08 Beijing (UTC+8) / 16:08 PST (Dec 29)
 **Content**: When is a good time?
-**Engagement**: ❤ 11.8K | 🔁 318 | 💬 9.1K | 📅 191 | 👁 1.7M
+**Engagement**: ❤ 12.2K | 🔁 321 | 💬 9.1K | 📅 201 | 👁 1.98M
 **Link**: https://x.com/thsottiaux/status/2138064766333804799
 
 **Time**: 02:32 Beijing (UTC+8) / 10:32 PST (Dec 29)
@@ -25,7 +25,7 @@
 
 **Time**: 09:40 Beijing (UTC+8) / 17:40 PST (Dec 29)
 **Content**: ok
-**Engagement**: ❤ 313 | 🔁 4 | 💬 70 | 📅 2 | 👁 30K
+**Engagement**: ❤ 332 | 🔁 5 | 💬 73 | 📅 3 | 👁 34K
 **Link**: https://x.com/thsottiaux/status/2138087855608275015
 **Original post**: @Orion_DesignsX — Press the button pls (in the thread of “When is a good time?”)
 **Original link**: https://x.com/Orion_DesignsX/status/2138086322904432917
