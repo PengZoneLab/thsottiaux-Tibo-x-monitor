@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-31 06:03 Beijing time (UTC+8) / 14:03 PST
+**Scan time**: 2026-12-31 07:03 Beijing time (UTC+8) / 15:03 PST
 
 **New activity**: Yes
 
@@ -23,26 +23,26 @@
 
 ### Most recent replies
 
-**Time**: 05:51 Beijing (UTC+8) / 13:51 PST (Dec 30)
-**Content**: Do you need to @ tag?
-**Engagement**: ❤ 97 | 🔁 0 | 💬 42 | 📅 2 | 👁 9.0K
-**Link**: https://x.com/thsottiaux/status/2138392508099121291
-**Original post**: @jxnlco — quick reminder: GPT-6.3 Astra in Codex can see and hear your videos. attach a clip, type @ and pick Video Understanding. try asking:
-**Original link**: https://x.com/jxnlco/status/2138366091823038713
+**Time**: 06:26 Beijing (UTC+8) / 14:26 PST (Dec 30)
+**Content**: Just chit chatting with Taelin to see how we can help. But let's get you 100k followers shall we
+**Engagement**: ❤ 560 | 🔁 7 | 💬 105 | 📅 6 | 👁 24.7K
+**Link**: https://x.com/thsottiaux/status/2138401327361507837
+**Original post**: @ishuagra02 — the clever PR tricks that companies do by rewarding only the biggest influencers with free stuff, even when they financially don't need it. man i wish i had 100K followers.
+**Original link**: https://x.com/ishuagra02/status/2138189821986365650
 
-**Time**: 05:47 Beijing (UTC+8) / 13:47 PST (Dec 30)
-**Content**: Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.
-**Engagement**: ❤ 541 | 🔁 5 | 💬 164 | 📅 17 | 👁 18.5K
-**Link**: https://x.com/thsottiaux/status/2138391633905508386
-**Original post**: @rileybrown — Not sure it used the codex app lately. But wow, OpenAI is cooking. Everything feels simpler and easier to use. And it's much easier to use Dots as a coordinator over Codex. I've also been using it on my iPhone Duo, and the app feels amazing
-**Original link**: https://x.com/rileybrown/status/2138320620110905753
+**Time**: 06:24 Beijing (UTC+8) / 14:24 PST (Dec 30)
+**Content**: Thank you codex
+**Engagement**: ❤ 365 | 🔁 6 | 💬 52 | 📅 2 | 👁 14.6K
+**Link**: https://x.com/thsottiaux/status/2138400778054504849
+**Original post**: @buildwithrajath — Morning, Tibo. I went through nearly 500 replies to see what ChatGPT and Codex users REALLY want OpenAI to fix in 2027. Here's what Codex users are asking for: higher usage limits, better models, more affordable plans, better memory/context, separate ChatGPT and Codex limits, etc.
+**Original link**: https://x.com/buildwithrajath/status/2138230279018045579
 
-**Time**: 05:46 Beijing (UTC+8) / 13:46 PST (Dec 30)
-**Content**: Really stunning. Sad you can't ride the bikes.
-**Engagement**: ❤ 156 | 🔁 1 | 💬 28 | 📅 8 | 👁 8.5K
-**Link**: https://x.com/thsottiaux/status/2138391202001297668
-**Original post**: @Economist9527 — I built an entire Space City with one prompt and my agent skill, realistic. Thank you @thsottiaux for all the resets that made this possible!
-**Original link**: https://x.com/Economist9527/status/2138268210810290681
+**Time**: 06:09 Beijing (UTC+8) / 14:09 PST (Dec 30)
+**Content**: We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning.
+**Engagement**: ❤ 877 | 🔁 5 | 💬 120 | 📅 36 | 👁 38.3K
+**Link**: https://x.com/thsottiaux/status/2138396989427707926
+**Original post**: @RichardAGetz — How about not screwing us? I never use Luna, yet that my top used model?
+**Original link**: https://x.com/RichardAGetz/status/2138396715304779878
 
 Previous items remain available in the logs.
 
