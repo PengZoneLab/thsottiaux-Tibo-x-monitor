@@ -1,8 +1,10 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 06:04 Beijing time (UTC+8) / 14:04 PST (Dec 31)
+**Scan time**: 2026-12-31 17:03 Beijing time (UTC+8) / 01:03 PST
 
-**New activity**: Yes
+**New activity**: No
+
+No new posts.
 
 ### Most recent original posts
 
@@ -25,28 +27,27 @@ I know some of you trust me less now when I say that was the last reset of the y
 
 **Time**: 15:49 Beijing (UTC+8) / 23:49 PST (Dec 30)
 **Content**: Dream team
-**Engagement**: ❤ 33 | 🔁 0 | 💬 9 | 📅 0 | 👁 3.3K
+**Engagement**: ❤ 76 | 🔁 0 | 💬 15 | 📅 1 | 👁 10.7K
 **Link**: https://x.com/thsottiaux/status/2138543053027909717
 **Original post**: @rileybrown — Who at @OpenAI can help me get our ChatGPT Plugin approved more quickly? thousands of chatgpt users already use the app via CLI tool, the official plugin would help a ton. thanks.
 **Original link**: https://x.com/rileybrown/status/2138509036769198308
 
 **Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Dec 30)
 **Content**: Hi
-**Engagement**: ❤ 632 | 🔁 4 | 💬 67 | 📅 7 | 👁 44.7K
+**Engagement**: ❤ 796 | 🔁 4 | 💬 75 | 📅 11 | 👁 61.5K
 **Link**: https://x.com/thsottiaux/status/2138520861238043114
 **Original post**: @rileybrown — Who at @OpenAI can help me get our ChatGPT Plugin approved more quickly? thousands of chatgpt users already use the app via CLI tool, the official plugin would help a ton. thanks.
 **Original link**: https://x.com/rileybrown/status/2138509036769198308
 
 **Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 30)
 **Content**: Also, used to love watching your stream. Thanks for all the great hours of fun.
-**Engagement**: ❤ 717 | 🔁 9 | 💬 30 | 📅 10 | 👁 96.7K
+**Engagement**: ❤ 899 | 🔁 11 | 💬 32 | 📅 14 | 👁 122.7K
 **Link**: https://x.com/thsottiaux/status/2138509895813218755
 **Original post**: @Cowsep — bro Im so tired that I can't understand if your tweet is sarcastic or not so now I have chatgpt summarizing it for me
 **Original link**: https://x.com/Cowsep/status/2138489810193146206
 
 Previous items remain available in the logs.
 
-Full record for Jan 1: [logs/2027-01-01.md](logs/2027-01-01.md).
 Full record for Dec 31: [logs/2026-12-31.md](logs/2026-12-31.md).
 Full record for Dec 30: [logs/2026-12-30.md](logs/2026-12-30.md).
 Full record for Dec 29: [logs/2026-12-29.md](logs/2026-12-29.md).
