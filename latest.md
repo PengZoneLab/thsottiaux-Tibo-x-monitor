@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 04:03 Beijing time (UTC+8) / 2026-12-31 12:03 PST
+**Scan time**: 2027-01-01 05:03 Beijing time (UTC+8) / 2026-12-31 13:03 PST
 
 **New activity**: No new posts
 
@@ -16,7 +16,7 @@ Now, about the Git diffs. I just went through the code with the team. In June, w
 We’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.
 
 As part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.
-**Engagement**: ❤ 6.3K | 🔁 342 | 💬 1.1K | 📅 1.2K | 👁 447K
+**Engagement**: ❤ 7.5K | 🔁 389 | 💬 1.2K | 📅 1.5K | 👁 627K
 **Link**: https://x.com/thsottiaux/status/2138705110570336332
 
 ### Most recent replies
@@ -25,14 +25,14 @@ As part of this, we’ll do an audit to see if we’ve missed anything else and 
 **Content**: Great questions. Let me go through them one by one
 
 [Detailed answers: data stored without processing and is being deleted today; became aware a couple of hours ago after 7:30am; will not retain data so cannot provide what was collected.]
-**Engagement**: ❤ 625 | 🔁 32 | 💬 71 | 📅 52 | 👁 50K
+**Engagement**: ❤ 806 | 🔁 33 | 💬 87 | 📅 64 | 👁 71K
 **Link**: https://x.com/thsottiaux/status/2138708920264990785
 **Original post**: @stephendayai — Questions about data retention/deletion, when OpenAI became aware, and whether users can determine what was collected (referencing GitHub issue and prior reports).
 **Original link**: https://x.com/stephendayai/status/2138706227781632091
 
 **Time**: 02:36 Beijing (UTC+8) / 10:36 PST (Dec 31)
 **Content**: This is not the right time for jokes, but it is a good one.
-**Engagement**: ❤ 1.2K | 🔁 5 | 💬 38 | 📅 7 | 👁 56K
+**Engagement**: ❤ 1.4K | 🔁 6 | 💬 42 | 📅 12 | 👁 74K
 **Link**: https://x.com/thsottiaux/status/2138705787627417750
 **Original post**: @danyafobead — reaches the server, after which it goes unused / my mom's advice works the same way
 **Original link**: https://x.com/danyafobead/status/2138705273321578730
