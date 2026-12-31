@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-31 13:03 Beijing time (UTC+8) / 21:03 PST
+**Scan time**: 2027-01-01 04:03 Beijing time (UTC+8) / 12:03 PST
 
 **New activity**: Yes
 
@@ -18,46 +18,35 @@ Many of you have asked how this happened. Humans here decide when to reset your 
 Having reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.
 
 I know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.
-**Engagement**: ❤ 14.2K | 🔁 871 | 💬 2.4K | 📅 1.2K | 👁 611K
+**Engagement**: ❤ 25.4K | 🔁 1.4K | 💬 3.7K | 📅 2.2K | 👁 1.4M
 **Link**: https://x.com/thsottiaux/status/2138488687654748540
-
-**Time**: 09:37 Beijing (UTC+8) / 17:37 PST (Dec 29)
-**Content**: OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. (quoting own previous post “When is a good time?”)
-**Engagement**: ❤ 22.2K | 🔁 871 | 💬 4.8K | 📅 794 | 👁 3.27M
-**Link**: https://x.com/thsottiaux/status/2138086935554113935
-
-**Time**: 08:08 Beijing (UTC+8) / 16:08 PST (Dec 29)
-**Content**: When is a good time?
-**Engagement**: ❤ 14.9K | 🔁 341 | 💬 9.3K | 📅 243 | 👁 3.84M
-**Link**: https://x.com/thsottiaux/status/2138064766333804799
 
 ### Most recent replies
 
+**Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 30)
+**Content**: Also, used to love watching your stream. Thanks for all the great hours of fun.
+**Engagement**: ❤ 164 | 🔁 3 | 💬 17 | 📅 2 | 👁 24K
+**Link**: https://x.com/thsottiaux/status/2138509895813218755
+**Original post**: @Cowsep — bro Im so tired that I can't understand if your tweet is sarcastic or not so now I have chatgpt summarizing it for me
+**Original link**: https://x.com/Cowsep/status/2138489810193146206
+
+**Time**: 13:36 Beijing (UTC+8) / 21:36 PST (Dec 30)
+**Content**: Tomorrow = Reset
+**Engagement**: ❤ 1.2K | 🔁 54 | 💬 117 | 📅 26 | 👁 64K
+**Link**: https://x.com/thsottiaux/status/2138509638547222619
+**Original post**: @Cowsep — bro Im so tired that I can't understand if your tweet is sarcastic or not so now I have chatgpt summarizing it for me
+**Original link**: https://x.com/Cowsep/status/2138489810193146206
+
 **Time**: 12:19 Beijing (UTC+8) / 20:19 PST (Dec 30)
 **Content**: it’s okay tobi
-**Engagement**: ❤ 2.6K | 🔁 15 | 💬 62 | 📅 12 | 👁 122K
+**Engagement**: ❤ 5.2K | 🔁 28 | 💬 97 | 📅 23 | 👁 256K
 **Link**: https://x.com/thsottiaux/status/2138490146693820855
 **Original post**: @LDT0545 — it’s okay tibo
 **Original link**: https://x.com/LDT0545/status/2138489153817887188
 
-**Time**: 08:42 Beijing (UTC+8) / 16:42 PST (Dec 30)
-**Content**: OpenAI
-**Engagement**: ❤ 3.4K | 🔁 30 | 💬 264 | 📅 25 | 👁 123K
-**Link**: https://x.com/thsottiaux/status/2138435659216089127
-**Original post**: @itssotsot — If you could be insta-hired by OpenAI or Anthropic, what would you choose?
-**Original link**: https://x.com/itssotsot/status/2138282150935843151
-
-**Time**: 08:34 Beijing (UTC+8) / 16:34 PST (Dec 30)
-**Content**: Three.js 🤜 🤛 Codex
-
-(sound on, headphones even better)
-**Engagement**: ❤ 600 | 🔁 10 | 💬 71 | 📅 123 | 👁 65K
-**Link**: https://x.com/thsottiaux/status/2138433617319936035
-**Original post**: @threejs — (shared a Three.js video demo)
-**Original link**: https://x.com/threejs/status/2137929579394424970
-
 Previous items remain available in the logs.
 
+Full record for Jan 1: [logs/2027-01-01.md](logs/2027-01-01.md).
 Full record for Dec 31: [logs/2026-12-31.md](logs/2026-12-31.md).
 Full record for Dec 30: [logs/2026-12-30.md](logs/2026-12-30.md).
 Full record for Dec 29: [logs/2026-12-29.md](logs/2026-12-29.md).
