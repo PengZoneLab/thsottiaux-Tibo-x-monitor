@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 05:04 Beijing time (UTC+8) / 13:04 PST
+**Scan time**: 2027-01-01 06:04 Beijing time (UTC+8) / 14:04 PST (Dec 31)
 
 **New activity**: Yes
 
@@ -23,24 +23,24 @@ I know some of you trust me less now when I say that was the last reset of the y
 
 ### Most recent replies
 
+**Time**: 15:49 Beijing (UTC+8) / 23:49 PST (Dec 30)
+**Content**: Dream team
+**Engagement**: ❤ 33 | 🔁 0 | 💬 9 | 📅 0 | 👁 3.3K
+**Link**: https://x.com/thsottiaux/status/2138543053027909717
+**Original post**: @rileybrown — Who at @OpenAI can help me get our ChatGPT Plugin approved more quickly? thousands of chatgpt users already use the app via CLI tool, the official plugin would help a ton. thanks.
+**Original link**: https://x.com/rileybrown/status/2138509036769198308
+
 **Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Dec 30)
 **Content**: Hi
-**Engagement**: ❤ 404 | 🔁 4 | 💬 58 | 📅 5 | 👁 24K
+**Engagement**: ❤ 632 | 🔁 4 | 💬 67 | 📅 7 | 👁 44.7K
 **Link**: https://x.com/thsottiaux/status/2138520861238043114
 **Original post**: @rileybrown — Who at @OpenAI can help me get our ChatGPT Plugin approved more quickly? thousands of chatgpt users already use the app via CLI tool, the official plugin would help a ton. thanks.
 **Original link**: https://x.com/rileybrown/status/2138509036769198308
 
 **Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 30)
 **Content**: Also, used to love watching your stream. Thanks for all the great hours of fun.
-**Engagement**: ❤ 446 | 🔁 5 | 💬 26 | 📅 6 | 👁 64K
+**Engagement**: ❤ 717 | 🔁 9 | 💬 30 | 📅 10 | 👁 96.7K
 **Link**: https://x.com/thsottiaux/status/2138509895813218755
-**Original post**: @Cowsep — bro Im so tired that I can't understand if your tweet is sarcastic or not so now I have chatgpt summarizing it for me
-**Original link**: https://x.com/Cowsep/status/2138489810193146206
-
-**Time**: 13:36 Beijing (UTC+8) / 21:36 PST (Dec 30)
-**Content**: Tomorrow = Reset
-**Engagement**: ❤ 3.3K | 🔁 194 | 💬 231 | 📅 73 | 👁 192K
-**Link**: https://x.com/thsottiaux/status/2138509638547222619
 **Original post**: @Cowsep — bro Im so tired that I can't understand if your tweet is sarcastic or not so now I have chatgpt summarizing it for me
 **Original link**: https://x.com/Cowsep/status/2138489810193146206
 
