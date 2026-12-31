@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-31 21:06 Beijing time (UTC+8) / 05:06 PST
+**Scan time**: 2026-12-31 22:08 Beijing time (UTC+8) / 06:08 PST
 
 **New activity**: No
 
@@ -27,21 +27,21 @@ I know some of you trust me less now when I say that was the last reset of the y
 
 **Time**: 15:49 Beijing (UTC+8) / 23:49 PST (Dec 30)
 **Content**: Dream team
-**Engagement**: ❤ 150 | 🔁 0 | 💬 25 | 📅 1 | 👁 31.3K
+**Engagement**: ❤ 177 | 🔁 0 | 💬 26 | 📅 2 | 👁 36K
 **Link**: https://x.com/thsottiaux/status/2138543053027909717
 **Original post**: @rileybrown — Who at @OpenAI can help me get our ChatGPT Plugin approved more quickly? thousands of chatgpt users already use the app via CLI tool, the official plugin would help a ton. thanks.
 **Original link**: https://x.com/rileybrown/status/2138509036769198308
 
 **Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Dec 30)
 **Content**: Hi
-**Engagement**: ❤ 1112 | 🔁 5 | 💬 79 | 📅 19 | 👁 113K
+**Engagement**: ❤ 1187 | 🔁 6 | 💬 81 | 📅 22 | 👁 124K
 **Link**: https://x.com/thsottiaux/status/2138520861238043114
 **Original post**: @rileybrown — Who at @OpenAI can help me get our ChatGPT Plugin approved more quickly? thousands of chatgpt users already use the app via CLI tool, the official plugin would help a ton. thanks.
 **Original link**: https://x.com/rileybrown/status/2138509036769198308
 
 **Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 30)
 **Content**: Also, used to love watching your stream. Thanks for all the great hours of fun.
-**Engagement**: ❤ 1325 | 🔁 15 | 💬 36 | 📅 21 | 👁 186K
+**Engagement**: ❤ 1406 | 🔁 15 | 💬 37 | 📅 22 | 👁 197K
 **Link**: https://x.com/thsottiaux/status/2138509895813218755
 **Original post**: @Cowsep — bro Im so tired that I can't understand if your tweet is sarcastic or not so now I have chatgpt summarizing it for me
 **Original link**: https://x.com/Cowsep/status/2138489810193146206
