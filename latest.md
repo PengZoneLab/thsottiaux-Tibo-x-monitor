@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 04:03 Beijing time (UTC+8) / 12:03 PST
+**Scan time**: 2027-01-01 05:04 Beijing time (UTC+8) / 13:04 PST
 
 **New activity**: Yes
 
@@ -18,31 +18,31 @@ Many of you have asked how this happened. Humans here decide when to reset your 
 Having reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.
 
 I know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.
-**Engagement**: ❤ 25.4K | 🔁 1.4K | 💬 3.7K | 📅 2.2K | 👁 1.4M
+**Engagement**: ❤ 32.4K | 🔁 1.7K | 💬 4.4K | 📅 2.8K | 👁 2.1M
 **Link**: https://x.com/thsottiaux/status/2138488687654748540
 
 ### Most recent replies
 
+**Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Dec 30)
+**Content**: Hi
+**Engagement**: ❤ 404 | 🔁 4 | 💬 58 | 📅 5 | 👁 24K
+**Link**: https://x.com/thsottiaux/status/2138520861238043114
+**Original post**: @rileybrown — Who at @OpenAI can help me get our ChatGPT Plugin approved more quickly? thousands of chatgpt users already use the app via CLI tool, the official plugin would help a ton. thanks.
+**Original link**: https://x.com/rileybrown/status/2138509036769198308
+
 **Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 30)
 **Content**: Also, used to love watching your stream. Thanks for all the great hours of fun.
-**Engagement**: ❤ 164 | 🔁 3 | 💬 17 | 📅 2 | 👁 24K
+**Engagement**: ❤ 446 | 🔁 5 | 💬 26 | 📅 6 | 👁 64K
 **Link**: https://x.com/thsottiaux/status/2138509895813218755
 **Original post**: @Cowsep — bro Im so tired that I can't understand if your tweet is sarcastic or not so now I have chatgpt summarizing it for me
 **Original link**: https://x.com/Cowsep/status/2138489810193146206
 
 **Time**: 13:36 Beijing (UTC+8) / 21:36 PST (Dec 30)
 **Content**: Tomorrow = Reset
-**Engagement**: ❤ 1.2K | 🔁 54 | 💬 117 | 📅 26 | 👁 64K
+**Engagement**: ❤ 3.3K | 🔁 194 | 💬 231 | 📅 73 | 👁 192K
 **Link**: https://x.com/thsottiaux/status/2138509638547222619
 **Original post**: @Cowsep — bro Im so tired that I can't understand if your tweet is sarcastic or not so now I have chatgpt summarizing it for me
 **Original link**: https://x.com/Cowsep/status/2138489810193146206
-
-**Time**: 12:19 Beijing (UTC+8) / 20:19 PST (Dec 30)
-**Content**: it’s okay tobi
-**Engagement**: ❤ 5.2K | 🔁 28 | 💬 97 | 📅 23 | 👁 256K
-**Link**: https://x.com/thsottiaux/status/2138490146693820855
-**Original post**: @LDT0545 — it’s okay tibo
-**Original link**: https://x.com/LDT0545/status/2138489153817887188
 
 Previous items remain available in the logs.
 
