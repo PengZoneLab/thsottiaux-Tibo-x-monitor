@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2026-12-31 07:03 Beijing time (UTC+8) / 15:03 PST
+**Scan time**: 2026-12-31 08:03 Beijing time (UTC+8) / 16:03 PST
 
 **New activity**: Yes
 
@@ -23,26 +23,32 @@
 
 ### Most recent replies
 
+**Time**: 07:33 Beijing (UTC+8) / 15:33 PST (Dec 30)
+**Content**: A couple things!
+
+- Luna is by itself very cheap (80 times less on a per token basis).
+- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.
+- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.
+
+And I think that should all in all answer your concerns.
+**Engagement**: ❤ 166 | 🔁 6 | 💬 30 | 📅 7 | 👁 11.5K
+**Link**: https://x.com/thsottiaux/status/2138418160546218012
+**Original post**: @RichardAGetz — How about not screwing us? I never use Luna, yet that my top used model?
+**Original link**: https://x.com/RichardAGetz/status/2138396715304779878
+
 **Time**: 06:26 Beijing (UTC+8) / 14:26 PST (Dec 30)
 **Content**: Just chit chatting with Taelin to see how we can help. But let's get you 100k followers shall we
-**Engagement**: ❤ 560 | 🔁 7 | 💬 105 | 📅 6 | 👁 24.7K
+**Engagement**: ❤ 1102 | 🔁 11 | 💬 157 | 📅 19 | 👁 58.9K
 **Link**: https://x.com/thsottiaux/status/2138401327361507837
 **Original post**: @ishuagra02 — the clever PR tricks that companies do by rewarding only the biggest influencers with free stuff, even when they financially don't need it. man i wish i had 100K followers.
 **Original link**: https://x.com/ishuagra02/status/2138189821986365650
 
 **Time**: 06:24 Beijing (UTC+8) / 14:24 PST (Dec 30)
 **Content**: Thank you codex
-**Engagement**: ❤ 365 | 🔁 6 | 💬 52 | 📅 2 | 👁 14.6K
+**Engagement**: ❤ 788 | 🔁 10 | 💬 79 | 📅 8 | 👁 31.7K
 **Link**: https://x.com/thsottiaux/status/2138400778054504849
 **Original post**: @buildwithrajath — Morning, Tibo. I went through nearly 500 replies to see what ChatGPT and Codex users REALLY want OpenAI to fix in 2027. Here's what Codex users are asking for: higher usage limits, better models, more affordable plans, better memory/context, separate ChatGPT and Codex limits, etc.
 **Original link**: https://x.com/buildwithrajath/status/2138230279018045579
-
-**Time**: 06:09 Beijing (UTC+8) / 14:09 PST (Dec 30)
-**Content**: We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning.
-**Engagement**: ❤ 877 | 🔁 5 | 💬 120 | 📅 36 | 👁 38.3K
-**Link**: https://x.com/thsottiaux/status/2138396989427707926
-**Original post**: @RichardAGetz — How about not screwing us? I never use Luna, yet that my top used model?
-**Original link**: https://x.com/RichardAGetz/status/2138396715304779878
 
 Previous items remain available in the logs.
 
