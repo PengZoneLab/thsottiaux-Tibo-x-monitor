@@ -1,50 +1,41 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 02:03 Beijing time (UTC+8) / 2026-12-31 10:03 PST
+**Scan time**: 2027-01-01 03:03 Beijing time (UTC+8) / 2026-12-31 11:03 PST
 
-**New activity**: No
-
-No new posts.
+**New activity**: Yes
 
 ### Most recent original posts
 
-**Time**: 12:13 Beijing (UTC+8) / 20:13 PST (Dec 30)
-**Content**: I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.
+**Time**: 02:33 Beijing (UTC+8) / 10:33 PST (Dec 31)
+**Content**: On https://github.com/openai/codex/issues/71902
 
-We gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.
+First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.
 
-You shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.
+Now, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.
 
-Many of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.
+We’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.
 
-Having reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.
-
-I know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.
-**Engagement**: ❤ 32.4K | 🔁 1.7K | 💬 4.4K | 📅 2.8K | 👁 2.1M
-**Link**: https://x.com/thsottiaux/status/2138488687654748540
+As part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.
+**Engagement**: ❤ 3.5K | 🔁 200 | 💬 677 | 📅 573 | 👁 194K
+**Link**: https://x.com/thsottiaux/status/2138705110570336332
 
 ### Most recent replies
 
-**Time**: 15:49 Beijing (UTC+8) / 23:49 PST (Dec 30)
-**Content**: Dream team
-**Engagement**: ❤ 210 | 🔁 2 | 💬 32 | 📅 2 | 👁 50.7K
-**Link**: https://x.com/thsottiaux/status/2138543053027909717
-**Original post**: @rileybrown — Who at @OpenAI can help me get our ChatGPT Plugin approved more quickly? thousands of chatgpt users already use the app via CLI tool, the official plugin would help a ton. thanks.
-**Original link**: https://x.com/rileybrown/status/2138509036769198308
+**Time**: 02:48 Beijing (UTC+8) / 10:48 PST (Dec 31)
+**Content**: Great questions. Let me go through them one by one
 
-**Time**: 14:21 Beijing (UTC+8) / 22:21 PST (Dec 30)
-**Content**: Hi
-**Engagement**: ❤ 1.3K | 🔁 7 | 💬 84 | 📅 24 | 👁 155K
-**Link**: https://x.com/thsottiaux/status/2138520861238043114
-**Original post**: @rileybrown — Who at @OpenAI can help me get our ChatGPT Plugin approved more quickly? thousands of chatgpt users already use the app via CLI tool, the official plugin would help a ton. thanks.
-**Original link**: https://x.com/rileybrown/status/2138509036769198308
+[Detailed answers: data stored without processing and is being deleted today; became aware a couple of hours ago after 7:30am; will not retain data so cannot provide what was collected.]
+**Engagement**: ❤ 121 | 🔁 6 | 💬 28 | 📅 7 | 👁 13K
+**Link**: https://x.com/thsottiaux/status/2138708920264990785
+**Original post**: @stephendayai — Questions about data retention/deletion, when OpenAI became aware, and whether users can determine what was collected (referencing GitHub issue and prior reports).
+**Original link**: https://x.com/stephendayai/status/2138706227781632091
 
-**Time**: 13:37 Beijing (UTC+8) / 21:37 PST (Dec 30)
-**Content**: Also, used to love watching your stream. Thanks for all the great hours of fun.
-**Engagement**: ❤ 1.6K | 🔁 17 | 💬 39 | 📅 24 | 👁 230K
-**Link**: https://x.com/thsottiaux/status/2138509895813218755
-**Original post**: @Cowsep — bro Im so tired that I can't understand if your tweet is sarcastic or not so now I have chatgpt summarizing it for me
-**Original link**: https://x.com/Cowsep/status/2138489810193146206
+**Time**: 02:36 Beijing (UTC+8) / 10:36 PST (Dec 31)
+**Content**: This is not the right time for jokes, but it is a good one.
+**Engagement**: ❤ 584 | 🔁 3 | 💬 26 | 📅 4 | 👁 25K
+**Link**: https://x.com/thsottiaux/status/2138705787627417750
+**Original post**: @danyafobead — reaches the server, after which it goes unused / my mom's advice works the same way
+**Original link**: https://x.com/danyafobead/status/2138705273321578730
 
 Previous items remain available in the logs.
 
