@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2026-12-31 09:03 Beijing time (UTC+8) / 17:03 PST
+**Scan time**: 2026-12-31 10:03 Beijing time (UTC+8) / 18:03 PST
 
-**New activity**: Yes
+**New activity**: No
 
 ### Most recent original posts
 
@@ -25,7 +25,7 @@
 
 **Time**: 08:42 Beijing (UTC+8) / 16:42 PST (Dec 30)
 **Content**: OpenAI
-**Engagement**: ❤ 631 | 🔁 3 | 💬 114 | 📅 1 | 👁 20.7K
+**Engagement**: ❤ 1.9K | 🔁 23 | 💬 191 | 📅 14 | 👁 61.6K
 **Link**: https://x.com/thsottiaux/status/2138435659216089127
 **Original post**: @itssotsot — If you could be insta-hired by OpenAI or Anthropic, what would you choose?
 **Original link**: https://x.com/itssotsot/status/2138282150935843151
@@ -34,14 +34,14 @@
 **Content**: Three.js 🤜 🤛 Codex
 
 (sound on, headphones even better)
-**Engagement**: ❤ 253 | 🔁 3 | 💬 49 | 📅 43 | 👁 20.4K
+**Engagement**: ❤ 414 | 🔁 6 | 💬 64 | 📅 81 | 👁 38.4K
 **Link**: https://x.com/thsottiaux/status/2138433617319936035
 **Original post**: @threejs — (shared a Three.js video demo)
 **Original link**: https://x.com/threejs/status/2137929579394424970
 
 **Time**: 08:10 Beijing (UTC+8) / 16:10 PST (Dec 30)
 **Content**: Not today, not today
-**Engagement**: ❤ 2484 | 🔁 59 | 💬 607 | 📅 32 | 👁 110K
+**Engagement**: ❤ 4.2K | 🔁 97 | 💬 922 | 📅 66 | 👁 237K
 **Link**: https://x.com/thsottiaux/status/2138427656140116438
 **Original post**: @TimJayas — burn all your Codex usage, i have a feeling we may be getting another Tibo reset anytime now
 **Original link**: https://x.com/TimJayas/status/2138402112426164726
