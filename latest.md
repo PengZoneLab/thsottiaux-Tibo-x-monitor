@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 21:06 Beijing time (UTC+8) / 2027-01-01 05:06 PST
+**Scan time**: 2027-01-02 12:08 Beijing time (UTC+8) / 2027-01-01 20:08 PST
 
 **New activity**: No new posts
 
@@ -34,21 +34,21 @@ As part of this, we’ll do an audit to see if we’ve missed anything else and 
 
 **Time**: 16:47 Beijing (UTC+8) / 00:47 PST (Jan 1)
 **Content**: Theo started a lab?
-**Engagement**: ❤ 1.65K | 🔁 7 | 💬 93 | 📅 21 | 👁 128K
+**Engagement**: ❤ 2.0K | 🔁 10 | 💬 99 | 📅 27 | 👁 152K
 **Link**: https://x.com/thsottiaux/status/2138919977566765506
 **Original post**: @davis7 — There are now 4 truly competitive frontier labs
 **Original link**: https://x.com/davis7/status/2138750815892570494
 
 **Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Dec 31)
 **Content**: Hello, feedback please.
-**Engagement**: ❤ 1.71K | 🔁 8 | 💬 308 | 📅 12 | 👁 150K
+**Engagement**: ❤ 1.88K | 🔁 8 | 💬 327 | 📅 15 | 👁 166K
 **Link**: https://x.com/thsottiaux/status/2138881242385063951
 **Original post**: @KritiDiaries — I'm just a loyal OpenAI user. I have no personal connection with Sam Altman. I've never met him, and he doesn't know me. I'm simply someone who believes in OpenAI's technology. Does OpenAI value feedback from everyday users like me?
 **Original link**: https://x.com/KritiDiaries/status/2138737205283536947
 
 **Time**: 14:10 Beijing (UTC+8) / 22:10 PST (Dec 31)
 **Content**: You're supposed to use 6.3
-**Engagement**: ❤ 4.81K | 🔁 11 | 💬 180 | 📅 41 | 👁 215K
+**Engagement**: ❤ 4.84K | 🔁 11 | 💬 183 | 📅 41 | 👁 227K
 **Link**: https://x.com/thsottiaux/status/2138880616880095266
 **Original post**: @LH — I decided to buy a $200 ChatGPT plan to cross-check Neon's work. In only THREE HOURS of Astra 6.2 at medium effort, it burned through the WHOLE WEEK's QUOTA. @thsottiaux what the heck, bro
 **Original link**: https://x.com/LH/status/2138839686361895181
@@ -76,6 +76,7 @@ As part of this, we’ll do an audit to see if we’ve missed anything else and 
 
 Previous items remain available in the logs.
 
+Full record for Jan 2: [logs/2027-01-02.md](logs/2027-01-02.md).
 Full record for Jan 1: [logs/2027-01-01.md](logs/2027-01-01.md).
 Full record for Dec 31: [logs/2026-12-31.md](logs/2026-12-31.md).
 Full record for Dec 30: [logs/2026-12-30.md](logs/2026-12-30.md).
