@@ -1,14 +1,20 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 09:04 Beijing time (UTC+8) / 2026-12-31 17:04 PST
+**Scan time**: 2027-01-01 10:03 Beijing time (UTC+8) / 2026-12-31 18:03 PST
 
-**New activity**: No new posts
+**New activity**: New original post
 
 ### Most recent original posts
 
+**Time**: 09:10 Beijing (UTC+8) / 17:10 PST (Dec 31)
+**Content**: Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.
+**Engagement**: ❤ 13.1K | 🔁 516 | 💬 1.9K | 📅 246 | 👁 306K
+**Link**: https://x.com/thsottiaux/status/2138805081932001443
+**Note**: Quotes his earlier post "5pm PST"
+
 **Time**: 06:10 Beijing (UTC+8) / 14:10 PST (Dec 31)
 **Content**: 5pm PST
-**Engagement**: ❤ 12.5K | 🔁 527 | 💬 1.7K | 📅 342 | 👁 737K
+**Engagement**: ❤ 13.9K | 🔁 560 | 💬 2K | 📅 374 | 👁 1.2M
 **Link**: https://x.com/thsottiaux/status/2138759663550452084
 
 **Time**: 02:33 Beijing (UTC+8) / 10:33 PST (Dec 31)
@@ -30,7 +36,7 @@ As part of this, we’ll do an audit to see if we’ve missed anything else and 
 **Content**: Great questions. Let me go through them one by one
 
 [Detailed answers: data stored without processing and is being deleted today; became aware a couple of hours ago after 7:30am; will not retain data so cannot provide what was collected.]
-**Engagement**: ❤ 1.1K | 🔁 41 | 💬 101 | 📅 83 | 👁 128K
+**Engagement**: ❤ 1.1K | 🔁 42 | 💬 108 | 📅 84 | 👁 145K
 **Link**: https://x.com/thsottiaux/status/2138708920264990785
 **Original post**: @stephendayai — Questions about data retention/deletion, when OpenAI became aware, and whether users can determine what was collected (referencing GitHub issue and prior reports).
 **Original link**: https://x.com/stephendayai/status/2138706227781632091
