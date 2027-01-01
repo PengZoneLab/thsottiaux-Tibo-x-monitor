@@ -1,20 +1,20 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 12:03 Beijing time (UTC+8) / 2026-12-31 20:03 PST
+**Scan time**: 2027-01-01 13:03 Beijing time (UTC+8) / 2026-12-31 21:03 PST
 
-**New activity**: No new posts
+**New activity**: 2 new replies
 
 ### Most recent original posts
 
 **Time**: 09:10 Beijing (UTC+8) / 17:10 PST (Dec 31)
 **Content**: Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.
-**Engagement**: ❤ 21.0K | 🔁 700 | 💬 2.8K | 📅 389 | 👁 679K
+**Engagement**: ❤ 23.1K | 🔁 754 | 💬 2.98K | 📅 433 | 👁 827K
 **Link**: https://x.com/thsottiaux/status/2138805081932001443
 **Note**: Quotes his earlier post "5pm PST"
 
 **Time**: 06:10 Beijing (UTC+8) / 14:10 PST (Dec 31)
 **Content**: 5pm PST
-**Engagement**: ❤ 15.0K | 🔁 572 | 💬 2.0K | 📅 390 | 👁 1.6M
+**Engagement**: ❤ 15.4K | 🔁 577 | 💬 2.05K | 📅 396 | 👁 1.76M
 **Link**: https://x.com/thsottiaux/status/2138759663550452084
 
 **Time**: 02:33 Beijing (UTC+8) / 10:33 PST (Dec 31)
@@ -27,23 +27,37 @@ Now, about the Git diffs. I just went through the code with the team. In June, w
 We’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.
 
 As part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.
-**Engagement**: ❤ 10.2K | 🔁 531 | 💬 1.5K | 📅 2.2K | 👁 1.2M
+**Engagement**: ❤ 11.6K | 🔁 620 | 💬 1.57K | 📅 2.46K | 👁 1.63M
 **Link**: https://x.com/thsottiaux/status/2138705110570336332
 
 ### Most recent replies
+
+**Time**: 12:57 Beijing (UTC+8) / 20:57 PST (Dec 31)
+**Content**: Keep the mystery alive
+**Engagement**: ❤ 42 | 🔁 1 | 💬 10 | 📅 1 | 👁 2.3K
+**Link**: https://x.com/thsottiaux/status/2138862147052646419
+**Original post**: @mridultharejaa — Not every Codex user is on Twitter. Friend on the pro plan says usage mysteriously resets every day by itself; suggests popups or announcements; still hasn't told him about you.
+**Original link**: https://x.com/mridultharejaa/status/2138766191267328168
+
+**Time**: 12:45 Beijing (UTC+8) / 20:45 PST (Dec 31)
+**Content**: It’s been a pretty expensive but fun week
+**Engagement**: ❤ 498 | 🔁 7 | 💬 72 | 📅 6 | 👁 17.5K
+**Link**: https://x.com/thsottiaux/status/2138859167104557308
+**Original post**: @lpolovets — Resets are great but economics unclear. If coding is $15B ARR, weekly revenue ~$300m; is each reset announcement basically a $100m+ giveaway?
+**Original link**: https://x.com/lpolovets/status/2138752605933154658
 
 **Time**: 02:48 Beijing (UTC+8) / 10:48 PST (Dec 31)
 **Content**: Great questions. Let me go through them one by one
 
 [Detailed answers: data stored without processing and is being deleted today; became aware a couple of hours ago after 7:30am; will not retain data so cannot provide what was collected.]
-**Engagement**: ❤ 1.2K | 🔁 46 | 💬 113 | 📅 87 | 👁 170K
+**Engagement**: ❤ 1.25K | 🔁 46 | 💬 113 | 📅 90 | 👁 179K
 **Link**: https://x.com/thsottiaux/status/2138708920264990785
 **Original post**: @stephendayai — Questions about data retention/deletion, when OpenAI became aware, and whether users can determine what was collected (referencing GitHub issue and prior reports).
 **Original link**: https://x.com/stephendayai/status/2138706227781632091
 
 **Time**: 02:36 Beijing (UTC+8) / 10:36 PST (Dec 31)
 **Content**: This is not the right time for jokes, but it is a good one.
-**Engagement**: ❤ 1.9K | 🔁 7 | 💬 48 | 📅 18 | 👁 119K
+**Engagement**: ❤ 2.1K | 🔁 8 | 💬 50 | 📅 20 | 👁 150K
 **Link**: https://x.com/thsottiaux/status/2138705787627417750
 **Original post**: @danyafobead — reaches the server, after which it goes unused / my mom's advice works the same way
 **Original link**: https://x.com/danyafobead/status/2138705273321578730
