@@ -1,10 +1,15 @@
 # Latest Scan
 
-**Scan time**: 2027-01-02 04:02 Beijing time (UTC+8) / 2027-01-01 12:02 PST
+**Scan time**: 2027-01-02 05:03 Beijing time (UTC+8) / 2027-01-01 13:03 PST
 
-**New activity**: No new posts
+**New activity**: 1 original post, 2 replies
 
 ### Most recent original posts
+
+**Time**: 04:20 Beijing (UTC+8) / 12:20 PST (Jan 1)
+**Content**: It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.
+**Engagement**: ❤ 6.1K | 🔁 141 | 💬 989 | 📅 173 | 👁 167.9K
+**Link**: https://x.com/thsottiaux/status/2139094543618515440
 
 **Time**: 09:10 Beijing (UTC+8) / 17:10 PST (Dec 31)
 **Content**: Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.
@@ -17,20 +22,21 @@
 **Engagement**: ❤ 16.5K | 🔁 595 | 💬 2.1K | 📅 421 | 👁 2.31M
 **Link**: https://x.com/thsottiaux/status/2138759663550452084
 
-**Time**: 02:33 Beijing (UTC+8) / 10:33 PST (Dec 31)
-**Content**: On https://github.com/openai/codex/issues/71902
-
-First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.
-
-Now, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.
-
-We’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.
-
-As part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.
-**Engagement**: ❤ 12.2K | 🔁 653 | 💬 1.62K | 📅 2.6K | 👁 1.85M
-**Link**: https://x.com/thsottiaux/status/2138705110570336332
-
 ### Most recent replies
+
+**Time**: 04:22 Beijing (UTC+8) / 12:22 PST (Jan 1)
+**Content**: Sir, I’m in charge of resets
+**Engagement**: ❤ 773 | 🔁 14 | 💬 83 | 📅 15 | 👁 17.9K
+**Link**: https://x.com/thsottiaux/status/2139094921131041121
+**Original post**: @trq212 — idk Rahul is CTO (he should have said that explicitly probably) for stuff like this, the buck stops with him it’s like how Tibo was the one who responded to about the codex app git diffs
+**Original link**: https://x.com/trq212/status/2139076969044332599
+
+**Time**: 04:21 Beijing (UTC+8) / 12:21 PST (Jan 1)
+**Content**: Tell me more. What are you hoping for more specifically?
+**Engagement**: ❤ 521 | 🔁 4 | 💬 200 | 📅 15 | 👁 31.4K
+**Link**: https://x.com/thsottiaux/status/2139094703127871618
+**Original post**: @gabriel1 — all i want for christmas is terra 6.3 or even better, sol 6.3 at the price of terra 6.1
+**Original link**: https://x.com/gabriel1/status/2139016784934264869
 
 **Time**: 16:47 Beijing (UTC+8) / 00:47 PST (Jan 1)
 **Content**: Theo started a lab?
@@ -38,41 +44,6 @@ As part of this, we’ll do an audit to see if we’ve missed anything else and 
 **Link**: https://x.com/thsottiaux/status/2138919977566765506
 **Original post**: @davis7 — There are now 4 truly competitive frontier labs
 **Original link**: https://x.com/davis7/status/2138750815892570494
-
-**Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Dec 31)
-**Content**: Hello, feedback please.
-**Engagement**: ❤ 2.4K | 🔁 12 | 💬 391 | 📅 24 | 👁 240K
-**Link**: https://x.com/thsottiaux/status/2138881242385063951
-**Original post**: @KritiDiaries — I'm just a loyal OpenAI user. I have no personal connection with Sam Altman. I've never met him, and he doesn't know me. I'm simply someone who believes in OpenAI's technology. Does OpenAI value feedback from everyday users like me?
-**Original link**: https://x.com/KritiDiaries/status/2138737205283536947
-
-**Time**: 14:10 Beijing (UTC+8) / 22:10 PST (Dec 31)
-**Content**: You're supposed to use 6.3
-**Engagement**: ❤ 4.9K | 🔁 12 | 💬 189 | 📅 44 | 👁 280K
-**Link**: https://x.com/thsottiaux/status/2138880616880095266
-**Original post**: @LH — I decided to buy a $200 ChatGPT plan to cross-check Neon's work. In only THREE HOURS of Astra 6.2 at medium effort, it burned through the WHOLE WEEK's QUOTA. @thsottiaux what the heck, bro
-**Original link**: https://x.com/LH/status/2138839686361895181
-
-**Time**: 14:10 Beijing (UTC+8) / 22:10 PST (Dec 31)
-**Content**: Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.
-**Engagement**: ❤ 235 | 🔁 9 | 💬 26 | 📅 12 | 👁 76K
-**Link**: https://x.com/thsottiaux/status/2138880492208574536
-**Original post**: Follow-up in own thread on Codex data issue (Git diffs sent despite analytics off).
-**Original link**: https://x.com/thsottiaux/status/2138705110570336332
-
-**Time**: 12:57 Beijing (UTC+8) / 20:57 PST (Dec 31)
-**Content**: Keep the mystery alive
-**Engagement**: ❤ 617 | 🔁 7 | 💬 43 | 📅 6 | 👁 86K
-**Link**: https://x.com/thsottiaux/status/2138862147052646419
-**Original post**: @mridultharejaa — Not every Codex user is on Twitter. Friend on the pro plan says usage mysteriously resets every day by itself; suggests popups or announcements; still hasn't told him about you.
-**Original link**: https://x.com/mridultharejaa/status/2138766191267328168
-
-**Time**: 12:45 Beijing (UTC+8) / 20:45 PST (Dec 31)
-**Content**: It’s been a pretty expensive but fun week
-**Engagement**: ❤ 3.94K | 🔁 34 | 💬 207 | 📅 58 | 👁 181K
-**Link**: https://x.com/thsottiaux/status/2138859167104557308
-**Original post**: @lpolovets — Resets are great but economics unclear. If coding is $15B ARR, weekly revenue ~$300m; is each reset announcement basically a $100m+ giveaway?
-**Original link**: https://x.com/lpolovets/status/2138752605933154658
 
 Previous items remain available in the logs.
 
