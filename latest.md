@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2027-01-02 06:03 Beijing time (UTC+8) / 2027-01-01 14:03 PST
+**Scan time**: 2027-01-02 07:03 Beijing time (UTC+8) / 2027-01-01 15:03 PST
 
-**New activity**: No new posts
+**New activity**: 2 new replies
 
 ### Most recent original posts
 
@@ -24,26 +24,26 @@
 
 ### Most recent replies
 
+**Time**: 06:51 Beijing (UTC+8) / 14:51 PST (Jan 1)
+**Content**: We’re having a look. Also see DM
+**Engagement**: ❤ 149 | 🔁 0 | 💬 24 | 📅 0 | 👁 11.9K
+**Link**: https://x.com/thsottiaux/status/2139132536202920400
+**Original post**: @nishffx — Idk what the problem is, but the Windows Codex app is unusable with remote control on. Since months ago. Apparently my /feedback reports don't find any attention. I have literally thousands of disconnects every week, approximately 1 every 30 seconds, and all message submissions are rejected. Astra thinks it is caused by Codex itself, not by my setup. But the cause is unknown. Not sure what to do, sending more /feedback? @OpenAI
+**Original link**: https://x.com/nishffx/status/2138991457021116499
+
+**Time**: 06:27 Beijing (UTC+8) / 14:27 PST (Jan 1)
+**Content**: I suspect that you suspect without knowing much
+**Engagement**: ❤ 856 | 🔁 10 | 💬 61 | 📅 19 | 👁 23.8K
+**Link**: https://x.com/thsottiaux/status/2139126415882944938
+**Original post**: @JamesPoetzscher — my sense is anthropic's current lead over openai is a good amount larger than the ~3-5 point lead various capability indexes suggest. their best models are probably trained on somewhere between 2-20x less compute than openai's best models; i'd guess mythos/fable probably trained on ~3e26 flops and opus 5.6 is probably ~8e25. model 7/8 are maybe 5e26. gpt-6 astra was ~1e27 and 6.3/ada are probably around 2e27. i suspect if both trained a 2e27 model today, ant would have maybe a 10 point lead on capability indexes
+**Original link**: https://x.com/JamesPoetzscher/status/2138819298500256004
+
 **Time**: 04:22 Beijing (UTC+8) / 12:22 PST (Jan 1)
 **Content**: Sir, I’m in charge of resets
-**Engagement**: ❤ 1.6K | 🔁 19 | 💬 131 | 📅 28 | 👁 42.9K
+**Engagement**: ❤ 2.4K | 🔁 27 | 💬 160 | 📅 35 | 👁 74.1K
 **Link**: https://x.com/thsottiaux/status/2139094921131041121
 **Original post**: @trq212 — idk Rahul is CTO (he should have said that explicitly probably) for stuff like this, the buck stops with him it’s like how Tibo was the one who responded to about the codex app git diffs
 **Original link**: https://x.com/trq212/status/2139076969044332599
-
-**Time**: 04:21 Beijing (UTC+8) / 12:21 PST (Jan 1)
-**Content**: Tell me more. What are you hoping for more specifically?
-**Engagement**: ❤ 997 | 🔁 9 | 💬 275 | 📅 30 | 👁 67.0K
-**Link**: https://x.com/thsottiaux/status/2139094703127871618
-**Original post**: @gabriel1 — all i want for christmas is terra 6.3 or even better, sol 6.3 at the price of terra 6.1
-**Original link**: https://x.com/gabriel1/status/2139016784934264869
-
-**Time**: 16:47 Beijing (UTC+8) / 00:47 PST (Jan 1)
-**Content**: Theo started a lab?
-**Engagement**: ❤ 3.1K | 🔁 21 | 💬 126 | 📅 42 | 👁 268K
-**Link**: https://x.com/thsottiaux/status/2138919977566765506
-**Original post**: @davis7 — There are now 4 truly competitive frontier labs
-**Original link**: https://x.com/davis7/status/2138750815892570494
 
 Previous items remain available in the logs.
 
