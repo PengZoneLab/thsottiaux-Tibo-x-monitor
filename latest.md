@@ -1,20 +1,20 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 13:03 Beijing time (UTC+8) / 2026-12-31 21:03 PST
+**Scan time**: 2027-01-01 14:03 Beijing time (UTC+8) / 2026-12-31 22:03 PST
 
-**New activity**: 2 new replies
+**New activity**: No new posts
 
 ### Most recent original posts
 
 **Time**: 09:10 Beijing (UTC+8) / 17:10 PST (Dec 31)
 **Content**: Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.
-**Engagement**: ❤ 23.1K | 🔁 754 | 💬 2.98K | 📅 433 | 👁 827K
+**Engagement**: ❤ 24.9K | 🔁 787 | 💬 3.15K | 📅 468 | 👁 959K
 **Link**: https://x.com/thsottiaux/status/2138805081932001443
 **Note**: Quotes his earlier post "5pm PST"
 
 **Time**: 06:10 Beijing (UTC+8) / 14:10 PST (Dec 31)
 **Content**: 5pm PST
-**Engagement**: ❤ 15.4K | 🔁 577 | 💬 2.05K | 📅 396 | 👁 1.76M
+**Engagement**: ❤ 15.7K | 🔁 585 | 💬 2.06K | 📅 403 | 👁 1.91M
 **Link**: https://x.com/thsottiaux/status/2138759663550452084
 
 **Time**: 02:33 Beijing (UTC+8) / 10:33 PST (Dec 31)
@@ -34,14 +34,14 @@ As part of this, we’ll do an audit to see if we’ve missed anything else and 
 
 **Time**: 12:57 Beijing (UTC+8) / 20:57 PST (Dec 31)
 **Content**: Keep the mystery alive
-**Engagement**: ❤ 42 | 🔁 1 | 💬 10 | 📅 1 | 👁 2.3K
+**Engagement**: ❤ 181 | 🔁 2 | 💬 28 | 📅 3 | 👁 16.1K
 **Link**: https://x.com/thsottiaux/status/2138862147052646419
 **Original post**: @mridultharejaa — Not every Codex user is on Twitter. Friend on the pro plan says usage mysteriously resets every day by itself; suggests popups or announcements; still hasn't told him about you.
 **Original link**: https://x.com/mridultharejaa/status/2138766191267328168
 
 **Time**: 12:45 Beijing (UTC+8) / 20:45 PST (Dec 31)
 **Content**: It’s been a pretty expensive but fun week
-**Engagement**: ❤ 498 | 🔁 7 | 💬 72 | 📅 6 | 👁 17.5K
+**Engagement**: ❤ 1.53K | 🔁 18 | 💬 123 | 📅 27 | 👁 53.7K
 **Link**: https://x.com/thsottiaux/status/2138859167104557308
 **Original post**: @lpolovets — Resets are great but economics unclear. If coding is $15B ARR, weekly revenue ~$300m; is each reset announcement basically a $100m+ giveaway?
 **Original link**: https://x.com/lpolovets/status/2138752605933154658
