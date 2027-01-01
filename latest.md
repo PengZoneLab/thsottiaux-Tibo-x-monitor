@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 14:03 Beijing time (UTC+8) / 2026-12-31 22:03 PST
+**Scan time**: 2027-01-01 15:04 Beijing time (UTC+8) / 2026-12-31 23:04 PST
 
-**New activity**: No new posts
+**New activity**: Yes (3 new replies)
 
 ### Most recent original posts
 
@@ -32,35 +32,40 @@ As part of this, we’ll do an audit to see if we’ve missed anything else and 
 
 ### Most recent replies
 
+**Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Dec 31)
+**Content**: Hello, feedback please.
+**Engagement**: ❤ 587 | 🔁 3 | 💬 152 | 📅 6 | 👁 35.5K
+**Link**: https://x.com/thsottiaux/status/2138881242385063951
+**Original post**: @KritiDiaries — I'm just a loyal OpenAI user. I have no personal connection with Sam Altman. I've never met him, and he doesn't know me. I'm simply someone who believes in OpenAI's technology. Does OpenAI value feedback from everyday users like me?
+**Original link**: https://x.com/KritiDiaries/status/2138737205283536947
+
+**Time**: 14:10 Beijing (UTC+8) / 22:10 PST (Dec 31)
+**Content**: You're supposed to use 6.3
+**Engagement**: ❤ 1.47K | 🔁 5 | 💬 83 | 📅 15 | 👁 49.6K
+**Link**: https://x.com/thsottiaux/status/2138880616880095266
+**Original post**: @LH — I decided to buy a $200 ChatGPT plan to cross-check Neon's work. In only THREE HOURS of Astra 6.2 at medium effort, it burned through the WHOLE WEEK's QUOTA. @thsottiaux what the heck, bro
+**Original link**: https://x.com/LH/status/2138839686361895181
+
+**Time**: 14:10 Beijing (UTC+8) / 22:10 PST (Dec 31)
+**Content**: Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.
+**Engagement**: ❤ 93 | 🔁 3 | 💬 14 | 📅 0 | 👁 16.9K
+**Link**: https://x.com/thsottiaux/status/2138880492208574536
+**Original post**: Follow-up in own thread on Codex data issue (Git diffs sent despite analytics off).
+**Original link**: https://x.com/thsottiaux/status/2138705110570336332
+
 **Time**: 12:57 Beijing (UTC+8) / 20:57 PST (Dec 31)
 **Content**: Keep the mystery alive
-**Engagement**: ❤ 181 | 🔁 2 | 💬 28 | 📅 3 | 👁 16.1K
+**Engagement**: ❤ 265 | 🔁 3 | 💬 31 | 📅 3 | 👁 25.7K
 **Link**: https://x.com/thsottiaux/status/2138862147052646419
 **Original post**: @mridultharejaa — Not every Codex user is on Twitter. Friend on the pro plan says usage mysteriously resets every day by itself; suggests popups or announcements; still hasn't told him about you.
 **Original link**: https://x.com/mridultharejaa/status/2138766191267328168
 
 **Time**: 12:45 Beijing (UTC+8) / 20:45 PST (Dec 31)
 **Content**: It’s been a pretty expensive but fun week
-**Engagement**: ❤ 1.53K | 🔁 18 | 💬 123 | 📅 27 | 👁 53.7K
+**Engagement**: ❤ 2.02K | 🔁 18 | 💬 143 | 📅 30 | 👁 75.7K
 **Link**: https://x.com/thsottiaux/status/2138859167104557308
 **Original post**: @lpolovets — Resets are great but economics unclear. If coding is $15B ARR, weekly revenue ~$300m; is each reset announcement basically a $100m+ giveaway?
 **Original link**: https://x.com/lpolovets/status/2138752605933154658
-
-**Time**: 02:48 Beijing (UTC+8) / 10:48 PST (Dec 31)
-**Content**: Great questions. Let me go through them one by one
-
-[Detailed answers: data stored without processing and is being deleted today; became aware a couple of hours ago after 7:30am; will not retain data so cannot provide what was collected.]
-**Engagement**: ❤ 1.25K | 🔁 46 | 💬 113 | 📅 90 | 👁 179K
-**Link**: https://x.com/thsottiaux/status/2138708920264990785
-**Original post**: @stephendayai — Questions about data retention/deletion, when OpenAI became aware, and whether users can determine what was collected (referencing GitHub issue and prior reports).
-**Original link**: https://x.com/stephendayai/status/2138706227781632091
-
-**Time**: 02:36 Beijing (UTC+8) / 10:36 PST (Dec 31)
-**Content**: This is not the right time for jokes, but it is a good one.
-**Engagement**: ❤ 2.1K | 🔁 8 | 💬 50 | 📅 20 | 👁 150K
-**Link**: https://x.com/thsottiaux/status/2138705787627417750
-**Original post**: @danyafobead — reaches the server, after which it goes unused / my mom's advice works the same way
-**Original link**: https://x.com/danyafobead/status/2138705273321578730
 
 Previous items remain available in the logs.
 
