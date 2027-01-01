@@ -1,14 +1,14 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 07:04 Beijing time (UTC+8) / 2026-12-31 15:04 PST
+**Scan time**: 2027-01-01 08:04 Beijing time (UTC+8) / 2026-12-31 16:04 PST
 
-**New activity**: New original post
+**New activity**: No new posts
 
 ### Most recent original posts
 
 **Time**: 06:10 Beijing (UTC+8) / 14:10 PST (Dec 31)
 **Content**: 5pm PST
-**Engagement**: ❤ 7K | 🔁 310 | 💬 950 | 📅 178 | 👁 259K
+**Engagement**: ❤ 10.2K | 🔁 437 | 💬 1.3K | 📅 262 | 👁 486K
 **Link**: https://x.com/thsottiaux/status/2138759663550452084
 
 **Time**: 02:33 Beijing (UTC+8) / 10:33 PST (Dec 31)
@@ -21,7 +21,7 @@ Now, about the Git diffs. I just went through the code with the team. In June, w
 We’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.
 
 As part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.
-**Engagement**: ❤ 9K | 🔁 465 | 💬 1.4K | 📅 1.9K | 👁 905K
+**Engagement**: ❤ 9.6K | 🔁 493 | 💬 1.4K | 📅 2K | 👁 1M
 **Link**: https://x.com/thsottiaux/status/2138705110570336332
 
 ### Most recent replies
@@ -30,14 +30,14 @@ As part of this, we’ll do an audit to see if we’ve missed anything else and 
 **Content**: Great questions. Let me go through them one by one
 
 [Detailed answers: data stored without processing and is being deleted today; became aware a couple of hours ago after 7:30am; will not retain data so cannot provide what was collected.]
-**Engagement**: ❤ 966 | 🔁 36 | 💬 100 | 📅 77 | 👁 98K
+**Engagement**: ❤ 1K | 🔁 39 | 💬 100 | 📅 81 | 👁 111K
 **Link**: https://x.com/thsottiaux/status/2138708920264990785
 **Original post**: @stephendayai — Questions about data retention/deletion, when OpenAI became aware, and whether users can determine what was collected (referencing GitHub issue and prior reports).
 **Original link**: https://x.com/stephendayai/status/2138706227781632091
 
 **Time**: 02:36 Beijing (UTC+8) / 10:36 PST (Dec 31)
 **Content**: This is not the right time for jokes, but it is a good one.
-**Engagement**: ❤ 1.7K | 🔁 6 | 💬 48 | 📅 16 | 👁 98K
+**Engagement**: ❤ 1.8K | 🔁 7 | 💬 48 | 📅 17 | 👁 108K
 **Link**: https://x.com/thsottiaux/status/2138705787627417750
 **Original post**: @danyafobead — reaches the server, after which it goes unused / my mom's advice works the same way
 **Original link**: https://x.com/danyafobead/status/2138705273321578730
