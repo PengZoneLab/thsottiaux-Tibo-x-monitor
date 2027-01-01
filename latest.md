@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2027-01-02 16:03 Beijing time (UTC+8) / 2027-01-02 00:03 PST
+**Scan time**: 2027-01-02 03:03 Beijing time (UTC+8) / 2027-01-01 11:03 PST
 
 **New activity**: No new posts
 
