@@ -1,8 +1,8 @@
 # Latest Scan
 
-**Scan time**: 2027-01-01 17:03 Beijing time (UTC+8) / 2027-01-01 01:03 PST
+**Scan time**: 2027-01-01 18:02 Beijing time (UTC+8) / 2027-01-01 02:02 PST
 
-**New activity**: New reply detected
+**New activity**: No new posts
 
 ### Most recent original posts
 
@@ -34,42 +34,42 @@ As part of this, we’ll do an audit to see if we’ve missed anything else and 
 
 **Time**: 16:47 Beijing (UTC+8) / 00:47 PST (Jan 1)
 **Content**: Theo started a lab?
-**Engagement**: ❤ 167 | 🔁 0 | 💬 39 | 📅 1 | 👁 10.4K
+**Engagement**: ❤ 632 | 🔁 3 | 💬 74 | 📅 6 | 👁 49.6K
 **Link**: https://x.com/thsottiaux/status/2138919977566765506
 **Original post**: @davis7 — There are now 4 truly competitive frontier labs
 **Original link**: https://x.com/davis7/status/2138750815892570494
 
 **Time**: 14:13 Beijing (UTC+8) / 22:13 PST (Dec 31)
 **Content**: Hello, feedback please.
-**Engagement**: ❤ 1.08K | 🔁 7 | 💬 223 | 📅 8 | 👁 83.4K
+**Engagement**: ❤ 1.23K | 🔁 7 | 💬 242 | 📅 9 | 👁 102K
 **Link**: https://x.com/thsottiaux/status/2138881242385063951
 **Original post**: @KritiDiaries — I'm just a loyal OpenAI user. I have no personal connection with Sam Altman. I've never met him, and he doesn't know me. I'm simply someone who believes in OpenAI's technology. Does OpenAI value feedback from everyday users like me?
 **Original link**: https://x.com/KritiDiaries/status/2138737205283536947
 
 **Time**: 14:10 Beijing (UTC+8) / 22:10 PST (Dec 31)
 **Content**: You're supposed to use 6.3
-**Engagement**: ❤ 3.24K | 🔁 8 | 💬 141 | 📅 31 | 👁 120K
+**Engagement**: ❤ 3.91K | 🔁 8 | 💬 159 | 📅 35 | 👁 149K
 **Link**: https://x.com/thsottiaux/status/2138880616880095266
 **Original post**: @LH — I decided to buy a $200 ChatGPT plan to cross-check Neon's work. In only THREE HOURS of Astra 6.2 at medium effort, it burned through the WHOLE WEEK's QUOTA. @thsottiaux what the heck, bro
 **Original link**: https://x.com/LH/status/2138839686361895181
 
 **Time**: 14:10 Beijing (UTC+8) / 22:10 PST (Dec 31)
 **Content**: Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.
-**Engagement**: ❤ 141 | 🔁 6 | 💬 15 | 📅 2 | 👁 36.4K
+**Engagement**: ❤ 165 | 🔁 8 | 💬 19 | 📅 5 | 👁 43.9K
 **Link**: https://x.com/thsottiaux/status/2138880492208574536
 **Original post**: Follow-up in own thread on Codex data issue (Git diffs sent despite analytics off).
 **Original link**: https://x.com/thsottiaux/status/2138705110570336332
 
 **Time**: 12:57 Beijing (UTC+8) / 20:57 PST (Dec 31)
 **Content**: Keep the mystery alive
-**Engagement**: ❤ 351 | 🔁 4 | 💬 36 | 📅 3 | 👁 42.1K
+**Engagement**: ❤ 407 | 🔁 5 | 💬 38 | 📅 4 | 👁 49.6K
 **Link**: https://x.com/thsottiaux/status/2138862147052646419
 **Original post**: @mridultharejaa — Not every Codex user is on Twitter. Friend on the pro plan says usage mysteriously resets every day by itself; suggests popups or announcements; still hasn't told him about you.
 **Original link**: https://x.com/mridultharejaa/status/2138766191267328168
 
 **Time**: 12:45 Beijing (UTC+8) / 20:45 PST (Dec 31)
 **Content**: It’s been a pretty expensive but fun week
-**Engagement**: ❤ 2.6K | 🔁 24 | 💬 166 | 📅 38 | 👁 107K
+**Engagement**: ❤ 2.84K | 🔁 27 | 💬 170 | 📅 41 | 👁 119K
 **Link**: https://x.com/thsottiaux/status/2138859167104557308
 **Original post**: @lpolovets — Resets are great but economics unclear. If coding is $15B ARR, weekly revenue ~$300m; is each reset announcement basically a $100m+ giveaway?
 **Original link**: https://x.com/lpolovets/status/2138752605933154658
