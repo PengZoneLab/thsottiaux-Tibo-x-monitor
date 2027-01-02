@@ -1,6 +1,6 @@
 # Latest Scan
 
-**Scan time**: 2027-01-02 19:02 Beijing time (UTC+8) / 2027-01-02 03:02 PST
+**Scan time**: 2027-01-02 20:03 Beijing time (UTC+8) / 2027-01-02 04:03 PST
 
 **New activity**: No new posts
 
@@ -8,7 +8,7 @@
 
 **Time**: 15:10 Beijing (UTC+8) / 23:10 PST (Jan 1)
 **Content**: What would you like to see us fix or ship in January? Let's see how many we can make happen.
-**Engagement**: ❤ 7.2K | 🔁 167 | 💬 7.4K | 📅 270 | 👁 782K
+**Engagement**: ❤ 8.0K | 🔁 176 | 💬 8.2K | 📅 309 | 👁 913K
 **Link**: https://x.com/thsottiaux/status/2139257967505821772
 
 **Time**: 04:20 Beijing (UTC+8) / 12:20 PST (Jan 1)
@@ -26,14 +26,14 @@
 
 **Time**: 09:58 Beijing (UTC+8) / 17:58 PST (Jan 1)
 **Content**: Is that a Google model you're inhaling?
-**Engagement**: ❤ 1.6K | 🔁 15 | 💬 106 | 📅 19 | 👁 162K
+**Engagement**: ❤ 1.7K | 🔁 15 | 💬 108 | 📅 19 | 👁 172K
 **Link**: https://x.com/thsottiaux/status/2139179427842183326
 **Original post**: @mattyp — Posted an image meme of Pepe the Frog inhaling from a tank labeled "COPIUM" (no text content) in the thread of Tibo's New Year post.
 **Original link**: https://x.com/mattyp/status/2139100826694307884
 
 **Time**: 06:51 Beijing (UTC+8) / 14:51 PST (Jan 1)
 **Content**: We’re having a look. Also see DM
-**Engagement**: ❤ 641 | 🔁 1 | 💬 72 | 📅 4 | 👁 92K
+**Engagement**: ❤ 648 | 🔁 1 | 💬 72 | 📅 4 | 👁 95K
 **Link**: https://x.com/thsottiaux/status/2139132536202920400
 **Original post**: @nishffx — Idk what the problem is, but the Windows Codex app is unusable with remote control on. Since months ago. Apparently my /feedback reports don't find any attention. I have literally thousands of disconnects every week, approximately 1 every 30 seconds, and all message submissions are rejected. Astra thinks it is caused by Codex itself, not by my setup. But the cause is unknown. Not sure what to do, sending more /feedback? @OpenAI
 **Original link**: https://x.com/nishffx/status/2138991457021116499
