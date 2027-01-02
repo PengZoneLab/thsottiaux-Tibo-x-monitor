@@ -1,10 +1,15 @@
 # Latest Scan
 
-**Scan time**: 2027-01-02 15:02 Beijing time (UTC+8) / 2027-01-01 23:02 PST
+**Scan time**: 2027-01-02 16:03 Beijing time (UTC+8) / 2027-01-02 00:03 PST
 
-**New activity**: No new posts
+**New activity**: New original post
 
 ### Most recent original posts
+
+**Time**: 15:10 Beijing (UTC+8) / 23:10 PST (Jan 1)
+**Content**: What would you like to see us fix or ship in January? Let's see how many we can make happen.
+**Engagement**: ❤ 3.3K | 🔁 92 | 💬 3.9K | 📅 116 | 👁 256K
+**Link**: https://x.com/thsottiaux/status/2139257967505821772
 
 **Time**: 04:20 Beijing (UTC+8) / 12:20 PST (Jan 1)
 **Content**: It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.
@@ -16,11 +21,6 @@
 **Engagement**: ❤ 34.9K | 🔁 938 | 💬 4.3K | 📅 697 | 👁 2.17M
 **Link**: https://x.com/thsottiaux/status/2138805081932001443
 **Note**: Quotes his earlier post "5pm PST"
-
-**Time**: 06:10 Beijing (UTC+8) / 14:10 PST (Dec 31)
-**Content**: 5pm PST
-**Engagement**: ❤ 18.4K | 🔁 617 | 💬 2.2K | 📅 466 | 👁 3.56M
-**Link**: https://x.com/thsottiaux/status/2138759663550452084
 
 ### Most recent replies
 
